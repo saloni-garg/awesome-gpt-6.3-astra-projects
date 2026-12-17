@@ -1,0 +1,51 @@
+name: Submit a project
+description: Add a GPT-6.3 Astra project to the showcase
+title: "[project] "
+labels: ["submission"]
+body:
+  - type: input
+    id: title
+    attributes:
+      label: Project title
+    validations:
+      required: true
+  - type: input
+    id: creator
+    attributes:
+      label: Creator and platform
+      placeholder: "@handle on X, u/name on Reddit, channel on YouTube..."
+    validations:
+      required: true
+  - type: input
+    id: post
+    attributes:
+      label: Original post URL
+    validations:
+      required: true
+  - type: input
+    id: artifact
+    attributes:
+      label: Artifact URL (playable demo, repo, prompt, write-up)
+      description: Leave blank if none exists. That decides the grade.
+  - type: dropdown
+    id: grade
+    attributes:
+      label: Evidence grade
+      options:
+        - Open it (live demo or public code)
+        - Watch it (video or post only)
+        - Claim only (no artifact or method published)
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What is it, in your own words?
+      description: One or two sentences. Say what makes it checkable.
+    validations:
+      required: true
+  - type: textarea
+    id: reported
+    attributes:
+      label: Creator-reported time, cost, prompts, failures
+      description: Only numbers the creator stated. Note affiliations here too (OpenAI, fal, platform investor).
