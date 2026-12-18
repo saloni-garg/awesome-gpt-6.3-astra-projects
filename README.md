@@ -19,7 +19,7 @@ Every featured card shows the post's own cover and links the original post, the 
 <a id="top"></a>
 ## 🔥 Featured
 
-Twelve featured projects, every one graded **open it**. Covers are shown from the original post or repository address; nothing is copied into this repo.
+Twelve featured projects, every one graded **open it**. Covers are shown from the original post or repository address; nothing is copied into this repo. X cover, MP4 and view-number data for these cards comes via [Flowith's index](https://github.com/flowith-ai/awesome-gpt-6.3-astra), read Dec 14, 2026.
 
 <!-- gallery:start -->
 <table>
