@@ -17,6 +17,7 @@ Creator affiliations are noted where known. Several of the most-shared demos com
 ## Contents
 
 - [Start here](#start-here)
+- [Gallery](#gallery)
 - [Games you can play](#games-you-can-play)
 - [3D worlds and reconstructions](#3d-worlds-and-reconstructions)
 - [Tools, research and benchmarks](#tools-research-and-benchmarks)
@@ -36,6 +37,95 @@ Six picks, one per platform, if you only open six links:
 4. **Watch it -- [Hyderabad as a clockwork title sequence](https://aifrontierpost.com/articles/astra-blender-hyderabad-game-of-thrones-intro-video/)** (Reddit, r/ChatGPT). One minute, no video model: Astra wrote Python, ran Blender, and reduced 727,586 OpenStreetMap buildings to 5,310 miniatures. Creator-reported: 13 hours and a plan upgrade mid-run.
 5. **Watch it -- [A whole city in under an hour](https://www.youtube.com/watch?v=Q-fTzc60H-g)** (YouTube). A rainy city with trains, boats and weather in one 64,697-byte HTML file, plus two more projects from the same hour.
 6. **Claim only -- [Four shredded documents from one scan](https://x.com/thijs/status/2132926162313920640)** (X, discussed on Reddit). The most-shared capability claim of the week, and the least checkable: no code, no method, and the demo video itself was prompted. See [Claims](#claims-to-verify-before-believing).
+
+## Gallery
+
+Twelve featured projects, every one graded **open it**: each card leads with a Play, Demo or Reproduce button that goes to the real artifact, plus a Prompt button where the creator published one and a link to the original post. Preview cards are generated placeholders, not screenshots -- this list links to creator media instead of rehosting it, so click through for the real thing.
+
+<!-- gallery:start -->
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://jinkgames.com/crossfall/"><img src="assets/previews/crossfall.svg" width="100%" alt="Crossfall preview card"></a><br>
+<b>Crossfall</b> · r/vibecoding<br>
+<sub>Browser shooter rebuilt after Astra watched gameplay videos overnight. Playable and open source.</sub><br>
+[![▶ Play](https://img.shields.io/badge/%E2%96%B6%20Play-2ea44f?style=flat-square)](https://jinkgames.com/crossfall/) [![↻ Reproduce](https://img.shields.io/badge/%E2%86%BB%20Reproduce-8250df?style=flat-square)](https://github.com/jinkgames/crossfall) [![Reddit post](https://img.shields.io/badge/Reddit%20post-24292f?style=flat-square)](https://www.reddit.com/r/vibecoding/comments/1ymki39/)
+</td>
+<td width="33%" valign="top">
+<a href="https://afterlight-piscine-des-ormes.openai.chatgpt.site/"><img src="assets/previews/afterlight.svg" width="100%" alt="Afterlight preview card"></a><br>
+<b>Afterlight</b> · @Dimillian<br>
+<sub>Walk an abandoned pool at golden hour. Started as a clean-room global illumination test.</sub><br>
+[![▶ Demo](https://img.shields.io/badge/%E2%96%B6%20Demo-0969da?style=flat-square)](https://afterlight-piscine-des-ormes.openai.chatgpt.site/) [![✎ Prompt](https://img.shields.io/badge/%E2%9C%8E%20Prompt-bf8700?style=flat-square)](https://x.com/Dimillian/status/2131676819099361417) [![X post](https://img.shields.io/badge/X%20post-24292f?style=flat-square)](https://x.com/Dimillian/status/2131676819099361417)
+</td>
+<td width="33%" valign="top">
+<a href="https://www.spawn.co/@mattshumer/aftershock"><img src="assets/previews/aftershock.svg" width="100%" alt="Aftershock preview card"></a><br>
+<b>Aftershock</b> · @mattshumer_<br>
+<sub>Destruction game the creator says Astra one-shotted. Cruise-ship map added the next day.</sub><br>
+[![▶ Play](https://img.shields.io/badge/%E2%96%B6%20Play-2ea44f?style=flat-square)](https://www.spawn.co/@mattshumer/aftershock) [![X post](https://img.shields.io/badge/X%20post-24292f?style=flat-square)](https://x.com/mattshumer_/status/2131474253505573013)
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://sunwind-cycling-h7k9.tokengremlin.chatgpt.site/"><img src="assets/previews/sunwind.svg" width="100%" alt="Sunwind: Aurelia preview card"></a><br>
+<b>Sunwind: Aurelia</b> · @TokenGremlin<br>
+<sub>A whole 3D world in one HTML file under 15 MB. Creator-reported: 1 hour 11 minutes.</sub><br>
+[![▶ Play](https://img.shields.io/badge/%E2%96%B6%20Play-2ea44f?style=flat-square)](https://sunwind-cycling-h7k9.tokengremlin.chatgpt.site/) [![X post](https://img.shields.io/badge/X%20post-24292f?style=flat-square)](https://x.com/TokenGremlin/status/2131553197080576035)
+</td>
+<td width="33%" valign="top">
+<a href="https://blackrain-last-district-7gz.tokengremlin.chatgpt.site"><img src="assets/previews/black-rain.svg" width="100%" alt="BLACK RAIN: Requiem preview card"></a><br>
+<b>BLACK RAIN: Requiem</b> · @TokenGremlin<br>
+<sub>Storm-hit city, zombie hordes, live-synthesized thunder. 9.86 MB total.</sub><br>
+[![▶ Play](https://img.shields.io/badge/%E2%96%B6%20Play-2ea44f?style=flat-square)](https://blackrain-last-district-7gz.tokengremlin.chatgpt.site) [![X post](https://img.shields.io/badge/X%20post-24292f?style=flat-square)](https://x.com/TokenGremlin/status/2131546330287784256)
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/byrohan/Vetamore"><img src="assets/previews/ss-vedamore.svg" width="100%" alt="SS Vedamore preview card"></a><br>
+<b>SS Vedamore</b> · @byrohanphilip<br>
+<sub>A lost WW1 ship matched to a wreck by reconstructing Earth's magnetic field. Code public.</sub><br>
+[![↻ Reproduce](https://img.shields.io/badge/%E2%86%BB%20Reproduce-8250df?style=flat-square)](https://github.com/byrohan/Vetamore) [![X post](https://img.shields.io/badge/X%20post-24292f?style=flat-square)](https://x.com/byrohanphilip/status/2131592830904918460)
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://lazyluigi.github.io/BaroviAstra/"><img src="assets/previews/baroviastra.svg" width="100%" alt="BaroviAstra preview card"></a><br>
+<b>BaroviAstra</b> · @theLazyLuigi<br>
+<sub>Fly a drone through a 3D Barovia from Curse of Strahd, or take the guided flight.</sub><br>
+[![▶ Play](https://img.shields.io/badge/%E2%96%B6%20Play-2ea44f?style=flat-square)](https://lazyluigi.github.io/BaroviAstra/) [![↻ Reproduce](https://img.shields.io/badge/%E2%86%BB%20Reproduce-8250df?style=flat-square)](https://github.com/LazyLuigi/BaroviAstra) [![X post](https://img.shields.io/badge/X%20post-24292f?style=flat-square)](https://x.com/theLazyLuigi/status/2131795643161252294)
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/felixpy/tailfin"><img src="assets/previews/tailfin.svg" width="100%" alt="Tailfin preview card"></a><br>
+<b>Tailfin</b> · @gofelixpy<br>
+<sub>Open-source browser flight sim: real Earth, 322 destinations, storms, photo mode.</sub><br>
+[![↻ Reproduce](https://img.shields.io/badge/%E2%86%BB%20Reproduce-8250df?style=flat-square)](https://github.com/felixpy/tailfin) [![X post](https://img.shields.io/badge/X%20post-24292f?style=flat-square)](https://x.com/gofelixpy/status/2132500262023799267)
+</td>
+<td width="33%" valign="top">
+<a href="https://playduskward.com"><img src="assets/previews/duskward.svg" width="100%" alt="Duskward: Cinder Warden preview card"></a><br>
+<b>Duskward: Cinder Warden</b> · @MohammedAshraf<br>
+<sub>Browser arena battler pushing three.js VFX. Desktop and mobile.</sub><br>
+[![▶ Play](https://img.shields.io/badge/%E2%96%B6%20Play-2ea44f?style=flat-square)](https://playduskward.com) [![X post](https://img.shields.io/badge/X%20post-24292f?style=flat-square)](https://x.com/MohammedAshraf/status/2132580143944319407)
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/petergpt/cpp-3d-styles/tree/main/films/parkour"><img src="assets/previews/parkour.svg" width="100%" alt="Parkour preview card"></a><br>
+<b>Parkour</b> · @petergostev<br>
+<sub>A film rendered entirely in C++, source public, so the claim can be checked.</sub><br>
+[![↻ Reproduce](https://img.shields.io/badge/%E2%86%BB%20Reproduce-8250df?style=flat-square)](https://github.com/petergpt/cpp-3d-styles/tree/main/films/parkour) [![X post](https://img.shields.io/badge/X%20post-24292f?style=flat-square)](https://x.com/petergostev/status/2131487507871322476)
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/ivanfioravanti/open-water-webgpu"><img src="assets/previews/open-water.svg" width="100%" alt="Open Water preview card"></a><br>
+<b>Open Water</b> · @ivanfioravanti<br>
+<sub>101-second real-time WebGPU film: a humpback, a reef, a shipwreck. Source included.</sub><br>
+[![↻ Reproduce](https://img.shields.io/badge/%E2%86%BB%20Reproduce-8250df?style=flat-square)](https://github.com/ivanfioravanti/open-water-webgpu) [![X post](https://img.shields.io/badge/X%20post-24292f?style=flat-square)](https://x.com/ivanfioravanti/status/2132211056885788833)
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/phuryn/bug-hunt-bench"><img src="assets/previews/bug-hunt-bench.svg" width="100%" alt="Bug Hunt Bench preview card"></a><br>
+<b>Bug Hunt Bench</b> · GitHub<br>
+<sub>How many known bugs Astra finds across repeated runs, and what each run costs.</sub><br>
+[![↻ Reproduce](https://img.shields.io/badge/%E2%86%BB%20Reproduce-8250df?style=flat-square)](https://github.com/phuryn/bug-hunt-bench)
+</td>
+</tr>
+</table>
+<!-- gallery:end -->
 
 ## Games you can play
 
@@ -136,7 +226,7 @@ Open an issue with the project link, or send a pull request. See [CONTRIBUTING.m
 - Note creator affiliations if known (OpenAI, fal, a hosting platform they invest in).
 - One project per pull request. No rehosted video or artwork; link out.
 
-Machine-readable index: [data/projects.json](data/projects.json). Link check: `python3 scripts/check_links.py`.
+Machine-readable index: [data/projects.json](data/projects.json). Gallery cards live in [data/gallery.json](data/gallery.json); regenerate previews and the gallery table with `python3 scripts/make_gallery.py`. Link check: `python3 scripts/check_links.py`.
 
 ## License
 
