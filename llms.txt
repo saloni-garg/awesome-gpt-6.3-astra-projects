@@ -1,0 +1,19 @@
+# Awesome GPT-6.3 Astra Projects
+
+> 1,879 indexed X works made with GPT-6.3 Astra, graded by evidence (open it / watch it / claim only), plus 49 hand-checked cross-platform picks.
+
+- [README](README.md): featured cards, 60 hottest, ready to rebuild, by stack, insights, hand-checked picks
+- [Audio, video & multimodal](cases/av.md): 300 works
+- [Model comparisons](cases/compare.md): 300 works
+- [3D & physics](cases/3d.md): 300 works
+- [Games & interactive](cases/games.md): 300 works
+- [Front-end UI & web design](cases/ui.md): 84 works
+- [Agents & automation](cases/agents.md): 98 works
+- [Creative visuals, SVG & shaders](cases/visuals.md): 114 works
+- [Official launch & benchmark demos](cases/official.md): 11 works
+- [Code engineering & algorithms](cases/engineering.md): 18 works
+- [Data visualization & animation](cases/dataviz.md): 10 works
+- [Education & science simulations](cases/education.md): 44 works
+- [More standouts](cases/more.md): 300 works
+- [data/cases.jsonl](data/cases.jsonl): one work per line, most viewed first
+- [data/index.json](data/index.json): full index as JSON

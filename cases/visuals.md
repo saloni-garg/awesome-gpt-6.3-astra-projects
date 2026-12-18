@@ -1,0 +1,969 @@
+# 🎨 Creative visuals, SVG & shaders
+
+114 works, most viewed first. [Back to the full list](../README.md)
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/teKa088/status/2131741919051137442"><img src="https://pbs.twimg.com/amplify_video_thumb/2131740989156929536/img/0JKbU8DydBYkcuZy.jpg" width="260" alt="Goku in Super Saiyan 3, drawn step by step"></a><br>
+<b><a href="https://x.com/teKa088/status/2131741919051137442">Goku in Super Saiyan 3, drawn step by step</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: Made in 5 minutes</sub><br>
+<sub><a href="https://x.com/teKa088">@teKa088</a> · 1.89M views · 4.4K likes · Dec 12</sub><br>
+<sub><a href="https://x.com/teKa088/status/2131741919051137442">Post</a> · <a href="https://video.twimg.com/amplify_video/2131740989156929536/vid/avc1/1280x720/VRjNibK7jfF2599w.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/spacework3690/status/2131606249628369096"><img src="https://pbs.twimg.com/amplify_video_thumb/2131606238437969920/img/qi8_i6dfLaoxaK64.jpg" width="260" alt="A drawing shown stroke by stroke"></a><br>
+<b><a href="https://x.com/spacework3690/status/2131606249628369096">A drawing shown stroke by stroke</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><a href="https://x.com/spacework3690">@spacework3690</a> · 1.37M views · 1.5K likes · Dec 12</sub><br>
+<sub><a href="https://x.com/spacework3690/status/2131606249628369096">Post</a> · <a href="https://video.twimg.com/amplify_video/2131606238437969920/vid/avc1/400x400/jDbbDTR6oNyWAPw5.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/petergostev/status/2131720868820656458"><img src="https://pbs.twimg.com/amplify_video_thumb/2131718597865041920/img/AjXs52Fpj1XvZzqK.jpg" width="260" alt="Ray-traced renders from a C++ renderer with BVH"></a><br>
+<b><a href="https://x.com/petergostev/status/2131720868820656458">Ray-traced renders from a C++ renderer with BVH</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: C++, SVG · author says: One shot by Astra; C++ renderer, 12 CPU threads, BVH; Rendered offline; site loads finished WebP images</sub><br>
+<sub><a href="https://x.com/petergostev">@petergostev</a> · 287K views · 2.3K likes · Dec 12</sub><br>
+<sub><a href="https://x.com/petergostev/status/2131720868820656458">Post</a> · <a href="https://video.twimg.com/amplify_video/2131718597865041920/vid/avc1/3840x2160/7HdTFw-VX2fDjAhH.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/BratDotAI/status/2132075566635372608"><img src="https://pbs.twimg.com/amplify_video_thumb/2131994707601338368/img/VwAJ199IUAPSPIx5.jpg" width="260" alt="A viral optical illusion in one shot"></a><br>
+<b><a href="https://x.com/BratDotAI/status/2132075566635372608">A viral optical illusion in one shot</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: One shot</sub><br>
+<sub><a href="https://x.com/BratDotAI">@BratDotAI</a> · 225K views · 1.1K likes · Dec 13</sub><br>
+<sub><a href="https://x.com/BratDotAI/status/2132075566635372608">Post</a> · <a href="https://video.twimg.com/amplify_video/2131994707601338368/vid/avc1/1080x1080/84bqY_G38nIkS1Dr.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Kiratchi0328/status/2131903887515038140"><img src="https://pbs.twimg.com/amplify_video_thumb/2131903808125214720/img/8EYaH7MrepbklwUu.jpg" width="260" alt="SVG and 3D design with Codex's official plugin"></a><br>
+<b><a href="https://x.com/Kiratchi0328/status/2131903887515038140">SVG and 3D design with Codex's official plugin</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Codex, SVG · author says: Used Codex's official SVG & 3D Design plugin</sub><br>
+<sub><a href="https://x.com/Kiratchi0328">@Kiratchi0328</a> · 162K views · 1.7K likes · Dec 13</sub><br>
+<sub><a href="https://x.com/Kiratchi0328/status/2131903887515038140">Post</a> · <a href="https://video.twimg.com/amplify_video/2131903808125214720/vid/avc1/1920x1080/fYqWOmSgWGXLZW-y.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/j4kcdq/status/2131519395314925694"><img src="https://pbs.twimg.com/amplify_video_thumb/2131507674412142592/img/e0kC2RFbm10HNOJD.jpg" width="260" alt="An ink-wash Chinese dragon in pure code"></a><br>
+<b><a href="https://x.com/j4kcdq/status/2131519395314925694">An ink-wash Chinese dragon in pure code</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><a href="https://x.com/j4kcdq">@j4kcdq</a> · 145K views · 1.2K likes · Dec 11</sub><br>
+<sub><a href="https://x.com/j4kcdq/status/2131519395314925694">Post</a> · <a href="https://video.twimg.com/amplify_video/2131507674412142592/vid/avc1/3840x2160/8rWhIiCa-Aes4IwA.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/cfenghub/status/2131912233974223012"><img src="https://pbs.twimg.com/amplify_video_thumb/2131786152868786176/img/H1zzyY2N2zHB-9xV.jpg" width="260" alt="A procedural 3D render pipeline in Python and GLSL"></a><br>
+<b><a href="https://x.com/cfenghub/status/2131912233974223012">A procedural 3D render pipeline in Python and GLSL</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Python, ModernGL, GLSL · author says: Built with Python, ModernGL and GLSL; Rendered on a laptop R780M integrated GPU; 2,400 native 4K frames</sub><br>
+<sub><a href="https://x.com/cfenghub">@cfenghub</a> · 119K views · 1.7K likes · Dec 13</sub><br>
+<sub><a href="https://x.com/cfenghub/status/2131912233974223012">Post</a> · <a href="https://video.twimg.com/amplify_video/2131786152868786176/vid/avc1/3840x2160/nrpOq_9fjwGWBk8V.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/lkzxst/status/2131732711031402751"><img src="https://pbs.twimg.com/media/HZVvfnXakAAiFja.jpg" width="260" alt="A 60fps speedpaint rebuilt to match an image exactly"></a><br>
+<b><a href="https://x.com/lkzxst/status/2131732711031402751">A 60fps speedpaint rebuilt to match an image exactly</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: Given an existing illustration to reverse-engineer</sub><br>
+<sub><a href="https://x.com/lkzxst">@lkzxst</a> · 72.6K views · 568 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/lkzxst/status/2131732711031402751">Post</a> · <a href="https://video.twimg.com/amplify_video/2131732587655938048/vid/avc1/1344x1792/m5mjwufCLQnCLS6u.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Majed_/status/2131999403351191805"><img src="https://pbs.twimg.com/amplify_video_thumb/2131999021132582912/img/V2s1iUSnI0ljZ0I9.jpg" width="260" alt="An optical illusion where a horse vanishes"></a><br>
+<b><a href="https://x.com/Majed_/status/2131999403351191805">An optical illusion where a horse vanishes</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><a href="https://x.com/Majed_">@Majed_</a> · 66.9K views · 60 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/Majed_/status/2131999403351191805">Post</a> · <a href="https://video.twimg.com/amplify_video/2131999021132582912/vid/avc1/804x1320/H1Xyor23FroOmkb3.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/AravSrinivas/status/2131794295946686700"><img src="https://pbs.twimg.com/amplify_video_thumb/2131794178963300352/img/lqpe4q801aFIY4nP.jpg" width="260" alt="Fable 5.2 orchestrating Astra subagents in Perplexity"></a><br>
+<b><a href="https://x.com/AravSrinivas/status/2131794295946686700">Fable 5.2 orchestrating Astra subagents in Perplexity</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Perplexity, Three.js, GLSL, ElevenLabs, Blender · author says: Fable 5.2 orchestrated Astra Max-effort subagents; Three.js and GLSL shaders rendered on cloud GPUs; Music via ElevenLabs API</sub><br>
+<sub><a href="https://x.com/AravSrinivas">@AravSrinivas</a> · 60K views · 862 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/AravSrinivas/status/2131794295946686700">Post</a> · <a href="https://video.twimg.com/amplify_video/2131794178963300352/vid/avc1/1920x1080/yy1e9BBqTK77s5kW.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/hajimetwi3/status/2132131703481360391"><img src="https://pbs.twimg.com/amplify_video_thumb/2132130185730527232/img/7x1oRdJsFcObg_lt.jpg" width="260" alt="A 3D avatar written in C++ in Codex cloud"></a><br>
+<b><a href="https://x.com/hajimetwi3/status/2132131703481360391">A 3D avatar written in C++ in Codex cloud</a></b><br>
+<sub><code>💬 Prompt</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Codex, C++, Blender, SVG · author says: Codex Cloud, Astra Max setting, written in C++; No Blender used; 1.2 hours of work so far · prompt: “お仕事内容は、C++を使って3Dアバターの生成する事だよ。”</sub><br>
+<sub><a href="https://x.com/hajimetwi3">@hajimetwi3</a> · 57.4K views · 706 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/hajimetwi3/status/2132131703481360391">Post</a> · <a href="https://video.twimg.com/amplify_video/2132130185730527232/vid/avc1/714x832/xGbvfm0_b2xMRllf.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/linaqruf_/status/2131811265928729007"><img src="https://pbs.twimg.com/amplify_video_thumb/2131811204075261952/img/fJ8iCYBz6Cqwb0Eu.jpg" width="260" alt="Asking the model to draw an image and fix errors"></a><br>
+<b><a href="https://x.com/linaqruf_/status/2131811265928729007">Asking the model to draw an image and fix errors</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><a href="https://x.com/linaqruf_">@linaqruf_</a> · 44K views · 768 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/linaqruf_/status/2131811265928729007">Post</a> · <a href="https://video.twimg.com/amplify_video/2131811204075261952/vid/avc1/1410x1216/e-IC4Xrnfm4LupSe.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/taiyo_ai_gakuse/status/2131679502229282925"><img src="https://pbs.twimg.com/amplify_video_thumb/2131679032009949184/img/jK2Tozv1rxJBIBPw.jpg" width="260" alt="Wave rendering in C++ and Metal"></a><br>
+<b><a href="https://x.com/taiyo_ai_gakuse/status/2131679502229282925">Wave rendering in C++ and Metal</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: C++, Metal · author says: Made with C++ and Metal</sub><br>
+<sub><a href="https://x.com/taiyo_ai_gakuse">@taiyo_ai_gakuse</a> · 38.9K views · 711 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/taiyo_ai_gakuse/status/2131679502229282925">Post</a> · <a href="https://video.twimg.com/amplify_video/2131679032009949184/vid/avc1/3024x1898/A5MCWIDVzamGfhM8.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/VeknQAQ/status/2130182468838039883"><img src="https://pbs.twimg.com/amplify_video_thumb/2130182079476621312/img/NuGiNMIIzeZjd66Q.jpg" width="260" alt="A four-color pelican written in code"></a><br>
+<b><a href="https://x.com/VeknQAQ/status/2130182468838039883">A four-color pelican written in code</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><a href="https://x.com/VeknQAQ">@VeknQAQ</a> · 33.3K views · 95 likes · Dec 8</sub><br>
+<sub><a href="https://x.com/VeknQAQ/status/2130182468838039883">Post</a> · <a href="https://video.twimg.com/amplify_video/2130182079476621312/vid/avc1/3840x2160/-MwvYw9y-GonQzza.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Gorden_Sun/status/2131745087348683091"><img src="https://pbs.twimg.com/amplify_video_thumb/2131744768871006208/img/kDtps8NRfchAER8j.jpg" width="260" alt="How 2D drawing videos are really made"></a><br>
+<b><a href="https://x.com/Gorden_Sun/status/2131745087348683091">How 2D drawing videos are really made</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: First video: GPT image, then 6.3 simulates drawing it; Second video: 6.3 draws stroke by stroke</sub><br>
+<sub><a href="https://x.com/Gorden_Sun">@Gorden_Sun</a> · 25.4K views · 137 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/Gorden_Sun/status/2131745087348683091">Post</a> · <a href="https://video.twimg.com/amplify_video/2131744768871006208/vid/avc1/1440x1440/pGfr_UJHXGbDy2dQ.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Anukhan3220/status/2132106287404216641"><img src="https://pbs.twimg.com/amplify_video_thumb/2132106259122016256/img/nqk0dwXuGtEd4Ylm.jpg" width="260" alt="A viral optical illusion made in one shot"></a><br>
+<b><a href="https://x.com/Anukhan3220/status/2132106287404216641">A viral optical illusion made in one shot</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><a href="https://x.com/Anukhan3220">@Anukhan3220</a> · 17.5K views · 295 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/Anukhan3220/status/2132106287404216641">Post</a> · <a href="https://video.twimg.com/amplify_video/2132106259122016256/vid/avc1/400x368/yzGjAgHzxpePL4Fr.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Ada_Lovelace49/status/2132086832901005434"><img src="https://pbs.twimg.com/amplify_video_thumb/2132086079159476224/img/5GbZbw37qMDmSgo_.jpg" width="260" alt="A digital drawing cleaned up by the model"></a><br>
+<b><a href="https://x.com/Ada_Lovelace49/status/2132086832901005434">A digital drawing cleaned up by the model</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Clip Studio Paint · author says: Original drawing made in CLIP STUDIO</sub><br>
+<sub><a href="https://x.com/Ada_Lovelace49">@Ada_Lovelace49</a> · 17.2K views · 130 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/Ada_Lovelace49/status/2132086832901005434">Post</a> · <a href="https://video.twimg.com/amplify_video/2132086079159476224/vid/avc1/1440x1440/2yS6BPFYdodO5vOu.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/leo114119/status/2131652776677589242"><img src="https://pbs.twimg.com/amplify_video_thumb/2131618903927463936/img/KdGstGXC0LdOV3t1.jpg" width="260" alt="An anime illustration redrawn in pure SVG"></a><br>
+<b><a href="https://x.com/leo114119/status/2131652776677589242">An anime illustration redrawn in pure SVG</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: SVG · author says: Drawn entirely in pure SVG code; Original image shown top right</sub><br>
+<sub><a href="https://x.com/leo114119">@leo114119</a> · 17K views · 209 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/leo114119/status/2131652776677589242">Post</a> · <a href="https://video.twimg.com/amplify_video/2131618903927463936/vid/avc1/1890x850/H39ksNhnMTYLhZ0e.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/MichaelLee009/status/2129485302754382173"><img src="https://pbs.twimg.com/amplify_video_thumb/2129480784755232768/img/RZA_2sbR_oUP6QOY.jpg" width="260" alt="A pelican on a bicycle"></a><br>
+<b><a href="https://x.com/MichaelLee009/status/2129485302754382173">A pelican on a bicycle</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><a href="https://x.com/MichaelLee009">@MichaelLee009</a> · 16.7K views · 67 likes · Dec 6</sub><br>
+<sub><a href="https://x.com/MichaelLee009/status/2129485302754382173">Post</a> · <a href="https://video.twimg.com/amplify_video/2129480784755232768/vid/avc1/1280x720/APwhw0QSgI2_ddBE.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/linlin454136/status/2131742257846038613"><img src="https://pbs.twimg.com/amplify_video_thumb/2131742087746043904/img/BnxsI1ep9tlB7Hfg.jpg" width="260" alt="A Jiuzhaigou photo extended by the model"></a><br>
+<b><a href="https://x.com/linlin454136/status/2131742257846038613">A Jiuzhaigou photo extended by the model</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: Started from the author's own Jiuzhaigou photo; Author only drew a box to fill</sub><br>
+<sub><a href="https://x.com/linlin454136">@linlin454136</a> · 15.5K views · 45 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/linlin454136/status/2131742257846038613">Post</a> · <a href="https://video.twimg.com/amplify_video/2131742087746043904/vid/avc1/1152x2048/XEYg96NIafv9gyrl.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/UFO2002616/status/2131486336083509299"><img src="https://pbs.twimg.com/amplify_video_thumb/2131486295264579584/img/N4QvhlpsYF-Ek6Au.jpg" width="260" alt="A painting made by steering the mouse in Paint"></a><br>
+<b><a href="https://x.com/UFO2002616/status/2131486336083509299">A painting made by steering the mouse in Paint</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Microsoft Paint · author says: Painted in Windows Paint by controlling the mouse</sub><br>
+<sub><a href="https://x.com/UFO2002616">@UFO2002616</a> · 15.1K views · 125 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/UFO2002616/status/2131486336083509299">Post</a> · <a href="https://video.twimg.com/amplify_video/2131486295264579584/vid/avc1/1920x1080/Gv9ea-_hnfpvWTac.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/0xTanlang/status/2131677747907031503"><img src="https://pbs.twimg.com/amplify_video_thumb/2131676535640014849/img/GrkYIoh5u-ZWbeBf.jpg" width="260" alt="An ink-wash Azure Dragon animation in code"></a><br>
+<b><a href="https://x.com/0xTanlang/status/2131677747907031503">An ink-wash Azure Dragon animation in code</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: Made with code only</sub><br>
+<sub><a href="https://x.com/0xTanlang">@0xTanlang</a> · 15K views · 51 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/0xTanlang/status/2131677747907031503">Post</a> · <a href="https://video.twimg.com/amplify_video/2131676535640014849/vid/avc1/1920x1080/xDLArzR0RIqhX-WR.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/microdurian/status/2131678000555164074"><img src="https://pbs.twimg.com/amplify_video_thumb/2131677969961947136/img/zvb2CTRE-RyKa3R7.jpg" width="260" alt="Letting the model loose on a paint canvas"></a><br>
+<b><a href="https://x.com/microdurian/status/2131678000555164074">Letting the model loose on a paint canvas</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: Given a paint canvas to work on</sub><br>
+<sub><a href="https://x.com/microdurian">@microdurian</a> · 14.8K views · 114 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/microdurian/status/2131678000555164074">Post</a> · <a href="https://video.twimg.com/amplify_video/2131677969961947136/vid/avc1/720x1080/IG4IuiWtPHFg12C8.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/NFT_Chen/status/2131539385703350534"><img src="https://pbs.twimg.com/amplify_video_thumb/2131539323287932928/img/6TTZmtCWf58d8tJS.jpg" width="260" alt="A sea train in anime style, in pure front-end code"></a><br>
+<b><a href="https://x.com/NFT_Chen/status/2131539385703350534">A sea train in anime style, in pure front-end code</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: Human gave one note: make the sea livelier; Model chose water motion, train path and camera; Pure front-end code</sub><br>
+<sub><a href="https://x.com/NFT_Chen">@NFT_Chen</a> · 14.4K views · 60 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/NFT_Chen/status/2131539385703350534">Post</a> · <a href="https://video.twimg.com/amplify_video/2131539323287932928/vid/avc1/1280x720/NLd2GiL9vk_J8lR6.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/leo114119/status/2129813638718644615"><img src="https://pbs.twimg.com/amplify_video_thumb/2129813327723552768/img/8Ndv8nByvYd_dYkt.jpg" width="260" alt="An animation from an early test, set against Fable 5.2"></a><br>
+<b><a href="https://x.com/leo114119/status/2129813638718644615">An animation from an early test, set against Fable 5.2</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Codex · vs Claude Fable · author says: Ran in Codex (early test as "Astra Next")</sub><br>
+<sub><a href="https://x.com/leo114119">@leo114119</a> · 12.6K views · 30 likes · Dec 7</sub><br>
+<sub><a href="https://x.com/leo114119/status/2129813638718644615">Post</a> · <a href="https://video.twimg.com/amplify_video/2129813327723552768/vid/avc1/1920x2280/283V0gw8QklsAnfm.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/leonyann777/status/2131563045885514203"><img src="https://pbs.twimg.com/amplify_video_thumb/2131561945623093248/img/at_6R50LdENPFiEq.jpg" width="260" alt="Ink-wash Hangzhou in pure code"></a><br>
+<b><a href="https://x.com/leonyann777/status/2131563045885514203">Ink-wash Hangzhou in pure code</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: Pure code, direct output</sub><br>
+<sub><a href="https://x.com/leonyann777">@leonyann777</a> · 11.3K views · 33 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/leonyann777/status/2131563045885514203">Post</a> · <a href="https://video.twimg.com/amplify_video/2131561945623093248/vid/avc1/3840x1920/pO8voF-cGTty5STr.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/airekeblz/status/2131719325484773400"><img src="https://pbs.twimg.com/amplify_video_thumb/2131719266017878016/img/YuYn3bh12yfL_Qmg.jpg" width="260" alt="SVG and 3D code tests that ran first time"></a><br>
+<b><a href="https://x.com/airekeblz/status/2131719325484773400">SVG and 3D code tests that ran first time</a></b><br>
+<sub><code>▶ Live demo</code> <code>● Open it</code></sub><br>
+<sub><b>How it was made</b>: SVG · author says: SVG came out right in one pass; 3D code ran with zero edits</sub><br>
+<sub><a href="https://x.com/airekeblz">@airekeblz</a> · 11K views · 34 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/airekeblz/status/2131719325484773400">Post</a> · <a href="https://video.twimg.com/amplify_video/2131719266017878016/vid/avc1/960x540/QwyIw7HayhLuUO11.mp4">▶ Watch (MP4)</a> · <a href="https://idc-new.ulzix.com/svcaittokens/models/11"><b>▶ Demo</b></a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/icreatelife/status/2131786153502138770"><img src="https://pbs.twimg.com/amplify_video_thumb/2131786082672852992/img/T4T94Cs6GeCUY_Wb.jpg" width="260" alt="The growth of a tree from one prompt"></a><br>
+<b><a href="https://x.com/icreatelife/status/2131786153502138770">The growth of a tree from one prompt</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: Made with one prompt; Took 5 minutes</sub><br>
+<sub><a href="https://x.com/icreatelife">@icreatelife</a> · 10.9K views · 171 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/icreatelife/status/2131786153502138770">Post</a> · <a href="https://video.twimg.com/amplify_video/2131786082672852992/vid/avc1/1920x1080/QdRpsJXMsVmVTRsy.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Jason23818126/status/2131738622248489442"><img src="https://pbs.twimg.com/amplify_video_thumb/2131736873601249280/img/Az348d16S-OmEPvM.jpg" width="260" alt="A pure-code pixel animation in about ten minutes"></a><br>
+<b><a href="https://x.com/Jason23818126/status/2131738622248489442">A pure-code pixel animation in about ten minutes</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: Pure-code pixel animation; 75 seconds, 2,250 frames, about 10 minutes</sub><br>
+<sub><a href="https://x.com/Jason23818126">@Jason23818126</a> · 10.9K views · 44 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/Jason23818126/status/2131738622248489442">Post</a> · <a href="https://video.twimg.com/amplify_video/2131736873601249280/vid/avc1/1920x1080/gLVXRNNUUlnG1rOu.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/servasyy_ai/status/2131534134640316646"><img src="https://pbs.twimg.com/amplify_video_thumb/2131533954352361472/img/jXmD1XVAX7vmh96K.jpg" width="260" alt="A watch with metal reflections drawn in code"></a><br>
+<b><a href="https://x.com/servasyy_ai/status/2131534134640316646">A watch with metal reflections drawn in code</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: Watch and its metal reflections drawn in code</sub><br>
+<sub><a href="https://x.com/servasyy_ai">@servasyy_ai</a> · 8.8K views · 14 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/servasyy_ai/status/2131534134640316646">Post</a> · <a href="https://video.twimg.com/amplify_video/2131533954352361472/vid/avc1/1080x1080/1EROBbHglCkXE71q.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/piazzzzzz/status/2129225143725719981"><img src="https://pbs.twimg.com/amplify_video_thumb/2129223800797732864/img/8TDoIq6o3AQFXTaQ.jpg" width="260" alt="A pelican on a bicycle, 6.2 against the new model"></a><br>
+<b><a href="https://x.com/piazzzzzz/status/2129225143725719981">A pelican on a bicycle, 6.2 against the new model</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Codex · vs GPT-6.2 · author says: Codex, highest reasoning level; Took about 30 minutes</sub><br>
+<sub><a href="https://x.com/piazzzzzz">@piazzzzzz</a> · 7.8K views · 42 likes · Dec 5</sub><br>
+<sub><a href="https://x.com/piazzzzzz/status/2129225143725719981">Post</a> · <a href="https://video.twimg.com/amplify_video/2129223800797732864/vid/avc1/1600x2072/JGuvkFdtJN_oyggD.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Angaisb_/status/2131679842412425635"><img src="https://pbs.twimg.com/amplify_video_thumb/2131679790511869952/img/Y22LOYSX8s_-SPWw.jpg" width="260" alt="A pixel art clip"></a><br>
+<b><a href="https://x.com/Angaisb_/status/2131679842412425635">A pixel art clip</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><a href="https://x.com/Angaisb_">@Angaisb_</a> · 7.4K views · 281 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/Angaisb_/status/2131679842412425635">Post</a> · <a href="https://video.twimg.com/amplify_video/2131679790511869952/vid/avc1/3840x2160/SmxAyivnqAwJJNk-.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/CodeByPoonam/status/2131713738000699435"><img src="https://pbs.twimg.com/amplify_video_thumb/2131713718732083200/img/nk4uyxh0lzTS08Q9.jpg" width="260" alt="A painting of Sam Altman made by the model"></a><br>
+<b><a href="https://x.com/CodeByPoonam/status/2131713738000699435">A painting of Sam Altman made by the model</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><a href="https://x.com/CodeByPoonam">@CodeByPoonam</a> · 7.1K views · 64 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/CodeByPoonam/status/2131713738000699435">Post</a> · <a href="https://video.twimg.com/amplify_video/2131713718732083200/vid/avc1/1296x1080/YirgjdHtHLjzPeNt.mp4?tag=16">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/evgenia_vibes/status/2132115223246946673"><img src="https://pbs.twimg.com/amplify_video_thumb/2132115152732307456/img/Pb_BKFHhiwoFyOSH.jpg" width="260" alt="An optical illusion video"></a><br>
+<b><a href="https://x.com/evgenia_vibes/status/2132115223246946673">An optical illusion video</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><a href="https://x.com/evgenia_vibes">@evgenia_vibes</a> · 6.8K views · 60 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/evgenia_vibes/status/2132115223246946673">Post</a> · <a href="https://video.twimg.com/amplify_video/2132115152732307456/vid/avc1/624x1280/UuVMSyMC44h93U9Z.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/shotatykr/status/2131972706480636413"><img src="https://pbs.twimg.com/amplify_video_thumb/2131972686532546560/img/3kJcw_RtL7Eot_9k.jpg" width="260" alt="An ink-painting flythrough moved to Shibuya"></a><br>
+<b><a href="https://x.com/shotatykr/status/2131972706480636413">An ink-painting flythrough moved to Shibuya</a></b><br>
+<sub><code>💬 Prompt</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Blender, Cycles · author says: Started from open-source ink-painting flythrough code; Model switched to Blender Cycles on its own; No video generation AI used · prompt: “渋谷で。”</sub><br>
+<sub><a href="https://x.com/shotatykr">@shotatykr</a> · 6.3K views · 15 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/shotatykr/status/2131972706480636413">Post</a> · <a href="https://video.twimg.com/amplify_video/2131972686532546560/vid/avc1/1280x536/y0x1xtLl0dHVdivk.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/ivanfioravanti/status/2131621317094875325"><img src="https://pbs.twimg.com/amplify_video_thumb/2131607945452351488/img/gXoJCVvhZroGLJgY.jpg" width="260" alt="A Swift and Metal demo for an M5 Max"></a><br>
+<b><a href="https://x.com/ivanfioravanti/status/2131621317094875325">A Swift and Metal demo for an M5 Max</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Swift, Metal, C++ · author says: Ultra setting; built for the author's M5 Max; Executable plus shaders total 271 KB; No external assets</sub><br>
+<sub><a href="https://x.com/ivanfioravanti">@ivanfioravanti</a> · 5.7K views · 97 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/ivanfioravanti/status/2131621317094875325">Post</a> · <a href="https://video.twimg.com/amplify_video/2131607945452351488/vid/avc1/1920x1080/ubTOTnA_NMDMH4AF.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/_mtrx_/status/2131900358184091724"><img src="https://pbs.twimg.com/amplify_video_thumb/2131899115512487936/img/LPmwcUBmVYTLd9cp.jpg" width="260" alt="A short film made from shader code"></a><br>
+<b><a href="https://x.com/_mtrx_/status/2131900358184091724">A short film made from shader code</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: WebGL 2 · author says: Only WebGL 2 used; No 3D models used; Just under 4,000 lines of shader code</sub><br>
+<sub><a href="https://x.com/_mtrx_">@_mtrx_</a> · 5.7K views · 39 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/_mtrx_/status/2131900358184091724">Post</a> · <a href="https://video.twimg.com/amplify_video/2131899115512487936/vid/avc1/3840x2160/Mp8WWwAzWhOu9T9B.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/emptiset/status/2131478946982297738"><img src="https://pbs.twimg.com/amplify_video_thumb/2131477918060871680/img/pC9XZ1gCUSvfuiGK.jpg" width="260" alt="The pelican test on Max"></a><br>
+<b><a href="https://x.com/emptiset/status/2131478946982297738">The pelican test on Max</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: On Max, took 13 min 31 s</sub><br>
+<sub><a href="https://x.com/emptiset">@emptiset</a> · 5.2K views · 3 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/emptiset/status/2131478946982297738">Post</a> · <a href="https://video.twimg.com/amplify_video/2131477918060871680/vid/avc1/2342x1612/NhgCgq_IvVgPjCwo.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/evanpunk2077/status/2131707636202783182"><img src="https://pbs.twimg.com/amplify_video_thumb/2131679335665065984/img/lafx8EqmSJpyzJy_.jpg" width="260" alt="A drawing simulated stroke by stroke in code"></a><br>
+<b><a href="https://x.com/evanpunk2077/status/2131707636202783182">A drawing simulated stroke by stroke in code</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Codex, ImageGen, C++ · author says: Image generated first, then drawing simulated in code; Line art alone took 321 strokes</sub><br>
+<sub><a href="https://x.com/evanpunk2077">@evanpunk2077</a> · 5K views · 54 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/evanpunk2077/status/2131707636202783182">Post</a> · <a href="https://video.twimg.com/amplify_video/2131679335665065984/vid/avc1/1024x1536/rKEKUwRF83GcyeWm.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/de_nier_ai/status/2131543331243208716"><img src="https://pbs.twimg.com/amplify_video_thumb/2131543167145299968/img/Y34cW6y3vrWlyy8z.jpg" width="260" alt="A 30-second procedural piece with music"></a><br>
+<b><a href="https://x.com/de_nier_ai/status/2131543331243208716">A 30-second procedural piece with music</a></b><br>
+<sub><code>💬 Prompt</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: Prompted for 30s with music, procedural, no media-gen tools · prompt: “30秒尺、BGM付き、メディア生成系ツールは使わずにプロシージャルに実装”</sub><br>
+<sub><a href="https://x.com/de_nier_ai">@de_nier_ai</a> · 5K views · 54 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/de_nier_ai/status/2131543331243208716">Post</a> · <a href="https://video.twimg.com/amplify_video/2131543167145299968/vid/avc1/1920x1080/0GOtqWUXpB_BWtaI.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/gabrielchua/status/2131581548998840666"><img src="https://pbs.twimg.com/amplify_video_thumb/2131581214821904384/img/7GQvSBYugrlErPRs.jpg" width="260" alt="A visual in one HTML file under 100 KB"></a><br>
+<b><a href="https://x.com/gabrielchua/status/2131581548998840666">A visual in one HTML file under 100 KB</a></b><br>
+<sub><code>💬 Prompt</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: Extra High setting; Single HTML file under 100KB · prompt: “Without any skills/imagegen/referencing old chats, create the coolest visual you can create in a single HTML file <100KB”</sub><br>
+<sub><a href="https://x.com/gabrielchua">@gabrielchua</a> · 4.6K views · 71 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/gabrielchua/status/2131581548998840666">Post</a> · <a href="https://video.twimg.com/amplify_video/2131581214821904384/vid/avc1/1920x1080/U1r2uBbWwAy5041c.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/FiniYang/status/2131974820321706037"><img src="https://pbs.twimg.com/amplify_video_thumb/2131973574693130240/img/55_4OMtM1sndWOBQ.jpg" width="260" alt="An ink-wash short with a drop of ink in a teacup"></a><br>
+<b><a href="https://x.com/FiniYang/status/2131974820321706037">An ink-wash short with a drop of ink in a teacup</a></b><br>
+<sub><code>💬 Prompt</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Codex · author says: Pure code, 20-second short; Visuals and music computed by code · prompt: “请用纯代码创作一支 20 秒的中国水墨艺术短片《山河入盏》”</sub><br>
+<sub><a href="https://x.com/FiniYang">@FiniYang</a> · 4.5K views · 49 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/FiniYang/status/2131974820321706037">Post</a> · <a href="https://video.twimg.com/amplify_video/2131973574693130240/vid/avc1/1920x1080/EF40T-2sxyVCyjCt.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/YxzRainy/status/2131686999731953836"><img src="https://pbs.twimg.com/amplify_video_thumb/2131681032974086144/img/z9jid9jetDN4kkVQ.jpg" width="260" alt="A 2D pelican drawn by the model"></a><br>
+<b><a href="https://x.com/YxzRainy/status/2131686999731953836">A 2D pelican drawn by the model</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><a href="https://x.com/YxzRainy">@YxzRainy</a> · 4.3K views · 53 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/YxzRainy/status/2131686999731953836">Post</a> · <a href="https://video.twimg.com/amplify_video/2131681032974086144/vid/avc1/1920x1080/f1Av-NacguD8LTKl.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/shaunralston/status/2131615412878189024"><img src="https://pbs.twimg.com/amplify_video_thumb/2131614470288142336/img/pXxzOjd7UcosW4JC.jpg" width="260" alt="A 12-second cartoon in a Game Boy Color ROM"></a><br>
+<b><a href="https://x.com/shaunralston/status/2131615412878189024">A 12-second cartoon in a Game Boy Color ROM</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Codex · author says: Made with Codex; 12-second cartoon in a 512 KB GBC ROM; 160 × 144 pixel resolution</sub><br>
+<sub><a href="https://x.com/shaunralston">@shaunralston</a> · 4.1K views · 99 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/shaunralston/status/2131615412878189024">Post</a> · <a href="https://video.twimg.com/amplify_video/2131614470288142336/vid/avc1/1044x1856/nIlVz2Tn7sbbzGbd.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Angaisb_/status/2131782398870217077"><img src="https://pbs.twimg.com/amplify_video_thumb/2131782111237480448/img/OoSv4W5Ywv3wuwbS.jpg" width="260" alt="A cell soup that evolves into surviving creatures"></a><br>
+<b><a href="https://x.com/Angaisb_/status/2131782398870217077">A cell soup that evolves into surviving creatures</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><a href="https://x.com/Angaisb_">@Angaisb_</a> · 4.1K views · 72 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/Angaisb_/status/2131782398870217077">Post</a> · <a href="https://video.twimg.com/amplify_video/2131782111237480448/vid/avc1/1920x1080/Uj9GKClRFxziTgZm.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/ChaseBrowe32432/status/2131836992593985663"><img src="https://pbs.twimg.com/amplify_video_thumb/2131836895051321344/img/0xAgRgn67GbKxo6H.jpg" width="260" alt="What the model gives you when you ask for water"></a><br>
+<b><a href="https://x.com/ChaseBrowe32432/status/2131836992593985663">What the model gives you when you ask for water</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><a href="https://x.com/ChaseBrowe32432">@ChaseBrowe32432</a> · 4.1K views · 44 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/ChaseBrowe32432/status/2131836992593985663">Post</a> · <a href="https://video.twimg.com/amplify_video/2131836895051321344/vid/avc1/1954x1854/JQVNAiRxIU4oWwhg.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/grmchn4ai/status/2131913181648044124"><img src="https://pbs.twimg.com/amplify_video_thumb/2131909556385284096/img/npAevYJvtfOegail.jpg" width="260" alt="Animating a character from a single illustration"></a><br>
+<b><a href="https://x.com/grmchn4ai/status/2131913181648044124">Animating a character from a single illustration</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Nano Banana 3 · author says: Nano Banana 3 split parts; Astra arranged them Live2D-style; Hands in 3D, face and body kept 2D</sub><br>
+<sub><a href="https://x.com/grmchn4ai">@grmchn4ai</a> · 4K views · 35 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/grmchn4ai/status/2131913181648044124">Post</a> · <a href="https://video.twimg.com/amplify_video/2131909556385284096/vid/avc1/1922x1904/rB0n0NDUm9O9b7uO.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/nayuengin/status/2131482349670166902"><img src="https://pbs.twimg.com/amplify_video_thumb/2131482160016293888/img/btFduFZNmQEyeuBb.jpg" width="260" alt="A cinematic code animation in one HTML file"></a><br>
+<b><a href="https://x.com/nayuengin/status/2131482349670166902">A cinematic code animation in one HTML file</a></b><br>
+<sub><code>💬 Prompt</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: Prompt asked for a single HTML file; No external libraries or files · prompt: “単一の HTML ファイルだけで動く、映画のようなコードアニメーションを作ってください。”</sub><br>
+<sub><a href="https://x.com/nayuengin">@nayuengin</a> · 3.8K views · 39 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/nayuengin/status/2131482349670166902">Post</a> · <a href="https://video.twimg.com/amplify_video/2131482160016293888/vid/avc1/1280x720/Y8teHuKNVgGNTxAd.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/YxzRainy/status/2132042344832893180"><img src="https://pbs.twimg.com/amplify_video_thumb/2132041261565820928/img/ggwxYl27CKyOI-_m.jpg" width="260" alt="A little frog heads for the end of the sea"></a><br>
+<b><a href="https://x.com/YxzRainy/status/2132042344832893180">A little frog heads for the end of the sea</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: Pure code</sub><br>
+<sub><a href="https://x.com/YxzRainy">@YxzRainy</a> · 3.6K views · 64 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/YxzRainy/status/2132042344832893180">Post</a> · <a href="https://video.twimg.com/amplify_video/2132041261565820928/vid/avc1/1280x720/1WAJhYIXrUNHHZPe.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Cranefomo/status/2131816645421064517"><img src="https://pbs.twimg.com/amplify_video_thumb/2131816221515337728/img/_JWNOEomeSqR28Ea.jpg" width="260" alt="An optical illusion made on request"></a><br>
+<b><a href="https://x.com/Cranefomo/status/2131816645421064517">An optical illusion made on request</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><a href="https://x.com/Cranefomo">@Cranefomo</a> · 3.5K views · 31 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/Cranefomo/status/2131816645421064517">Post</a> · <a href="https://video.twimg.com/amplify_video/2131816221515337728/vid/avc1/1080x1350/K8h-tOjSTM0oLxnG.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/defimeron/status/2131890252306391347"><img src="https://pbs.twimg.com/amplify_video_thumb/2131890146731585536/img/860pQoU4JyQbDI7y.jpg" width="260" alt="A gray floor turning into a lake with Seedance 2.5"></a><br>
+<b><a href="https://x.com/defimeron/status/2131890252306391347">A gray floor turning into a lake with Seedance 2.5</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Seedance 2.5 · author says: Seedance 2.5 turned a gray floor into a lake</sub><br>
+<sub><a href="https://x.com/defimeron">@defimeron</a> · 3.4K views · 6 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/defimeron/status/2131890252306391347">Post</a> · <a href="https://video.twimg.com/amplify_video/2131890146731585536/vid/avc1/3840x2160/ogr-IUb3JRR3dr9m.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/tkm_hmng8/status/2131700242240442589"><img src="https://pbs.twimg.com/amplify_video_thumb/2131699821623021568/img/XSkN_SoJ_OhSuTcy.jpg" width="260" alt="Dandelion fluff as fireworks"></a><br>
+<b><a href="https://x.com/tkm_hmng8/status/2131700242240442589">Dandelion fluff as fireworks</a></b><br>
+<sub><code>▶ Live demo</code> <code>● Open it</code></sub><br>
+<sub><a href="https://x.com/tkm_hmng8">@tkm_hmng8</a> · 3.3K views · 22 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/tkm_hmng8/status/2131700242240442589">Post</a> · <a href="https://video.twimg.com/amplify_video/2131699821623021568/vid/avc1/1080x1920/bHeQAvnWxRg31cvm.mp4">▶ Watch (MP4)</a> · <a href="https://supernatural-ft.vercel.app/dandelion-fireworks/"><b>▶ Demo</b></a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Designabe1/status/2132080848388436080"><img src="https://pbs.twimg.com/amplify_video_thumb/2132080824241803264/img/xVWB0pLykteLC10L.jpg" width="260" alt="A sketch-to-perspective drawing timelapse"></a><br>
+<b><a href="https://x.com/Designabe1/status/2132080848388436080">A sketch-to-perspective drawing timelapse</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: Made with a single prompt</sub><br>
+<sub><a href="https://x.com/Designabe1">@Designabe1</a> · 3.3K views · 23 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/Designabe1/status/2132080848388436080">Post</a> · <a href="https://video.twimg.com/amplify_video/2132080824241803264/vid/avc1/1206x666/XZkDKmf2dGf-O2Ek.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/korodesign/status/2131762211412717979"><img src="https://pbs.twimg.com/amplify_video_thumb/2131760427482951680/img/5bz0tSWc2SU0WmXI.jpg" width="260" alt="A magic wand effect that actually works"></a><br>
+<b><a href="https://x.com/korodesign/status/2131762211412717979">A magic wand effect that actually works</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: C++ · author says: Traced the wand tip's path; effects in C++</sub><br>
+<sub><a href="https://x.com/korodesign">@korodesign</a> · 3K views · 31 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/korodesign/status/2131762211412717979">Post</a> · <a href="https://video.twimg.com/amplify_video/2131760427482951680/vid/avc1/1920x1080/WzFVFxWZGmqvJJzc.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/leaf_sanren/status/2132140258196443517"><img src="https://pbs.twimg.com/amplify_video_thumb/2132139991228923904/img/OXmKRrcRh2YsNLai.jpg" width="260" alt="A Musk portrait made from 10,000 potato figures"></a><br>
+<b><a href="https://x.com/leaf_sanren/status/2132140258196443517">A Musk portrait made from 10,000 potato figures</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><a href="https://x.com/leaf_sanren">@leaf_sanren</a> · 2.9K views · 24 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/leaf_sanren/status/2132140258196443517">Post</a> · <a href="https://video.twimg.com/amplify_video/2132139991228923904/vid/avc1/1080x1080/ue2hff2HUCtLa1Za.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Mileson07/status/2131621136991650046"><img src="https://pbs.twimg.com/amplify_video_thumb/2131619719321108480/img/AOUNc4QbEZNUS_QD.jpg" width="260" alt="A pelican on a bicycle"></a><br>
+<b><a href="https://x.com/Mileson07/status/2131621136991650046">A pelican on a bicycle</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: One prompt, 30 minutes</sub><br>
+<sub><a href="https://x.com/Mileson07">@Mileson07</a> · 2.3K views · 14 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/Mileson07/status/2131621136991650046">Post</a> · <a href="https://video.twimg.com/amplify_video/2131619719321108480/vid/avc1/3840x2160/wKVcYaq-hSmIh6Qx.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/AnikaCodes/status/2131496466455871739"><img src="https://pbs.twimg.com/amplify_video_thumb/2131496389792374784/img/glCqIh8K6pW-D-tZ.jpg" width="260" alt="A pelican riding a horse"></a><br>
+<b><a href="https://x.com/AnikaCodes/status/2131496466455871739">A pelican riding a horse</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: Stopped when the usage limit ran out</sub><br>
+<sub><a href="https://x.com/AnikaCodes">@AnikaCodes</a> · 2.2K views · 70 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/AnikaCodes/status/2131496466455871739">Post</a> · <a href="https://video.twimg.com/amplify_video/2131496389792374784/vid/avc1/1080x1350/P0UR2mE3vKeGl-EW.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/MrTacticalX/status/2131520787115049238"><img src="https://pbs.twimg.com/amplify_video_thumb/2131520587231076352/img/LXr74Wafn3AqKpm5.jpg" width="260" alt="An oil painting made of 69,208 brush strokes"></a><br>
+<b><a href="https://x.com/MrTacticalX/status/2131520787115049238">An oil painting made of 69,208 brush strokes</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: Took 21 minutes; Cost $3.89; Painted stroke by stroke: 69,208 brush strokes</sub><br>
+<sub><a href="https://x.com/MrTacticalX">@MrTacticalX</a> · 2.2K views · 41 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/MrTacticalX/status/2131520787115049238">Post</a> · <a href="https://video.twimg.com/amplify_video/2131520587231076352/vid/avc1/1080x1350/h_zLXFSetNkDdk97.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/leo114119/status/2131524442060939668"><img src="https://pbs.twimg.com/amplify_video_thumb/2131517142466220032/img/vJSY9XqRBYeoPyvc.jpg" width="260" alt="A realistic pelican-on-a-bicycle test"></a><br>
+<b><a href="https://x.com/leo114119/status/2131524442060939668">A realistic pelican-on-a-bicycle test</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><a href="https://x.com/leo114119">@leo114119</a> · 2.2K views · 27 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/leo114119/status/2131524442060939668">Post</a> · <a href="https://video.twimg.com/amplify_video/2131517142466220032/vid/avc1/928x522/VuAlZX_Gx-XU38kC.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/RainG999/status/2129230692219564295"><img src="https://pbs.twimg.com/amplify_video_thumb/2129227347039784961/img/lhUXtmcitoeqmzar.jpg" width="260" alt="A pelican on a bicycle in pure SVG"></a><br>
+<b><a href="https://x.com/RainG999/status/2129230692219564295">A pelican on a bicycle in pure SVG</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: SVG · author says: Animation written in pure SVG code</sub><br>
+<sub><a href="https://x.com/RainG999">@RainG999</a> · 2.1K views · 17 likes · Dec 5</sub><br>
+<sub><a href="https://x.com/RainG999/status/2129230692219564295">Post</a> · <a href="https://video.twimg.com/amplify_video/2129227347039784961/vid/avc1/1692x974/4IQQYIY1Eo2z2AU0.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/orcdev/status/2131801747240722545"><img src="https://pbs.twimg.com/amplify_video_thumb/2131801190832783360/img/albVnDg513vKMpF3.jpg" width="260" alt="The four elements from one prompt"></a><br>
+<b><a href="https://x.com/orcdev/status/2131801747240722545">The four elements from one prompt</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: One prompt; Took 12m 35s; Cost about $2.50</sub><br>
+<sub><a href="https://x.com/orcdev">@orcdev</a> · 2K views · 35 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/orcdev/status/2131801747240722545">Post</a> · <a href="https://video.twimg.com/amplify_video/2131801190832783360/vid/avc1/1920x1080/D6Soe_BoxyXNJYWr.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Densitylucky/status/2131476112069079207"><img src="https://pbs.twimg.com/amplify_video_thumb/2131475828898971648/img/22ggzBreRn9Wk7c_.jpg" width="260" alt="A pelican riding a bicycle, written as SVG"></a><br>
+<b><a href="https://x.com/Densitylucky/status/2131476112069079207">A pelican riding a bicycle, written as SVG</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: SVG · author says: SVG output written directly in code</sub><br>
+<sub><a href="https://x.com/Densitylucky">@Densitylucky</a> · 2K views · 8 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/Densitylucky/status/2131476112069079207">Post</a> · <a href="https://video.twimg.com/amplify_video/2131475828898971648/vid/avc1/1600x1200/6Wjaob_7B704wbe1.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Liuhua/status/2131557015009071435"><img src="https://pbs.twimg.com/amplify_video_thumb/2131555934124253187/img/uHwOj5kCmDKFhkEN.jpg" width="260" alt="A pure-code visual effect on the Max setting"></a><br>
+<b><a href="https://x.com/Liuhua/status/2131557015009071435">A pure-code visual effect on the Max setting</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: Pure code; Max setting used 45% of a Plus 5-hour quota</sub><br>
+<sub><a href="https://x.com/Liuhua">@Liuhua</a> · 2K views · 32 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/Liuhua/status/2131557015009071435">Post</a> · <a href="https://video.twimg.com/amplify_video/2131555934124253187/vid/avc1/2160x1080/DhbKEwA21FJc6moI.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Rainandust/status/2131993735500308527"><img src="https://pbs.twimg.com/amplify_video_thumb/2131992924594552832/img/-ucv3RzdkQhKe-j5.jpg" width="260" alt="A black hole rendered by formulas in pure code"></a><br>
+<b><a href="https://x.com/Rainandust/status/2131993735500308527">A black hole rendered by formulas in pure code</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Three.js, Blender · author says: One shot, pure code; No Three.js or Blender used</sub><br>
+<sub><a href="https://x.com/Rainandust">@Rainandust</a> · 1.9K views · 31 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/Rainandust/status/2131993735500308527">Post</a> · <a href="https://video.twimg.com/amplify_video/2131992924594552832/vid/avc1/3840x2160/bLDvtJwKelh0FAo9.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/wes_walke/status/2131494198415151387"><img src="https://pbs.twimg.com/amplify_video_thumb/2131493547295576064/img/_OIBV0YkqlYZm0B5.jpg" width="260" alt="A 41-second piece made with no assets"></a><br>
+<b><a href="https://x.com/wes_walke/status/2131494198415151387">A 41-second piece made with no assets</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: Worked for 15 minutes; No assets provided</sub><br>
+<sub><a href="https://x.com/wes_walke">@wes_walke</a> · 1.9K views · 6 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/wes_walke/status/2131494198415151387">Post</a> · <a href="https://video.twimg.com/amplify_video/2131493547295576064/vid/avc1/3248x1952/fJNsp_X32CQxn15u.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/saidotdev/status/2132091215718089083"><img src="https://pbs.twimg.com/amplify_video_thumb/2132091196969562112/img/uOdFRT35IzAffKLi.jpg" width="260" alt="A viral optical illusion, recreated"></a><br>
+<b><a href="https://x.com/saidotdev/status/2132091215718089083">A viral optical illusion, recreated</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: Made in one shot</sub><br>
+<sub><a href="https://x.com/saidotdev">@saidotdev</a> · 1.7K views · 26 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/saidotdev/status/2132091215718089083">Post</a> · <a href="https://video.twimg.com/amplify_video/2132091196969562112/vid/avc1/512x464/J5CFu8NSDlgNeR2Z.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/dedene/status/2131857436135063746"><img src="https://pbs.twimg.com/amplify_video_thumb/2131857407789981696/img/Eyyr1i1IMEMw0pWM.jpg" width="260" alt="Optical illusions made by the model"></a><br>
+<b><a href="https://x.com/dedene/status/2131857436135063746">Optical illusions made by the model</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><a href="https://x.com/dedene">@dedene</a> · 1.7K views · 20 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/dedene/status/2131857436135063746">Post</a> · <a href="https://video.twimg.com/amplify_video/2131857407789981696/vid/avc1/1080x1350/zG4bM_d9vH_GztHg.mp4?tag=16">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/catboy1006/status/2131947466732003838"><img src="https://pbs.twimg.com/amplify_video_thumb/2131733685900861440/img/nF6I3juA4PCLMDBQ.jpg" width="260" alt="Astra imitating a painter's process in reverse"></a><br>
+<b><a href="https://x.com/catboy1006/status/2131947466732003838">Astra imitating a painter's process in reverse</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: Added human-like rotate and zoom moves to prompt</sub><br>
+<sub><a href="https://x.com/catboy1006">@catboy1006</a> · 1.7K views · 15 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/catboy1006/status/2131947466732003838">Post</a> · <a href="https://video.twimg.com/amplify_video/2131733685900861440/vid/avc1/1080x1350/EaFN76B6D0PXMw0L.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/qaHEqxyzUF99214/status/2131769495404548176"><img src="https://pbs.twimg.com/amplify_video_thumb/2131769461187506176/img/na5mCBl31JYxQSSW.jpg" width="260" alt="A 350,000-point particle clip with synthesized sound"></a><br>
+<b><a href="https://x.com/qaHEqxyzUF99214/status/2131769495404548176">A 350,000-point particle clip with synthesized sound</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Python, FFmpeg · author says: Python renders about 350,000 moving points; Music synthesized from waveforms; Converted to MP4 with FFmpeg</sub><br>
+<sub><a href="https://x.com/qaHEqxyzUF99214">@qaHEqxyzUF99214</a> · 1.6K views · 29 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/qaHEqxyzUF99214/status/2131769495404548176">Post</a> · <a href="https://video.twimg.com/amplify_video/2131769461187506176/vid/avc1/720x1280/xT2aJHIBVDvNriZp.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Densitylucky/status/2131479428744319343"><img src="https://pbs.twimg.com/amplify_video_thumb/2131478755516502016/img/GfjSWsYtrx0PXnG_.jpg" width="260" alt="A starlight whale over a mirror-like sky"></a><br>
+<b><a href="https://x.com/Densitylucky/status/2131479428744319343">A starlight whale over a mirror-like sky</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: Made in one shot</sub><br>
+<sub><a href="https://x.com/Densitylucky">@Densitylucky</a> · 1.6K views · 16 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/Densitylucky/status/2131479428744319343">Post</a> · <a href="https://video.twimg.com/amplify_video/2131478755516502016/vid/avc1/1920x1080/IDXW0tj7LI4wJt97.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/darustudio/status/2131492075908542688"><img src="https://pbs.twimg.com/amplify_video_thumb/2131490868481630208/img/oxrpZxpQ8I0EV2iE.jpg" width="260" alt="A vibe check for Astra"></a><br>
+<b><a href="https://x.com/darustudio/status/2131492075908542688">A vibe check for Astra</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><a href="https://x.com/darustudio">@darustudio</a> · 1.6K views · 20 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/darustudio/status/2131492075908542688">Post</a> · <a href="https://video.twimg.com/amplify_video/2131490868481630208/vid/avc1/3760x2160/wJU15uuMj87fvdlO.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/tandavas/status/2131648733914022100"><img src="https://pbs.twimg.com/amplify_video_thumb/2131647272635285504/img/ePhFsnkhNCcU7d2-.jpg" width="260" alt="A Three.js piece with a Blender model and sound"></a><br>
+<b><a href="https://x.com/tandavas/status/2131648733914022100">A Three.js piece with a Blender model and sound</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Three.js, Blender, ElevenLabs, GLSL · author says: One prompt; Model made in Blender; Sound from ElevenLabs</sub><br>
+<sub><a href="https://x.com/tandavas">@tandavas</a> · 1.5K views · 28 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/tandavas/status/2131648733914022100">Post</a> · <a href="https://video.twimg.com/amplify_video/2131647272635285504/vid/avc1/1920x1080/pJ7OTdTGpNxRrW9Y.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/qaHEqxyzUF99214/status/2131933499083108639"><img src="https://pbs.twimg.com/amplify_video_thumb/2131933462882045952/img/FdeJYqws8BZI2bBv.jpg" width="260" alt="A 160 BPM visual made with Blender, C++ and GLSL"></a><br>
+<b><a href="https://x.com/qaHEqxyzUF99214/status/2131933499083108639">A 160 BPM visual made with Blender, C++ and GLSL</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Blender, C++, GLSL · author says: Made with Blender, C++ and GLSL</sub><br>
+<sub><a href="https://x.com/qaHEqxyzUF99214">@qaHEqxyzUF99214</a> · 1.5K views · 28 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/qaHEqxyzUF99214/status/2131933499083108639">Post</a> · <a href="https://video.twimg.com/amplify_video/2131933462882045952/vid/avc1/720x1280/E5fRiB3NT17z3X6q.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Naoki_GPT/status/2132109511490199739"><img src="https://pbs.twimg.com/amplify_video_thumb/2132108819371294720/img/dDioNYj_6rhI21IF.jpg" width="260" alt="A single grain of light that gives birth to a universe"></a><br>
+<b><a href="https://x.com/Naoki_GPT/status/2132109511490199739">A single grain of light that gives birth to a universe</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><a href="https://x.com/Naoki_GPT">@Naoki_GPT</a> · 1.5K views · 43 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/Naoki_GPT/status/2132109511490199739">Post</a> · <a href="https://video.twimg.com/amplify_video/2132108819371294720/vid/avc1/1280x720/6nVHj36tr2-0CM5l.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/YGandelsman/status/2131901767193706675"><img src="https://pbs.twimg.com/amplify_video_thumb/2131901736856289280/img/42XlZZrTW_qv3phG.jpg" width="260" alt="A new optical illusion"></a><br>
+<b><a href="https://x.com/YGandelsman/status/2131901767193706675">A new optical illusion</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><a href="https://x.com/YGandelsman">@YGandelsman</a> · 1.5K views · 23 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/YGandelsman/status/2131901767193706675">Post</a> · <a href="https://video.twimg.com/amplify_video/2131901736856289280/vid/avc1/1080x1350/01HQZv0HT0yE1t-_.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/pipikacyuu/status/2132052926634017205"><img src="https://pbs.twimg.com/amplify_video_thumb/2132040180756631552/img/7WaTvzYVfqHeH_bj.jpg" width="260" alt="A viral optical illusion image in one shot"></a><br>
+<b><a href="https://x.com/pipikacyuu/status/2132052926634017205">A viral optical illusion image in one shot</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: Generated in one shot</sub><br>
+<sub><a href="https://x.com/pipikacyuu">@pipikacyuu</a> · 1.5K views · 12 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/pipikacyuu/status/2132052926634017205">Post</a> · <a href="https://video.twimg.com/amplify_video/2132040180756631552/vid/avc1/768x704/A4AvdmTnmLyfFGiR.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Vikramaditya_V1/status/2131984965315260696"><img src="https://pbs.twimg.com/amplify_video_thumb/2131980076246052864/img/2Kfqyn1LvIUY5MEd.jpg" width="260" alt="A space war from Colab at Extra High"></a><br>
+<b><a href="https://x.com/Vikramaditya_V1/status/2131984965315260696">A space war from Colab at Extra High</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Colab · author says: Astra on Extra High, given Colab access</sub><br>
+<sub><a href="https://x.com/Vikramaditya_V1">@Vikramaditya_V1</a> · 1.4K views · 19 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/Vikramaditya_V1/status/2131984965315260696">Post</a> · <a href="https://video.twimg.com/amplify_video/2131980076246052864/vid/avc1/900x1600/FnM6Qz54DsN4Hxx_.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/gadi_neelesh/status/2131710842773307445"><img src="https://pbs.twimg.com/amplify_video_thumb/2131710478930096128/img/dBo3tNfIETx46eC4.jpg" width="260" alt="An animation built from 100,000 letters"></a><br>
+<b><a href="https://x.com/gadi_neelesh/status/2131710842773307445">An animation built from 100,000 letters</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: Pure code, built from 100,000 letters</sub><br>
+<sub><a href="https://x.com/gadi_neelesh">@gadi_neelesh</a> · 1.3K views · 47 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/gadi_neelesh/status/2131710842773307445">Post</a> · <a href="https://video.twimg.com/amplify_video/2131710478930096128/vid/avc1/1920x1080/PqpUJc9jtoq_su8w.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/lunaL12U21N14A1/status/2131655151144640843"><img src="https://pbs.twimg.com/amplify_video_thumb/2131654480748019712/img/mNKFCsJt1kBEKfRe.jpg" width="260" alt="Four Chinese guardian beasts in black-gold ink style"></a><br>
+<b><a href="https://x.com/lunaL12U21N14A1/status/2131655151144640843">Four Chinese guardian beasts in black-gold ink style</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: 100% pure code</sub><br>
+<sub><a href="https://x.com/lunaL12U21N14A1">@lunaL12U21N14A1</a> · 1.3K views · 22 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/lunaL12U21N14A1/status/2131655151144640843">Post</a> · <a href="https://video.twimg.com/amplify_video/2131654480748019712/vid/avc1/1920x1080/sQrMwDpl9xtoXv9_.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/theaidesk_/status/2132049707493134583"><img src="https://pbs.twimg.com/amplify_video_thumb/2132049650584879104/img/tK1ktuxxv_Adp_fR.jpg" width="260" alt="A painting built from 116,322 brushstrokes in Python"></a><br>
+<b><a href="https://x.com/theaidesk_/status/2132049707493134583">A painting built from 116,322 brushstrokes in Python</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Python · author says: 116,322 brushstrokes with synthesized audio; All coded in Python</sub><br>
+<sub><a href="https://x.com/theaidesk_">@theaidesk_</a> · 1.3K views · 36 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/theaidesk_/status/2132049707493134583">Post</a> · <a href="https://video.twimg.com/amplify_video/2132049650584879104/vid/avc1/1024x1280/IrstQZXrePxZkuoY.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/mylesBaiM/status/2131720727560618462"><img src="https://pbs.twimg.com/amplify_video_thumb/2131713381749116928/img/VVep85C6AsKOzpCy.jpg" width="260" alt="A summoned dragon in Three.js and GLSL"></a><br>
+<b><a href="https://x.com/mylesBaiM/status/2131720727560618462">A summoned dragon in Three.js and GLSL</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Three.js, WebGL, GLSL · author says: Built with Three.js, WebGL and GLSL</sub><br>
+<sub><a href="https://x.com/mylesBaiM">@mylesBaiM</a> · 1.2K views · 22 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/mylesBaiM/status/2131720727560618462">Post</a> · <a href="https://video.twimg.com/amplify_video/2131713381749116928/vid/avc1/1920x816/M_zNOcM4We46XSP9.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/leo114119/status/2131645228897423493"><img src="https://pbs.twimg.com/amplify_video_thumb/2131615505111007232/img/X9vcV6Yvy5lf1OqE.jpg" width="260" alt="Migratory birds: an HTML animation in pure SVG"></a><br>
+<b><a href="https://x.com/leo114119/status/2131645228897423493">Migratory birds: an HTML animation in pure SVG</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: SVG · author says: Pure SVG in an HTML animation</sub><br>
+<sub><a href="https://x.com/leo114119">@leo114119</a> · 1.2K views · 17 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/leo114119/status/2131645228897423493">Post</a> · <a href="https://video.twimg.com/amplify_video/2131615505111007232/vid/avc1/1280x580/JK3vvw0nuPlhdkc1.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/BreezeOg1/status/2132088296180191313"><img src="https://pbs.twimg.com/media/HZay8IdXIAEzzLc.jpg" width="260" alt="A site that learns to paint"></a><br>
+<b><a href="https://x.com/BreezeOg1/status/2132088296180191313">A site that learns to paint</a></b><br>
+<sub><code>▶ Live demo</code> <code>● Open it</code></sub><br>
+<sub><b>How it was made</b>: author says: Runs in the browser, nothing uploaded</sub><br>
+<sub><a href="https://x.com/BreezeOg1">@BreezeOg1</a> · 1.2K views · 17 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/BreezeOg1/status/2132088296180191313">Post</a> · <a href="https://video.twimg.com/amplify_video/2132087950531870720/vid/avc1/720x900/R8ycDQ70QK3Pdl25.mp4">▶ Watch (MP4)</a> · <a href="https://breeze-and-easel.vercel.app"><b>▶ Demo</b></a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/xiaojia77888/status/2131562248829276259"><img src="https://pbs.twimg.com/amplify_video_thumb/2131561142074114049/img/UmW33rRvM5_g448s.jpg" width="260" alt="An anti-gravity interstellar shuttle in pure code"></a><br>
+<b><a href="https://x.com/xiaojia77888/status/2131562248829276259">An anti-gravity interstellar shuttle in pure code</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: Pure code; 28 minutes total; No external dependencies</sub><br>
+<sub><a href="https://x.com/xiaojia77888">@xiaojia77888</a> · 1.2K views · 11 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/xiaojia77888/status/2131562248829276259">Post</a> · <a href="https://video.twimg.com/amplify_video/2131561142074114049/vid/avc1/1280x720/uhLFLpmgZfqR8GnK.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Q1n9H/status/2131671179551531172"><img src="https://pbs.twimg.com/amplify_video_thumb/2131666284660334592/img/GDMu-gHRNsewEnzD.jpg" width="260" alt="Van Gogh's The Starry Night in pure code"></a><br>
+<b><a href="https://x.com/Q1n9H/status/2131671179551531172">Van Gogh's The Starry Night in pure code</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: Pure code, one shot</sub><br>
+<sub><a href="https://x.com/Q1n9H">@Q1n9H</a> · 1.1K views · 14 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/Q1n9H/status/2131671179551531172">Post</a> · <a href="https://video.twimg.com/amplify_video/2131666284660334592/vid/avc1/3840x2160/Ms7Kq7Jk9Uluc-ds.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/gamemangaanime/status/2131487763988177091"><img src="https://pbs.twimg.com/amplify_video_thumb/2131487117792735232/img/e_K8lTtLD23rpMtf.jpg" width="260" alt="A character drawn without image references"></a><br>
+<b><a href="https://x.com/gamemangaanime/status/2131487763988177091">A character drawn without image references</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: High setting, no image references</sub><br>
+<sub><a href="https://x.com/gamemangaanime">@gamemangaanime</a> · 1.1K views · 19 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/gamemangaanime/status/2131487763988177091">Post</a> · <a href="https://video.twimg.com/amplify_video/2131487117792735232/vid/avc1/692x606/MxFgIpRWEHWx60Z-.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/oTheomiranda/status/2131858065742057561"><img src="https://pbs.twimg.com/amplify_video_thumb/2131857831154372608/img/sfdNu9wwFOoEW-hU.jpg" width="260" alt="A Google motion design piece recreated in C++"></a><br>
+<b><a href="https://x.com/oTheomiranda/status/2131858065742057561">A Google motion design piece recreated in C++</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: C++ · author says: Written entirely in C++; Visuals and assets all built in code</sub><br>
+<sub><a href="https://x.com/oTheomiranda">@oTheomiranda</a> · 1.1K views · 16 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/oTheomiranda/status/2131858065742057561">Post</a> · <a href="https://video.twimg.com/amplify_video/2131857831154372608/vid/avc1/720x810/Qifv1JgRI6pUcQaq.mp4?tag=14">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/JacksAISites/status/2131717953783759220"><img src="https://pbs.twimg.com/amplify_video_thumb/2131508607036583936/img/P6KkDKbqbYxd6NGa.jpg" width="260" alt="A hand-drawn anime girl timelapse from one prompt"></a><br>
+<b><a href="https://x.com/JacksAISites/status/2131717953783759220">A hand-drawn anime girl timelapse from one prompt</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: Made from one prompt</sub><br>
+<sub><a href="https://x.com/JacksAISites">@JacksAISites</a> · 1.1K views · 12 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/JacksAISites/status/2131717953783759220">Post</a> · <a href="https://video.twimg.com/amplify_video/2131508607036583936/vid/avc1/1024x1536/dSHAHtsD7PdWi_EY.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/laopai1990/status/2131556104899539152"><img src="https://pbs.twimg.com/amplify_video_thumb/2131525413658902528/img/FYOPTmXRqrzBIEg6.jpg" width="260" alt="A mechanical pelican on a bicycle with shadow-play elements"></a><br>
+<b><a href="https://x.com/laopai1990/status/2131556104899539152">A mechanical pelican on a bicycle with shadow-play elements</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: One shot</sub><br>
+<sub><a href="https://x.com/laopai1990">@laopai1990</a> · 1K views · 16 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/laopai1990/status/2131556104899539152">Post</a> · <a href="https://video.twimg.com/amplify_video/2131525413658902528/vid/avc1/1920x1080/5ZdxQ6pJC04BFR7c.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Asehunyoyo/status/2131718205680865423"><img src="https://pbs.twimg.com/amplify_video_thumb/2131713092761620480/img/7MHRWhMB1pQTV1mJ.jpg" width="260" alt="Code-drawn visuals with locally generated music"></a><br>
+<b><a href="https://x.com/Asehunyoyo/status/2131718205680865423">Code-drawn visuals with locally generated music</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Stable Audio 3.0 Medium · author says: Visuals drawn purely in code; Music from locally run Stable Audio</sub><br>
+<sub><a href="https://x.com/Asehunyoyo">@Asehunyoyo</a> · 945 views · 22 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/Asehunyoyo/status/2131718205680865423">Post</a> · <a href="https://video.twimg.com/amplify_video/2131713092761620480/vid/avc1/1560x1170/4Q6-oYIksr1_MCiR.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/lomdaso/status/2129670880590729552"><img src="https://pbs.twimg.com/amplify_video_thumb/2129628840494235648/img/YTevx2i_7xWqM7Eh.jpg" width="260" alt="A refraction effect from a limited rollout"></a><br>
+<b><a href="https://x.com/lomdaso/status/2129670880590729552">A refraction effect from a limited rollout</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><a href="https://x.com/lomdaso">@lomdaso</a> · 925 views · 24 likes · Dec 6</sub><br>
+<sub><a href="https://x.com/lomdaso/status/2129670880590729552">Post</a> · <a href="https://video.twimg.com/amplify_video/2129628840494235648/vid/avc1/2560x1440/UFFH52SSKhhvVF6v.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Manto_ai/status/2131788669011075445"><img src="https://pbs.twimg.com/amplify_video_thumb/2131788010438139904/img/YDp2E5Xn0GqTDOGb.jpg" width="260" alt="An underwater visual experience from one prompt"></a><br>
+<b><a href="https://x.com/Manto_ai/status/2131788669011075445">An underwater visual experience from one prompt</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Manto · author says: Single prompt, generated through code; No keyframes or manual editing</sub><br>
+<sub><a href="https://x.com/Manto_ai">@Manto_ai</a> · 880 views · 30 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/Manto_ai/status/2131788669011075445">Post</a> · <a href="https://video.twimg.com/amplify_video/2131788010438139904/vid/avc1/1920x1080/W4ILOFVCP_VLn18G.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/SSSS_CRYPTOMAN/status/2131550151957524721"><img src="https://pbs.twimg.com/amplify_video_thumb/2131549208415223808/img/v4q2uM7h5pcVyw4m.jpg" width="260" alt="A Leonardo-style sketch timelapse drawn in code"></a><br>
+<b><a href="https://x.com/SSSS_CRYPTOMAN/status/2131550151957524721">A Leonardo-style sketch timelapse drawn in code</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: Pen synced to 9,523 strokes, paper sound added; Drawing process recreated in code, not filmed</sub><br>
+<sub><a href="https://x.com/SSSS_CRYPTOMAN">@SSSS_CRYPTOMAN</a> · 853 views · 3 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/SSSS_CRYPTOMAN/status/2131550151957524721">Post</a> · <a href="https://video.twimg.com/amplify_video/2131549208415223808/vid/avc1/1920x1080/Gc9dt8akEyjPb8ad.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/qwjcool/status/2132015775045095581"><img src="https://pbs.twimg.com/amplify_video_thumb/2132012314375106560/img/IbujM9u-4g0IgjDR.jpg" width="260" alt="An ink-wash dragon from the Qian hexagram, rendered offline"></a><br>
+<b><a href="https://x.com/qwjcool/status/2132015775045095581">An ink-wash dragon from the Qian hexagram, rendered offline</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: Built on author's earlier ink engine; New shaders for water and clouds; Music by Astra, guzheng and dizi</sub><br>
+<sub><a href="https://x.com/qwjcool">@qwjcool</a> · 849 views · 17 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/qwjcool/status/2132015775045095581">Post</a> · <a href="https://video.twimg.com/amplify_video/2132012314375106560/vid/avc1/1920x1080/DpMwqScN4AjP7aR5.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/geeorgey/status/2131686871210316086"><img src="https://pbs.twimg.com/amplify_video_thumb/2131686746832420864/img/8YElCBjmK3t3VNN7.jpg" width="260" alt="A 22 KB HTML piece with no images"></a><br>
+<b><a href="https://x.com/geeorgey/status/2131686871210316086">A 22 KB HTML piece with no images</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: No image AI, photos or stock images used; Single HTML file of about 22KB</sub><br>
+<sub><a href="https://x.com/geeorgey">@geeorgey</a> · 798 views · 16 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/geeorgey/status/2131686871210316086">Post</a> · <a href="https://video.twimg.com/amplify_video/2131686746832420864/vid/avc1/2940x1912/xD3LCsbwMGlBQTgJ.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/BreezeOg1/status/2131616978745909497"><img src="https://pbs.twimg.com/media/HZUGVvsXgAEu6av.jpg" width="260" alt="Slice Reveal, a knife that cuts a picture like jelly"></a><br>
+<b><a href="https://x.com/BreezeOg1/status/2131616978745909497">Slice Reveal, a knife that cuts a picture like jelly</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: Built in 2 minutes 4 seconds</sub><br>
+<sub><a href="https://x.com/BreezeOg1">@BreezeOg1</a> · 767 views · 15 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/BreezeOg1/status/2131616978745909497">Post</a> · <a href="https://video.twimg.com/amplify_video/2131616927575334912/vid/avc1/1920x1080/WafiE4IPUAcFx3kY.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/qingzhoucloud/status/2129587852883505172"><img src="https://pbs.twimg.com/amplify_video_thumb/2129587173234204672/img/RdMjjfbl_CHL7Faq.jpg" width="260" alt="A pelican delivering food in the rain"></a><br>
+<b><a href="https://x.com/qingzhoucloud/status/2129587852883505172">A pelican delivering food in the rain</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><a href="https://x.com/qingzhoucloud">@qingzhoucloud</a> · 712 views · 9 likes · Dec 6</sub><br>
+<sub><a href="https://x.com/qingzhoucloud/status/2129587852883505172">Post</a> · <a href="https://video.twimg.com/amplify_video/2129587173234204672/vid/avc1/1522x1296/x1lvAti7Rt6-iJ4b.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Michaelzsguo/status/2131553749780906293"><img src="https://pbs.twimg.com/amplify_video_thumb/2131553657560715264/img/FprStGzwhTG3e0Dt.jpg" width="260" alt="250 years of US history in sand art"></a><br>
+<b><a href="https://x.com/Michaelzsguo/status/2131553749780906293">250 years of US history in sand art</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Three.js, Blender · vs Claude Opus 5.5 · author says: Short prompt, made entirely in code; No Blender, Three.js or image models</sub><br>
+<sub><a href="https://x.com/Michaelzsguo">@Michaelzsguo</a> · 704 views · 2 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/Michaelzsguo/status/2131553749780906293">Post</a> · <a href="https://video.twimg.com/amplify_video/2131553657560715264/vid/avc1/1920x1080/jcRs1jV4Fig0n4DI.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/lawery_rolin/status/2131525939498516927"><img src="https://pbs.twimg.com/amplify_video_thumb/2131517445315731456/img/uPEebryJoVsyC8UL.jpg" width="260" alt="Ocean in Glass"></a><br>
+<b><a href="https://x.com/lawery_rolin/status/2131525939498516927">Ocean in Glass</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><a href="https://x.com/lawery_rolin">@lawery_rolin</a> · 675 views · 9 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/lawery_rolin/status/2131525939498516927">Post</a> · <a href="https://video.twimg.com/amplify_video/2131517445315731456/vid/avc1/3840x2160/XF_w_6WmuzsNo6b5.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/jurlycat/status/2131985763130630605"><img src="https://pbs.twimg.com/amplify_video_thumb/2131985721263362048/img/odyXM6xV6cPwA_dk.jpg" width="260" alt="A real-time VTuber from one anime illustration"></a><br>
+<b><a href="https://x.com/jurlycat/status/2131985763130630605">A real-time VTuber from one anime illustration</a></b><br>
+<sub><code>💻 Code</code> <code>● Open it</code></sub><br>
+<sub><b>How it was made</b>: Nano Banana 3, WebGL 2, MediaPipe · author says: Nano Banana 3 split it into 47 layers; Astra refined head, eye and mouth motion; MediaPipe tracks 52 expressions locally</sub><br>
+<sub><a href="https://x.com/jurlycat">@jurlycat</a> · 663 views · 12 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/jurlycat/status/2131985763130630605">Post</a> · <a href="https://video.twimg.com/amplify_video/2131985721263362048/vid/avc1/1000x1400/o7HDU_OLSjV8Gerc.mp4">▶ Watch (MP4)</a> · <a href="https://github.com/Misakago/langcore-live2d-studio"><b>↻ Code</b></a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Charlotteqozf/status/2131736080269684841"><img src="https://pbs.twimg.com/amplify_video_thumb/2131735166465007616/img/AXxcIuoeg7K0j1_j.jpg" width="260" alt="Christmas Vienna drawn in code only"></a><br>
+<b><a href="https://x.com/Charlotteqozf/status/2131736080269684841">Christmas Vienna drawn in code only</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: Drawn with code only</sub><br>
+<sub><a href="https://x.com/Charlotteqozf">@Charlotteqozf</a> · 654 views · 28 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/Charlotteqozf/status/2131736080269684841">Post</a> · <a href="https://video.twimg.com/amplify_video/2131735166465007616/vid/avc1/1080x1920/tojJtKs2_JzW3boX.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Jessie19_0509/status/2131753070132617564"><img src="https://pbs.twimg.com/amplify_video_thumb/2131752382686199808/img/wD0S05SG3V2tbwcV.jpg" width="260" alt="A four-dimensional gravity space in one HTML file"></a><br>
+<b><a href="https://x.com/Jessie19_0509/status/2131753070132617564">A four-dimensional gravity space in one HTML file</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: Single HTML file under 1 MB; No external models, textures or audio; Organ music synthesized in real time</sub><br>
+<sub><a href="https://x.com/Jessie19_0509">@Jessie19_0509</a> · 608 views · 11 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/Jessie19_0509/status/2131753070132617564">Post</a> · <a href="https://video.twimg.com/amplify_video/2131752382686199808/vid/avc1/1920x1080/XFxLoKOPw2CZyL_q.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/JunPan712009/status/2131758283094692202"><img src="https://pbs.twimg.com/amplify_video_thumb/2131757756839563264/img/AdwQ1BztxLHcuMPH.jpg" width="260" alt="A cat doing homework, recreated in Three.js and GLSL"></a><br>
+<b><a href="https://x.com/JunPan712009/status/2131758283094692202">A cat doing homework, recreated in Three.js and GLSL</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Three.js, GLSL · author says: Pure code with Three.js and GLSL</sub><br>
+<sub><a href="https://x.com/JunPan712009">@JunPan712009</a> · 597 views · 8 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/JunPan712009/status/2131758283094692202">Post</a> · <a href="https://video.twimg.com/amplify_video/2131757756839563264/vid/avc1/1520x1080/UmerQDiYlgBouI0Q.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/lixf888/status/2131727568734953614"><img src="https://pbs.twimg.com/amplify_video_thumb/2131727535910346752/img/MYkjYjixle4JPMDS.jpg" width="260" alt="The pelican-on-a-bicycle test, animated"></a><br>
+<b><a href="https://x.com/lixf888/status/2131727568734953614">The pelican-on-a-bicycle test, animated</a></b><br>
+<sub><code>💬 Prompt</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: SVG · author says: Static SVG came out in one go; Animation done entirely in code · prompt: “Generate an SVG of a pelican riding a bicycle”</sub><br>
+<sub><a href="https://x.com/lixf888">@lixf888</a> · 580 views · 5 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/lixf888/status/2131727568734953614">Post</a> · <a href="https://video.twimg.com/amplify_video/2131727535910346752/vid/avc1/1200x1020/4rPT4zJlch38nDQj.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/gadi_neelesh/status/2131967328166531088"><img src="https://pbs.twimg.com/amplify_video_thumb/2131967146272100352/img/_O5lNMqz4fQUROv-.jpg" width="260" alt="A porcelain vase turning into a dragon"></a><br>
+<b><a href="https://x.com/gadi_neelesh/status/2131967328166531088">A porcelain vase turning into a dragon</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: Pure code, no image generation</sub><br>
+<sub><a href="https://x.com/gadi_neelesh">@gadi_neelesh</a> · 556 views · 23 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/gadi_neelesh/status/2131967328166531088">Post</a> · <a href="https://video.twimg.com/amplify_video/2131967146272100352/vid/avc1/1920x1080/wK3vQgCDwEnY-IRi.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Iamshankhadeep/status/2131925208714137735"><img src="https://pbs.twimg.com/amplify_video_thumb/2131895141510356992/img/W88xi2wYCykCQuyD.jpg" width="260" alt="3.93 million triangles from GLSL math"></a><br>
+<b><a href="https://x.com/Iamshankhadeep/status/2131925208714137735">3.93 million triangles from GLSL math</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: WebGL, GLSL, Web Audio · author says: 3.93M triangles from GLSL math in WebGL; Bansuri soundtrack via Web Audio; About 665 KB of code</sub><br>
+<sub><a href="https://x.com/Iamshankhadeep">@Iamshankhadeep</a> · 554 views · 13 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/Iamshankhadeep/status/2131925208714137735">Post</a> · <a href="https://video.twimg.com/amplify_video/2131895141510356992/vid/avc1/1920x1080/dV0unv51dHCF31ov.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/gadi_neelesh/status/2131779888571138458"><img src="https://pbs.twimg.com/amplify_video_thumb/2131779673411764224/img/z3fl2-JNpYvxpdgn.jpg" width="260" alt="A mechanical watch turning into an eye and a numeral skull"></a><br>
+<b><a href="https://x.com/gadi_neelesh/status/2131779888571138458">A mechanical watch turning into an eye and a numeral skull</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: Pure code, no image generation; 4,420 mechanical and visual components; 1080p, 60 FPS, seamless loop</sub><br>
+<sub><a href="https://x.com/gadi_neelesh">@gadi_neelesh</a> · 543 views · 17 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/gadi_neelesh/status/2131779888571138458">Post</a> · <a href="https://video.twimg.com/amplify_video/2131779673411764224/vid/avc1/1920x1080/Tt_Uju0xLLwC7rXL.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/sao_hui_/status/2131682089603076184"><img src="https://pbs.twimg.com/amplify_video_thumb/2131682048565977089/img/Xzx5yMcjjiB5GXS1.jpg" width="260" alt="A pelican carrying a bicycle"></a><br>
+<b><a href="https://x.com/sao_hui_/status/2131682089603076184">A pelican carrying a bicycle</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><a href="https://x.com/sao_hui_">@sao_hui_</a> · 539 views · 9 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/sao_hui_/status/2131682089603076184">Post</a> · <a href="https://video.twimg.com/amplify_video/2131682048565977089/vid/avc1/1184x800/tJK2F3-6fdB-sGkd.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Michaelzsguo/status/2131511342242926866"><img src="https://pbs.twimg.com/amplify_video_thumb/2131499797244682240/img/3p1iv7GnRj_1HxgM.jpg" width="260" alt="250 years of US history in sand art"></a><br>
+<b><a href="https://x.com/Michaelzsguo/status/2131511342242926866">250 years of US history in sand art</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Three.js, Blender · vs Claude Opus 5.5 · author says: Pure code, no Blender or Three.js; No image model used</sub><br>
+<sub><a href="https://x.com/Michaelzsguo">@Michaelzsguo</a> · 503 views · 3 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/Michaelzsguo/status/2131511342242926866">Post</a> · <a href="https://video.twimg.com/amplify_video/2131499797244682240/vid/avc1/1920x1080/5uW8DyloHpVSU6kH.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Oicai777/status/2131614508762415599"><img src="https://pbs.twimg.com/amplify_video_thumb/2131614115915517952/img/bZZSEmleRwatyDci.jpg" width="260" alt="A black hole simulation in Three.js and GLSL"></a><br>
+<b><a href="https://x.com/Oicai777/status/2131614508762415599">A black hole simulation in Three.js and GLSL</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Three.js, GLSL · author says: Written with Three.js and GLSL shaders</sub><br>
+<sub><a href="https://x.com/Oicai777">@Oicai777</a> · 472 views · 8 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/Oicai777/status/2131614508762415599">Post</a> · <a href="https://video.twimg.com/amplify_video/2131614115915517952/vid/avc1/1280x720/M7EPGCdBRXALgp-Y.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/lufeiadyr/status/2131703048825434383"><img src="https://pbs.twimg.com/amplify_video_thumb/2131702805576757248/img/UoK7BW66pyvwXa28.jpg" width="260" alt="Journey to the West in six art styles"></a><br>
+<b><a href="https://x.com/lufeiadyr/status/2131703048825434383">Journey to the West in six art styles</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: xikhar/papercraft · author says: Made with the xikhar/papercraft skill</sub><br>
+<sub><a href="https://x.com/lufeiadyr">@lufeiadyr</a> · 441 views · 12 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/lufeiadyr/status/2131703048825434383">Post</a> · <a href="https://video.twimg.com/amplify_video/2131702805576757248/vid/avc1/1920x1080/CpppKTuwt85oCr0H.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/foxnet2000/status/2131613138105880858"><img src="https://pbs.twimg.com/amplify_video_thumb/2131613118514257920/img/bB8Iz4jkVEySxW6t.jpg" width="260" alt="A hand-drawing process as a timelapse"></a><br>
+<b><a href="https://x.com/foxnet2000/status/2131613138105880858">A hand-drawing process as a timelapse</a></b><br>
+<sub><code>💬 Prompt</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: prompt: “请制作一段视频，完整、正确地按顺序展示手绘这张图片的过程，做成延时摄影视频。”</sub><br>
+<sub><a href="https://x.com/foxnet2000">@foxnet2000</a> · 386 views · 6 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/foxnet2000/status/2131613138105880858">Post</a> · <a href="https://video.twimg.com/amplify_video/2131613118514257920/vid/avc1/1080x1080/F2cWnvzPq4tTMwQx.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/touhaowanpi/status/2131665908372525245"><img src="https://pbs.twimg.com/amplify_video_thumb/2131657310120648704/img/WXrOG-seRhEdwDLe.jpg" width="260" alt="Pelican on a bicycle, generated once"></a><br>
+<b><a href="https://x.com/touhaowanpi/status/2131665908372525245">Pelican on a bicycle, generated once</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: Generated once with no edits</sub><br>
+<sub><a href="https://x.com/touhaowanpi">@touhaowanpi</a> · 363 views · 7 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/touhaowanpi/status/2131665908372525245">Post</a> · <a href="https://video.twimg.com/amplify_video/2131657310120648704/vid/avc1/1920x1080/XFeM3iJJaIG1dkm8.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/AmritNigam2/status/2131822373787906385"><img src="https://pbs.twimg.com/amplify_video_thumb/2131822044220473344/img/FZ-kHUVJKC6wSVpb.jpg" width="260" alt="A scene made by stacking flat pixel art"></a><br>
+<b><a href="https://x.com/AmritNigam2/status/2131822373787906385">A scene made by stacking flat pixel art</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: Made by stacking flat pixel art</sub><br>
+<sub><a href="https://x.com/AmritNigam2">@AmritNigam2</a> · 315 views · 19 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/AmritNigam2/status/2131822373787906385">Post</a> · <a href="https://video.twimg.com/amplify_video/2131822044220473344/vid/avc1/1280x720/jhg2goJiwrvAYK77.mp4?tag=14">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+</table>

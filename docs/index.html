@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Awesome GPT-6.3 Astra Projects -- explorer</title>
+<style>
+body{font-family:-apple-system,Segoe UI,sans-serif;background:#0d1117;color:#e6edf3;margin:0;padding:24px}
+h1{font-size:26px} .sub{color:#9198a1}
+.controls{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}
+input,select{background:#161b22;color:#e6edf3;border:1px solid #30363d;border-radius:8px;padding:9px 12px;font-size:15px}
+#q{flex:1;min-width:220px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:18px}
+.card{background:#161b22;border:1px solid #30363d;border-radius:12px;overflow:hidden}
+.card img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:#21262d}
+.card .body{padding:12px 14px}
+.card b a{color:#e6edf3;text-decoration:none}
+.tag{display:inline-block;background:#21262d;border-radius:20px;padding:2px 9px;font-size:12px;margin:6px 4px 0 0}
+.how,.meta{color:#9198a1;font-size:13px;margin-top:8px}
+.links{margin-top:10px;font-size:14px}.links a{color:#4493f8;text-decoration:none;margin-right:12px}
+</style></head><body>
+<h1>Awesome GPT-6.3 Astra Projects</h1>
+<div class="sub" id="count">Loading...</div>
+<div class="controls">
+<input id="q" type="search" placeholder="Search title, author, stack, how it was made...">
+<select id="cat"><option value="">All categories</option></select>
+<select id="grade"><option value="">All grades</option><option>open it</option><option>watch it</option></select>
+<select id="sort"><option value="views">Most viewed</option><option value="likes">Most liked</option><option value="new">Newest post</option></select>
+</div>
+<div class="grid" id="grid"></div>
+<script>
+let data=[];
+const fmt=n=>n>=1e6?(n/1e6).toFixed(2).replace(/0+$/,'').replace(/\.$/,'')+'M':n>=1e3?(n/1e3).toFixed(1).replace(/\.0$/,'')+'K':n;
+fetch('cases.json').then(r=>r.json()).then(d=>{
+  data=d;
+  const cats=[...new Set(d.map(e=>e.category))];
+  document.getElementById('cat').innerHTML='<option value="">All categories</option>'+cats.map(c=>`<option>${c}</option>`).join('');
+  render();
+});
+function render(){
+  const q=document.getElementById('q').value.toLowerCase();
+  const cat=document.getElementById('cat').value;
+  const grade=document.getElementById('grade').value;
+  const sort=document.getElementById('sort').value;
+  let rows=data.filter(e=>(!cat||e.category===cat)&&(!grade||e.grade===grade)&&
+    (!q||(e.title+' '+e.author+' '+e.how+' '+e.category).toLowerCase().includes(q)));
+  rows.sort((a,b)=>sort==='new'?b.id-a.id:b[sort]-a[sort]);
+  document.getElementById('count').textContent=rows.length.toLocaleString()+' works · graded by evidence: open it, watch it, claim only';
+  document.getElementById('grid').innerHTML=rows.slice(0,300).map(e=>`
+   <div class="card"><a href="${e.post}"><img loading="lazy" src="${e.cover}" alt=""></a>
+   <div class="body"><b><a href="${e.post}">${e.title}</a></b><br>
+   ${e.tags.map(t=>`<span class="tag">${t}</span>`).join('')}<span class="tag">${e.grade==='open it'?'● Open it':'◐ Watch it'}</span>
+   ${e.how?`<div class="how"><b>How it was made</b>: ${e.how}</div>`:''}
+   <div class="meta">@${e.author} · ${fmt(e.views)} views · ${fmt(e.likes)} likes · ${e.date}</div>
+   <div class="links"><a href="${e.post}">Post</a>${e.mp4?`<a href="${e.mp4}">▶ Watch (MP4)</a>`:''}${e.demo?`<a href="${e.demo}"><b>▶ Demo</b></a>`:''}${e.code?`<a href="${e.code}"><b>↻ Code</b></a>`:''}${e.recipe?`<a href="${e.recipe}">📖 Recipe</a>`:''}</div>
+   </div></div>`).join('');
+}
+for(const id of ['q','cat','grade','sort'])document.getElementById(id).addEventListener('input',render);
+</script></body></html>

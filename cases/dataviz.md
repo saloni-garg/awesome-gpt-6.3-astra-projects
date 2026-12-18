@@ -1,0 +1,91 @@
+# 📊 Data visualization & animation
+
+10 works, most viewed first. [Back to the full list](../README.md)
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/danicrack18_/status/2131887221187752228"><img src="https://pbs.twimg.com/amplify_video_thumb/2131883571929300992/img/hLiZNwp32tvT2GlR.jpg" width="260" alt="A match tracking system with a tactical map"></a><br>
+<b><a href="https://x.com/danicrack18_/status/2131887221187752228">A match tracking system with a tactical map</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><a href="https://x.com/danicrack18_">@danicrack18_</a> · 59.8K views · 533 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/danicrack18_/status/2131887221187752228">Post</a> · <a href="https://video.twimg.com/amplify_video/2131883571929300992/vid/avc1/1920x1080/OGVUWo-O9APXNPC6.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/ashebytes/status/2131582293676335490"><img src="https://pbs.twimg.com/amplify_video_thumb/2131581846810959872/img/4TuRzsmqs9GtaxLK.jpg" width="260" alt="A digital wardrobe visualized from receipts and Instagram"></a><br>
+<b><a href="https://x.com/ashebytes/status/2131582293676335490">A digital wardrobe visualized from receipts and Instagram</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: One shot from Gmail receipts and Instagram</sub><br>
+<sub><a href="https://x.com/ashebytes">@ashebytes</a> · 40.3K views · 799 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/ashebytes/status/2131582293676335490">Post</a> · <a href="https://video.twimg.com/amplify_video/2131581846810959872/vid/avc1/3840x2160/L-5TEm6UfVFQ4S2h.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/AntCaveClub/status/2131594432877367301"><img src="https://pbs.twimg.com/amplify_video_thumb/2131590459629940736/img/uNXf6DvdNsH2-x2L.jpg" width="260" alt="A three-month BTC outlook from one chart"></a><br>
+<b><a href="https://x.com/AntCaveClub/status/2131594432877367301">A three-month BTC outlook from one chart</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: Only one BTC chart, no extra data</sub><br>
+<sub><a href="https://x.com/AntCaveClub">@AntCaveClub</a> · 20.2K views · 45 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/AntCaveClub/status/2131594432877367301">Post</a> · <a href="https://video.twimg.com/amplify_video/2131590459629940736/vid/avc1/1920x1080/fYbZDuBs_nYPdm4m.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/us_stock_invest/status/2131662299190698395"><img src="https://pbs.twimg.com/amplify_video_thumb/2131660474790133760/img/q20w7Wk-1Jbka575.jpg" width="260" alt="US stock charts played as piano music"></a><br>
+<b><a href="https://x.com/us_stock_invest/status/2131662299190698395">US stock charts played as piano music</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: Model added music-theory corrections</sub><br>
+<sub><a href="https://x.com/us_stock_invest">@us_stock_invest</a> · 5.4K views · 17 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/us_stock_invest/status/2131662299190698395">Post</a> · <a href="https://video.twimg.com/amplify_video/2131660474790133760/vid/avc1/1920x1080/6T8CoQPgrNXe2Nrp.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/SadAlbert10/status/2131489734124040660"><img src="https://pbs.twimg.com/amplify_video_thumb/2131489572886585345/img/ZADHZpIsX6ibplZM.jpg" width="260" alt="A persistent-mode animation"></a><br>
+<b><a href="https://x.com/SadAlbert10/status/2131489734124040660">A persistent-mode animation</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><a href="https://x.com/SadAlbert10">@SadAlbert10</a> · 3.5K views · 30 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/SadAlbert10/status/2131489734124040660">Post</a> · <a href="https://video.twimg.com/amplify_video/2131489572886585345/vid/avc1/1032x476/Sz857CUWJHcBW2OG.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/muratcan/status/2131772135160815676"><img src="https://pbs.twimg.com/amplify_video_thumb/2131770229000736768/img/qqvJ_lMsWDDPRTCu.jpg" width="260" alt="The Apollo 11 archive as a 3D information space"></a><br>
+<b><a href="https://x.com/muratcan/status/2131772135160815676">The Apollo 11 archive as a 3D information space</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Blender, Cycles, Three.js · author says: Processed 141,972 Apollo 11 archive records; Uses embeddings to link records; Blender Cycles and Three.js, in browser</sub><br>
+<sub><a href="https://x.com/muratcan">@muratcan</a> · 2K views · 15 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/muratcan/status/2131772135160815676">Post</a> · <a href="https://video.twimg.com/amplify_video/2131770229000736768/vid/avc1/3598x2082/sEHvV0KlEpS79Keq.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/rvm0n_/status/2131885467742453979"><img src="https://pbs.twimg.com/amplify_video_thumb/2131883250029064194/img/Tu639NPt6HRmg_8a.jpg" width="260" alt="A sheet music visualization"></a><br>
+<b><a href="https://x.com/rvm0n_/status/2131885467742453979">A sheet music visualization</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><a href="https://x.com/rvm0n_">@rvm0n_</a> · 1.4K views · 25 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/rvm0n_/status/2131885467742453979">Post</a> · <a href="https://video.twimg.com/amplify_video/2131883250029064194/vid/avc1/2160x3840/rXfDBxlLxwOzffUZ.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/bil0090/status/2131852766486126659"><img src="https://pbs.twimg.com/amplify_video_thumb/2131852475908943872/img/Y27lVl56FUEC_6Kd.jpg" width="260" alt="A timeline of AI progress across labs"></a><br>
+<b><a href="https://x.com/bil0090/status/2131852766486126659">A timeline of AI progress across labs</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><a href="https://x.com/bil0090">@bil0090</a> · 1.1K views · 27 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/bil0090/status/2131852766486126659">Post</a> · <a href="https://video.twimg.com/amplify_video/2131852475908943872/vid/avc1/1920x1080/S4RPo5VVq4P8nTYJ.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/_nodelay/status/2131758916178743682"><img src="https://pbs.twimg.com/amplify_video_thumb/2131758776730685440/img/5k0s4HmJSzNC_wAy.jpg" width="260" alt="An issue tracker visualization built on Astra Max"></a><br>
+<b><a href="https://x.com/_nodelay/status/2131758916178743682">An issue tracker visualization built on Astra Max</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: Built with Astra Max</sub><br>
+<sub><a href="https://x.com/_nodelay">@_nodelay</a> · 1K views · 26 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/_nodelay/status/2131758916178743682">Post</a> · <a href="https://video.twimg.com/amplify_video/2131758776730685440/vid/avc1/1920x1080/UkUMHFxZaqdb9Eem.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/zswang24/status/2131504274060480616"><img src="https://pbs.twimg.com/amplify_video_thumb/2131502862706581504/img/zDCuZsA6sUzkNEoz.jpg" width="260" alt="A more interesting scatterplot"></a><br>
+<b><a href="https://x.com/zswang24/status/2131504274060480616">A more interesting scatterplot</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><a href="https://x.com/zswang24">@zswang24</a> · 633 views · 19 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/zswang24/status/2131504274060480616">Post</a> · <a href="https://video.twimg.com/amplify_video/2131502862706581504/vid/avc1/1920x1080/GhkDZTvYb3OEAvPH.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%"></td>
+<td width="33%"></td>
+</tr>
+</table>

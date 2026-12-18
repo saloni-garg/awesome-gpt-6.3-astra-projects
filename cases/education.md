@@ -1,0 +1,377 @@
+# 🧪 Education & science simulations
+
+44 works, most viewed first. [Back to the full list](../README.md)
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/elietoubiana/status/2131530157823594789"><img src="https://pbs.twimg.com/amplify_video_thumb/2131530101099773952/img/pF2p7S7xNnwMOQXV.jpg" width="260" alt="A test on a hard set of radiology images"></a><br>
+<b><a href="https://x.com/elietoubiana/status/2131530157823594789">A test on a hard set of radiology images</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><a href="https://x.com/elietoubiana">@elietoubiana</a> · 488K views · 4.3K likes · Dec 11</sub><br>
+<sub><a href="https://x.com/elietoubiana/status/2131530157823594789">Post</a> · <a href="https://video.twimg.com/amplify_video/2131530101099773952/vid/avc1/1920x1080/36d7YWd7k9-TQl9Z.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/DeryaTR_/status/2131507984966504682"><img src="https://pbs.twimg.com/amplify_video_thumb/2131507766837530624/img/yU1vZXQi-b-nWIjz.jpg" width="260" alt="An immune cell signaling simulator"></a><br>
+<b><a href="https://x.com/DeryaTR_/status/2131507984966504682">An immune cell signaling simulator</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · 265K views · 2.7K likes · Dec 11</sub><br>
+<sub><a href="https://x.com/DeryaTR_/status/2131507984966504682">Post</a> · <a href="https://video.twimg.com/amplify_video/2131507766837530624/vid/avc1/1920x1080/KOtcT6b5U1RLTYs1.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/rileybrown/status/2132117315500249128"><img src="https://pbs.twimg.com/amplify_video_thumb/2132117232553537536/img/pAZjGrHNrfLd2N84.jpg" width="260" alt="Testing visual understanding, then explaining the process"></a><br>
+<b><a href="https://x.com/rileybrown/status/2132117315500249128">Testing visual understanding, then explaining the process</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><a href="https://x.com/rileybrown">@rileybrown</a> · 169K views · 2.3K likes · Dec 13</sub><br>
+<sub><a href="https://x.com/rileybrown/status/2132117315500249128">Post</a> · <a href="https://video.twimg.com/amplify_video/2132117232553537536/vid/avc1/1920x1080/Kw8adp9HehcbnMkF.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/vincenzolandino/status/2131914711684018509"><img src="https://pbs.twimg.com/amplify_video_thumb/2131914625197256704/img/1tl2m62s1RPTJFbr.jpg" width="260" alt="A breakdown of the last two laps at Abu Dhabi 2021"></a><br>
+<b><a href="https://x.com/vincenzolandino/status/2131914711684018509">A breakdown of the last two laps at Abu Dhabi 2021</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><a href="https://x.com/vincenzolandino">@vincenzolandino</a> · 161K views · 1.1K likes · Dec 13</sub><br>
+<sub><a href="https://x.com/vincenzolandino/status/2131914711684018509">Post</a> · <a href="https://video.twimg.com/amplify_video/2131914625197256704/vid/avc1/1280x720/SR_8f0L51ntsmjsT.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0interestrates/status/2131570192144908325"><img src="https://pbs.twimg.com/amplify_video_thumb/2131564212166262784/img/x_guOdoSBnRw7fS8.jpg" width="260" alt="Inside a TSMC fab, in Blender"></a><br>
+<b><a href="https://x.com/0interestrates/status/2131570192144908325">Inside a TSMC fab, in Blender</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Blender · author says: Made in Blender</sub><br>
+<sub><a href="https://x.com/0interestrates">@0interestrates</a> · 148K views · 2.3K likes · Dec 12</sub><br>
+<sub><a href="https://x.com/0interestrates/status/2131570192144908325">Post</a> · <a href="https://video.twimg.com/amplify_video/2131564212166262784/vid/avc1/3840x2160/zPAZG7KY-FVE1XjE.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/IronSteveZhou/status/2131879416968212689"><img src="https://pbs.twimg.com/amplify_video_thumb/2131878627176529920/img/jalqxz_9x683z0kI.jpg" width="260" alt="Reconstructing Radiohead's opening 30 seconds in Python"></a><br>
+<b><a href="https://x.com/IronSteveZhou/status/2131879416968212689">Reconstructing Radiohead's opening 30 seconds in Python</a></b><br>
+<sub><code>💬 Prompt</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Python · author says: Done in under 10 minutes; Python only, no Suno MCP · prompt: “Reconstruct the first 30s from Radiohead 'Everything is in its right place' and make a 2-min video explaining in detail what you did.”</sub><br>
+<sub><a href="https://x.com/IronSteveZhou">@IronSteveZhou</a> · 130K views · 895 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/IronSteveZhou/status/2131879416968212689">Post</a> · <a href="https://video.twimg.com/amplify_video/2131878627176529920/vid/avc1/1440x810/hk_PvxNE49ysBBQb.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Av1dlive/status/2131735149650043323"><img src="https://pbs.twimg.com/amplify_video_thumb/2131735071073927168/img/zTSTAsX_yhfSZYJk.jpg" width="260" alt="An F1 explainer on how Verstappen won in Abu Dhabi"></a><br>
+<b><a href="https://x.com/Av1dlive/status/2131735149650043323">An F1 explainer on how Verstappen won in Abu Dhabi</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: Astra found race footage and F1 telemetry itself; Editing, voiceover and piano score all by Astra</sub><br>
+<sub><a href="https://x.com/Av1dlive">@Av1dlive</a> · 129K views · 853 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/Av1dlive/status/2131735149650043323">Post</a> · <a href="https://video.twimg.com/amplify_video/2131735071073927168/vid/avc1/1920x1080/YIAU2JRmmB5hgLbN.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/khajochi/status/2131963981061669166"><img src="https://pbs.twimg.com/amplify_video_thumb/2131962438090407936/img/FrK-ebAQEG9eENv4.jpg" width="260" alt="Dance choreography blocked out with practice visuals"></a><br>
+<b><a href="https://x.com/khajochi/status/2131963981061669166">Dance choreography blocked out with practice visuals</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><a href="https://x.com/khajochi">@khajochi</a> · 124K views · 1.5K likes · Dec 13</sub><br>
+<sub><a href="https://x.com/khajochi/status/2131963981061669166">Post</a> · <a href="https://video.twimg.com/amplify_video/2131962438090407936/vid/avc1/1440x1440/0Hs_ZyNwLUvSU-iM.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/TrungTPhan/status/2131764542120312927"><img src="https://pbs.twimg.com/amplify_video_thumb/2131764494997344256/img/1aG8vjvOhlsjvr9U.jpg" width="260" alt="NBA highlights analyzed with player grades"></a><br>
+<b><a href="https://x.com/TrungTPhan/status/2131764542120312927">NBA highlights analyzed with player grades</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: Found footage, added graphics and narration in ~5 min</sub><br>
+<sub><a href="https://x.com/TrungTPhan">@TrungTPhan</a> · 117K views · 443 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/TrungTPhan/status/2131764542120312927">Post</a> · <a href="https://video.twimg.com/amplify_video/2131764494997344256/vid/avc1/1280x720/suN1wsaIHgdQ65rg.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/zubububu/status/2132004146098385295"><img src="https://pbs.twimg.com/amplify_video_thumb/2132004019027759104/img/98V7iOpmcrLscWK-.jpg" width="260" alt="Comparing a score in a video with the actual playing"></a><br>
+<b><a href="https://x.com/zubububu/status/2132004146098385295">Comparing a score in a video with the actual playing</a></b><br>
+<sub><code>💬 Prompt</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: prompt: “この動画の譜面と、実際に行っている操作を比較して違いを見れるようにして”</sub><br>
+<sub><a href="https://x.com/zubububu">@zubububu</a> · 95.1K views · 1.1K likes · Dec 13</sub><br>
+<sub><a href="https://x.com/zubububu/status/2132004146098385295">Post</a> · <a href="https://video.twimg.com/amplify_video/2132004019027759104/vid/avc1/720x1122/139f_3UXpe7TcyZB.mp4?tag=14">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/ali_nojoumi/status/2131749091768189081"><img src="https://pbs.twimg.com/amplify_video_thumb/2131745669085827072/img/jd-6__m40G1hwz7K.jpg" width="260" alt="An HTML explainer of how a cordless drill works"></a><br>
+<b><a href="https://x.com/ali_nojoumi/status/2131749091768189081">An HTML explainer of how a cordless drill works</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: Asked for one HTML file</sub><br>
+<sub><a href="https://x.com/ali_nojoumi">@ali_nojoumi</a> · 65.9K views · 982 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/ali_nojoumi/status/2131749091768189081">Post</a> · <a href="https://video.twimg.com/amplify_video/2131745669085827072/vid/avc1/1512x720/p30tiGJveAq94jCI.mp4?tag=14">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Numbcoder/status/2132043007767781648"><img src="https://pbs.twimg.com/amplify_video_thumb/2132042809050087424/img/x1u46cfZ3_NC3-yQ.jpg" width="260" alt="A guitar lesson video from a quick cover arrangement"></a><br>
+<b><a href="https://x.com/Numbcoder/status/2132043007767781648">A guitar lesson video from a quick cover arrangement</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: Used a fast rearranged cover to avoid online tabs</sub><br>
+<sub><a href="https://x.com/Numbcoder">@Numbcoder</a> · 56.5K views · 614 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/Numbcoder/status/2132043007767781648">Post</a> · <a href="https://video.twimg.com/amplify_video/2132042809050087424/vid/avc1/1280x720/VJkdytWDyYmCYl6U.mp4?tag=14">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Legendaryy/status/2131781399879577610"><img src="https://pbs.twimg.com/amplify_video_thumb/2131781376353648640/img/QrHtZQgNODQZ2j2d.jpg" width="260" alt="Explaining a brain MRI from 1,392 DICOM images"></a><br>
+<b><a href="https://x.com/Legendaryy/status/2131781399879577610">Explaining a brain MRI from 1,392 DICOM images</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: Given all 1,392 DICOM images; Built two 3D artery models from scan data</sub><br>
+<sub><a href="https://x.com/Legendaryy">@Legendaryy</a> · 47.5K views · 328 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/Legendaryy/status/2131781399879577610">Post</a> · <a href="https://video.twimg.com/amplify_video/2131781376353648640/vid/avc1/1080x1350/VfD7L2UUAR9Ai0pi.mp4?tag=16">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/DerekNee/status/2131771166012661948"><img src="https://pbs.twimg.com/amplify_video_thumb/2131769786229301248/img/MSDUhsrNaPCrRtlR.jpg" width="260" alt="A technical breakdown of the 1984 ad remake"></a><br>
+<b><a href="https://x.com/DerekNee/status/2131771166012661948">A technical breakdown of the 1984 ad remake</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: C++, Metal, Blender · author says: Breakdown video generated by Astra; Custom C++ rasterizer plus Metal renderer; 11 modular Blender scenes</sub><br>
+<sub><a href="https://x.com/DerekNee">@DerekNee</a> · 43.2K views · 393 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/DerekNee/status/2131771166012661948">Post</a> · <a href="https://video.twimg.com/amplify_video/2131769786229301248/vid/avc1/1080x1920/OqhTunlVfeaXSxSW.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/123dghas/status/2131748133667545138"><img src="https://pbs.twimg.com/amplify_video_thumb/2131746672686555136/img/07ptkAp1R6l-d8NE.jpg" width="260" alt="A football tactics breakdown of a World Cup clip"></a><br>
+<b><a href="https://x.com/123dghas/status/2131748133667545138">A football tactics breakdown of a World Cup clip</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: Input: a 47-second World Cup wide-angle clip; Wrote code to draw player rings and run lines</sub><br>
+<sub><a href="https://x.com/123dghas">@123dghas</a> · 35.4K views · 216 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/123dghas/status/2131748133667545138">Post</a> · <a href="https://video.twimg.com/amplify_video/2131746672686555136/vid/avc1/1920x900/1CTWzbMtj5gPUTpt.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/HarveenChadha/status/2131683015575400528"><img src="https://pbs.twimg.com/amplify_video_thumb/2131677340942098432/img/p-LKMZpQ4y0tLh3R.jpg" width="260" alt="A video on the history and values of the Golden Temple"></a><br>
+<b><a href="https://x.com/HarveenChadha/status/2131683015575400528">A video on the history and values of the Golden Temple</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: Prompt came from the author's mom</sub><br>
+<sub><a href="https://x.com/HarveenChadha">@HarveenChadha</a> · 21.2K views · 494 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/HarveenChadha/status/2131683015575400528">Post</a> · <a href="https://video.twimg.com/amplify_video/2131677340942098432/vid/avc1/1920x1080/Aa1imTvRPDgT5IkP.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/op7418/status/2131667425284505865"><img src="https://pbs.twimg.com/amplify_video_thumb/2131667074900721664/img/oRbFF2wbb0q-AwOW.jpg" width="260" alt="A science explainer animated in SVG"></a><br>
+<b><a href="https://x.com/op7418/status/2131667425284505865">A science explainer animated in SVG</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: SVG · author says: Every frame drawn in SVG</sub><br>
+<sub><a href="https://x.com/op7418">@op7418</a> · 17.7K views · 52 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/op7418/status/2131667425284505865">Post</a> · <a href="https://video.twimg.com/amplify_video/2131667074900721664/vid/avc1/1920x1080/oM7D-qBdoQcQWRQ-.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/xiaoyuboi/status/2131655290156417501"><img src="https://pbs.twimg.com/amplify_video_thumb/2131655169985376256/img/_vacXBX-Sxd4dPB5.jpg" width="260" alt="Two 3D science videos in half an hour"></a><br>
+<b><a href="https://x.com/xiaoyuboi/status/2131655290156417501">Two 3D science videos in half an hour</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Blender · author says: Two videos in about half an hour; Astra wrote code to control Blender</sub><br>
+<sub><a href="https://x.com/xiaoyuboi">@xiaoyuboi</a> · 17.1K views · 122 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/xiaoyuboi/status/2131655290156417501">Post</a> · <a href="https://video.twimg.com/amplify_video/2131655169985376256/vid/avc1/1080x1920/oZnGxvkZbs2RYhQw.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/omarsar0/status/2131836634903801925"><img src="https://pbs.twimg.com/amplify_video_thumb/2131836043175264258/img/gClHE9nfS3Klv3Vr.jpg" width="260" alt="An animated explainer on the attention mechanism"></a><br>
+<b><a href="https://x.com/omarsar0/status/2131836634903801925">An animated explainer on the attention mechanism</a></b><br>
+<sub><code>💬 Prompt</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: prompt: “Create me a visual video explainer with insane animations that explains the attention mechanism in LLMs.”</sub><br>
+<sub><a href="https://x.com/omarsar0">@omarsar0</a> · 14.9K views · 154 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/omarsar0/status/2131836634903801925">Post</a> · <a href="https://video.twimg.com/amplify_video/2131836043175264258/vid/avc1/1920x1080/IKDyAdO_tscwNIhd.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/DeryaTR_/status/2131924562853921185"><img src="https://pbs.twimg.com/amplify_video_thumb/2131899840669855744/img/IX0Ny3M09ZpZ_ZC6.jpg" width="260" alt="A Butterfly Atlas, an interactive 3D field guide"></a><br>
+<b><a href="https://x.com/DeryaTR_/status/2131924562853921185">A Butterfly Atlas, an interactive 3D field guide</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · 10.3K views · 162 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/DeryaTR_/status/2131924562853921185">Post</a> · <a href="https://video.twimg.com/amplify_video/2131899840669855744/vid/avc1/1920x1080/_ZEvLhcfkBMHmR9m.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/swiat_ai/status/2132053765712699692"><img src="https://pbs.twimg.com/amplify_video_thumb/2132052848351346689/img/lm7ubgEJAstDONJt.jpg" width="260" alt="An explainer animation"></a><br>
+<b><a href="https://x.com/swiat_ai/status/2132053765712699692">An explainer animation</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: ElevenLabs</sub><br>
+<sub><a href="https://x.com/swiat_ai">@swiat_ai</a> · 10.3K views · 74 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/swiat_ai/status/2132053765712699692">Post</a> · <a href="https://video.twimg.com/amplify_video/2132052848351346689/vid/avc1/1080x1920/FzRm5dQoRn7plKfO.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/csaba_kissi/status/2131845729417343070"><img src="https://pbs.twimg.com/amplify_video_thumb/2131845624786006016/img/omRKDEH0BpLBP_Lu.jpg" width="260" alt="A narrated explainer made in 10 minutes"></a><br>
+<b><a href="https://x.com/csaba_kissi/status/2131845729417343070">A narrated explainer made in 10 minutes</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: Took 10 minutes, narration included</sub><br>
+<sub><a href="https://x.com/csaba_kissi">@csaba_kissi</a> · 8.1K views · 93 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/csaba_kissi/status/2131845729417343070">Post</a> · <a href="https://video.twimg.com/amplify_video/2131845624786006016/vid/avc1/1920x1080/GFmzJQV-TbiH-Kx2.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/CrazyKaomei/status/2131632746955210886"><img src="https://pbs.twimg.com/amplify_video_thumb/2131632379336990720/img/BC9nZFrjc_rWqIEJ.jpg" width="260" alt="An explainer video from the explainer-video skill"></a><br>
+<b><a href="https://x.com/CrazyKaomei/status/2131632746955210886">An explainer video from the explainer-video skill</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: explainer-video · author says: Ran the open-source explainer-video skill</sub><br>
+<sub><a href="https://x.com/CrazyKaomei">@CrazyKaomei</a> · 7.5K views · 115 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/CrazyKaomei/status/2131632746955210886">Post</a> · <a href="https://video.twimg.com/amplify_video/2131632379336990720/vid/avc1/1920x1080/EFaRdUlET6vgsgb-.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0xfflock/status/2131511433167016234"><img src="https://pbs.twimg.com/amplify_video_thumb/2131510193544626176/img/TYTcelcQWx6SKkD1.jpg" width="260" alt="A complex idea explained visually, rendered with fframes"></a><br>
+<b><a href="https://x.com/0xfflock/status/2131511433167016234">A complex idea explained visually, rendered with fframes</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: fframes · author says: Rendered with fframes</sub><br>
+<sub><a href="https://x.com/0xfflock">@0xfflock</a> · 7.4K views · 165 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/0xfflock/status/2131511433167016234">Post</a> · <a href="https://video.twimg.com/amplify_video/2131510193544626176/vid/avc1/1920x1080/OP4X5w8l6KZPOstB.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Meta8Mate/status/2131698434189169127"><img src="https://pbs.twimg.com/amplify_video_thumb/2131698402333507584/img/vUdUwF3MhT_ZX22e.jpg" width="260" alt="A short explainer on the quantum threat"></a><br>
+<b><a href="https://x.com/Meta8Mate/status/2131698434189169127">A short explainer on the quantum threat</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><a href="https://x.com/Meta8Mate">@Meta8Mate</a> · 7.3K views · 18 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/Meta8Mate/status/2131698434189169127">Post</a> · <a href="https://video.twimg.com/amplify_video/2131698402333507584/vid/avc1/1920x1080/3AglQFy6aUwqltG3.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/csaba_kissi/status/2132127806020546580"><img src="https://pbs.twimg.com/amplify_video_thumb/2132127408446648321/img/tbAwhwWvfmrTm7Zc.jpg" width="260" alt="A four-stroke engine explainer video"></a><br>
+<b><a href="https://x.com/csaba_kissi/status/2132127806020546580">A four-stroke engine explainer video</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: Built in 10 minutes; Narration included, no third-party API</sub><br>
+<sub><a href="https://x.com/csaba_kissi">@csaba_kissi</a> · 6.6K views · 79 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/csaba_kissi/status/2132127806020546580">Post</a> · <a href="https://video.twimg.com/amplify_video/2132127408446648321/vid/avc1/1920x1080/ni5a8RAU3uwD7ouY.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/rvm0n_/status/2131728130058645597"><img src="https://pbs.twimg.com/amplify_video_thumb/2131727141939105792/img/qJxEjptqLC-3JPeX.jpg" width="260" alt="An explainer on a Scriabin etude"></a><br>
+<b><a href="https://x.com/rvm0n_/status/2131728130058645597">An explainer on a Scriabin etude</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><a href="https://x.com/rvm0n_">@rvm0n_</a> · 5.1K views · 107 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/rvm0n_/status/2131728130058645597">Post</a> · <a href="https://video.twimg.com/amplify_video/2131727141939105792/vid/avc1/3840x2160/InnnYhhpnxWFWS8q.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/justin_hart/status/2131977249846935698"><img src="https://pbs.twimg.com/amplify_video_thumb/2131977117135237120/img/hsg8SAvsdtes3RRk.jpg" width="260" alt="A 9-minute documentary explaining an astronomy post"></a><br>
+<b><a href="https://x.com/justin_hart/status/2131977249846935698">A 9-minute documentary explaining an astronomy post</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: Asked for a 9-minute documentary explaining a post</sub><br>
+<sub><a href="https://x.com/justin_hart">@justin_hart</a> · 5.1K views · 20 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/justin_hart/status/2131977249846935698">Post</a> · <a href="https://video.twimg.com/amplify_video/2131977117135237120/vid/avc1/1280x720/R4rz0qZuZaG743wa.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/jwt0625/status/2132035976738594851"><img src="https://pbs.twimg.com/amplify_video_thumb/2132033902424596480/img/noqItqgqmRFqp9ye.jpg" width="260" alt="An explainer on atom probe tomography"></a><br>
+<b><a href="https://x.com/jwt0625/status/2132035976738594851">An explainer on atom probe tomography</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><a href="https://x.com/jwt0625">@jwt0625</a> · 4.3K views · 78 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/jwt0625/status/2132035976738594851">Post</a> · <a href="https://video.twimg.com/amplify_video/2132033902424596480/vid/avc1/1920x1080/aYx5S0wEo8V9uplG.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Arin_Yumi/status/2131807235844329978"><img src="https://pbs.twimg.com/amplify_video_thumb/2131807111021801472/img/3Y06jd-Z3O9Kjm4M.jpg" width="260" alt="A ten-minute explainer on Japanese politics"></a><br>
+<b><a href="https://x.com/Arin_Yumi/status/2131807235844329978">A ten-minute explainer on Japanese politics</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: Made entirely from a single prompt</sub><br>
+<sub><a href="https://x.com/Arin_Yumi">@Arin_Yumi</a> · 4K views · 57 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/Arin_Yumi/status/2131807235844329978">Post</a> · <a href="https://video.twimg.com/amplify_video/2131807111021801472/vid/avc1/1920x1080/oNETT8aebYBYwZQ3.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/christianreber/status/2132084080346886382"><img src="https://pbs.twimg.com/amplify_video_thumb/2132083687197933568/img/afzvwPFTqVJWxdsY.jpg" width="260" alt="A coding session with two kids, aged 9 and 11"></a><br>
+<b><a href="https://x.com/christianreber/status/2132084080346886382">A coding session with two kids, aged 9 and 11</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: One coding session with his 9- and 11-year-old</sub><br>
+<sub><a href="https://x.com/christianreber">@christianreber</a> · 3.4K views · 38 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/christianreber/status/2132084080346886382">Post</a> · <a href="https://video.twimg.com/amplify_video/2132083687197933568/vid/avc1/2982x1500/uhDRzNWP8RzRKSYP.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Chiragrx07/status/2132120221356020110"><img src="https://pbs.twimg.com/amplify_video_thumb/2132119964358443008/img/z5pcInRefwouhrgd.jpg" width="260" alt="A beating heart with four synced heart murmurs"></a><br>
+<b><a href="https://x.com/Chiragrx07/status/2132120221356020110">A beating heart with four synced heart murmurs</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><a href="https://x.com/Chiragrx07">@Chiragrx07</a> · 2.8K views · 64 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/Chiragrx07/status/2132120221356020110">Post</a> · <a href="https://video.twimg.com/amplify_video/2132119964358443008/vid/avc1/1600x1040/K0hIaQhTIQbUfLh6.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/daigakuyounoaka/status/2131787646703948251"><img src="https://pbs.twimg.com/amplify_video_thumb/2131787013456347136/img/wy45z_RQWJMjhtW-.jpg" width="260" alt="An explainer video for the author's own paper"></a><br>
+<b><a href="https://x.com/daigakuyounoaka/status/2131787646703948251">An explainer video for the author's own paper</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: Only the paper link given, then light wording edits</sub><br>
+<sub><a href="https://x.com/daigakuyounoaka">@daigakuyounoaka</a> · 2.6K views · 44 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/daigakuyounoaka/status/2131787646703948251">Post</a> · <a href="https://video.twimg.com/amplify_video/2131787013456347136/vid/avc1/1280x720/OoY1zaggFSNyd5oM.mp4?tag=14">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/LanzhiAI/status/2132019442691277103"><img src="https://pbs.twimg.com/amplify_video_thumb/2132018169074032640/img/sWybh53v6hcB_Rjy.jpg" width="260" alt="An automated bilingual interactive picture book for kids"></a><br>
+<b><a href="https://x.com/LanzhiAI/status/2132019442691277103">An automated bilingual interactive picture book for kids</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: gpt-image-2.6-flare, ElevenLabs · author says: Story, storyboard and review by Astra on high thinking; 12 layered illustrations by gpt-image-2.6-flare; Voices by ElevenLabs eleven_v4</sub><br>
+<sub><a href="https://x.com/LanzhiAI">@LanzhiAI</a> · 2.5K views · 33 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/LanzhiAI/status/2132019442691277103">Post</a> · <a href="https://video.twimg.com/amplify_video/2132018169074032640/vid/avc1/1920x1080/zHt2o0DCT55Eekuw.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/mylifcc/status/2131647357578289598"><img src="https://pbs.twimg.com/amplify_video_thumb/2131646738100531200/img/aIu2zp4mTfi7jwmo.jpg" width="260" alt="Astra's mathematical modelling in a 28-second demo"></a><br>
+<b><a href="https://x.com/mylifcc/status/2131647357578289598">Astra's mathematical modelling in a 28-second demo</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><a href="https://x.com/mylifcc">@mylifcc</a> · 1.7K views · 10 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/mylifcc/status/2131647357578289598">Post</a> · <a href="https://video.twimg.com/amplify_video/2131646738100531200/vid/avc1/1920x1080/lAXuTnHdXqGlvTpW.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/alexutopia/status/2131862496021815328"><img src="https://pbs.twimg.com/amplify_video_thumb/2131852312821874688/img/UmeDG_YlJ_DRVMTc.jpg" width="260" alt="An explainer of AI for kids"></a><br>
+<b><a href="https://x.com/alexutopia/status/2131862496021815328">An explainer of AI for kids</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Python · author says: Astra wrote script, animation, music and narration; Trained a small AI model in Python</sub><br>
+<sub><a href="https://x.com/alexutopia">@alexutopia</a> · 1.6K views · 49 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/alexutopia/status/2131862496021815328">Post</a> · <a href="https://video.twimg.com/amplify_video/2131852312821874688/vid/avc1/1920x1080/xolgiLvCnuCA2NBP.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/shaunralston/status/2131856442512777513"><img src="https://pbs.twimg.com/amplify_video_thumb/2131856391413649408/img/GinIfLgdzHmalWkA.jpg" width="260" alt="An interactive breakdown of Pentatonix's Hallelujah"></a><br>
+<b><a href="https://x.com/shaunralston/status/2131856442512777513">An interactive breakdown of Pentatonix's Hallelujah</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><a href="https://x.com/shaunralston">@shaunralston</a> · 1.4K views · 31 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/shaunralston/status/2131856442512777513">Post</a> · <a href="https://video.twimg.com/amplify_video/2131856391413649408/vid/avc1/1920x1080/n1ErVXDm9hWMJp6R.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/DrNassiriAfshar/status/2131913666778063031"><img src="https://pbs.twimg.com/amplify_video_thumb/2131913654199373824/img/2QtIfnzoV5-WH9Ez.jpg" width="260" alt="A medical animation made purely in code"></a><br>
+<b><a href="https://x.com/DrNassiriAfshar/status/2131913666778063031">A medical animation made purely in code</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Blender · author says: Made in a few minutes, purely in code; No Blender, AI video or manual animation</sub><br>
+<sub><a href="https://x.com/DrNassiriAfshar">@DrNassiriAfshar</a> · 1.3K views · 23 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/DrNassiriAfshar/status/2131913666778063031">Post</a> · <a href="https://video.twimg.com/amplify_video/2131913654199373824/vid/avc1/720x1280/unQ-htVxuBGGw7P4.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Polpotgaming4/status/2132061629538034016"><img src="https://pbs.twimg.com/amplify_video_thumb/2132061596910583808/img/MsbtnO7sKzzngdAD.jpg" width="260" alt="A Kurzgesagt-style video in one shot, no AI video"></a><br>
+<b><a href="https://x.com/Polpotgaming4/status/2132061629538034016">A Kurzgesagt-style video in one shot, no AI video</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: One shot, one prompt, no AI video model</sub><br>
+<sub><a href="https://x.com/Polpotgaming4">@Polpotgaming4</a> · 925 views · 39 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/Polpotgaming4/status/2132061629538034016">Post</a> · <a href="https://video.twimg.com/amplify_video/2132061596910583808/vid/avc1/720x720/mS_u4B7M4w8a6K02.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/NoraBestAI/status/2131688516191207784"><img src="https://pbs.twimg.com/amplify_video_thumb/2131688028137721856/img/FxlJH2rQHeNh7whD.jpg" width="260" alt="A Chinese science video about cats, Xueersi style"></a><br>
+<b><a href="https://x.com/NoraBestAI/status/2131688516191207784">A Chinese science video about cats, Xueersi style</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: Asked for Xueersi-style science video, free rein</sub><br>
+<sub><a href="https://x.com/NoraBestAI">@NoraBestAI</a> · 687 views · 8 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/NoraBestAI/status/2131688516191207784">Post</a> · <a href="https://video.twimg.com/amplify_video/2131688028137721856/vid/avc1/1920x1080/5_-FmtFiU4ZvK6p6.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/nanchang_x/status/2131582995178164275"><img src="https://pbs.twimg.com/amplify_video_thumb/2131582774100553728/img/y7_jOgXzb66-Yrja.jpg" width="260" alt="From the solar system to the universe, at the lightest setting"></a><br>
+<b><a href="https://x.com/nanchang_x/status/2131582995178164275">From the solar system to the universe, at the lightest setting</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: Light (lowest) reasoning mode; 7 minutes in total; 5-hour quota went 99% to 91%</sub><br>
+<sub><a href="https://x.com/nanchang_x">@nanchang_x</a> · 603 views · 14 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/nanchang_x/status/2131582995178164275">Post</a> · <a href="https://video.twimg.com/amplify_video/2131582774100553728/vid/avc1/1280x720/Lk7QelhFCVwOxPBE.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/AbhineetBiju/status/2131507483747536963"><img src="https://pbs.twimg.com/amplify_video_thumb/2131494166647738368/img/fUcIClywt8Oq0Ez3.jpg" width="260" alt="A cinematic explainer on red-black trees"></a><br>
+<b><a href="https://x.com/AbhineetBiju/status/2131507483747536963">A cinematic explainer on red-black trees</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: Wrote its own 3D rendering engine; Two chats used 1% of weekly limit; Ran on Max and Ultra</sub><br>
+<sub><a href="https://x.com/AbhineetBiju">@AbhineetBiju</a> · 552 views · 8 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/AbhineetBiju/status/2131507483747536963">Post</a> · <a href="https://video.twimg.com/amplify_video/2131494166647738368/vid/avc1/3840x2160/ep8vlnyQQ0hItuJU.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Decoded08/status/2132076811538289091"><img src="https://pbs.twimg.com/amplify_video_thumb/2132076787983081472/img/E9jTpyymMdldFe3N.jpg" width="260" alt="A retry storm simulator with an Outage button"></a><br>
+<b><a href="https://x.com/Decoded08/status/2132076811538289091">A retry storm simulator with an Outage button</a></b><br>
+<sub><code>💬 Prompt</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Codex, Playwright MCP · author says: Running in 14 minutes; 2 subagents, 41k tokens total; Astra planned; subagents built sim and animation · prompt: “Draw 1,000 clients around a central API. Give me an Outage button.”</sub><br>
+<sub><a href="https://x.com/Decoded08">@Decoded08</a> · 450 views · 6 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/Decoded08/status/2132076811538289091">Post</a> · <a href="https://video.twimg.com/amplify_video/2132076787983081472/vid/avc1/1080x1350/AZk0-n3Vpq3K6rvw.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/okbinnie/status/2131504412111818797"><img src="https://pbs.twimg.com/amplify_video_thumb/2131504209774403584/img/Ab1MM7I-kpwUtJdH.jpg" width="260" alt="A transformer explainer built in Codex"></a><br>
+<b><a href="https://x.com/okbinnie/status/2131504412111818797">A transformer explainer built in Codex</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Codex · author says: Run in Codex; Built and trained a transformer on a Mac</sub><br>
+<sub><a href="https://x.com/okbinnie">@okbinnie</a> · 430 views · 3 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/okbinnie/status/2131504412111818797">Post</a> · <a href="https://video.twimg.com/amplify_video/2131504209774403584/vid/avc1/1440x1440/uGcgFIbiKd_OxiJX.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%"></td>
+</tr>
+</table>

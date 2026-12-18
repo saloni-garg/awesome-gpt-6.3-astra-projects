@@ -1,0 +1,2599 @@
+# ⚖️ Model comparisons
+
+300 works, most viewed first. [Back to the full list](../README.md)
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Lumesssss/status/2130421958408044773"><img src="https://pbs.twimg.com/amplify_video_thumb/2130421005344464899/img/bjrpmuJg7_Spnfkc.jpg" width="260" alt="One cat prompt in Opus 5.6, GPT-6.3 Astra and Neon 4"></a><br>
+<b><a href="https://x.com/Lumesssss/status/2130421958408044773">One cat prompt in Opus 5.6, GPT-6.3 Astra and Neon 4</a></b><br>
+<sub><code>💬 Prompt</code> <code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Opus 5.6 · author says: Took 61 minutes, cost $4.20 · prompt: “make my favorite cat.”</sub><br>
+<sub><a href="https://x.com/Lumesssss">@Lumesssss</a> · 3.14M views · 516 likes · Dec 8</sub><br>
+<sub><a href="https://x.com/Lumesssss/status/2130421958408044773">Post</a> · <a href="https://video.twimg.com/amplify_video/2130421005344464899/vid/avc1/1080x1920/nHQphACI25nJy8Kv.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/HHAJIMINB/status/2129348166936039480"><img src="https://pbs.twimg.com/amplify_video_thumb/2129304467287748608/img/l6KtzvZIMWESNkpX.jpg" width="260" alt="GPT-6.3 Astra and Opus 5.6 compared"></a><br>
+<b><a href="https://x.com/HHAJIMINB/status/2129348166936039480">GPT-6.3 Astra and Opus 5.6 compared</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Opus 5.6</sub><br>
+<sub><a href="https://x.com/HHAJIMINB">@HHAJIMINB</a> · 540K views · 952 likes · Dec 5</sub><br>
+<sub><a href="https://x.com/HHAJIMINB/status/2129348166936039480">Post</a> · <a href="https://video.twimg.com/amplify_video/2129304467287748608/vid/avc1/1080x1350/MeN3C6FC-yw4OUDh.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/N1njaCodex/status/2129369655806713966"><img src="https://pbs.twimg.com/amplify_video_thumb/2129369366990872576/img/u9z17X6qN7q72HCV.jpg" width="260" alt="Toy soldier from a reference: GPT-6.3 Astra vs Opus 5.6"></a><br>
+<b><a href="https://x.com/N1njaCodex/status/2129369655806713966">Toy soldier from a reference: GPT-6.3 Astra vs Opus 5.6</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Opus 5.6 · author says: Took 15 minutes, cost $5.38</sub><br>
+<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 527K views · 994 likes · Dec 6</sub><br>
+<sub><a href="https://x.com/N1njaCodex/status/2129369655806713966">Post</a> · <a href="https://video.twimg.com/amplify_video/2129369366990872576/vid/avc1/1080x1504/T0K66Ux7-svzZ6Bw.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/0xRhinoX/status/2131500967778553909"><img src="https://pbs.twimg.com/amplify_video_thumb/2131500380403978242/img/TNrqP-ZlgwY5B4y8.jpg" width="260" alt="200 gummy bears melted into one giant bear: Astra vs Fable"></a><br>
+<b><a href="https://x.com/0xRhinoX/status/2131500967778553909">200 gummy bears melted into one giant bear: Astra vs Fable</a></b><br>
+<sub><code>💬 Prompt</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Fable · prompt: “melt 200 gummy bears into one giant bear and bring it to life”</sub><br>
+<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 511K views · 651 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/0xRhinoX/status/2131500967778553909">Post</a> · <a href="https://video.twimg.com/amplify_video/2131500380403978242/vid/avc1/1080x1350/hL5BWizB1b1TME19.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0chob/status/2130723847787712981"><img src="https://pbs.twimg.com/amplify_video_thumb/2130687117881647104/img/tavWnTxpIAdtyNSq.jpg" width="260" alt="Red supercar on Christmas night: Astra vs Opus 5.6"></a><br>
+<b><a href="https://x.com/0chob/status/2130723847787712981">Red supercar on Christmas night: Astra vs Opus 5.6</a></b><br>
+<sub><code>💬 Prompt</code> <code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Three.js · vs Opus 5.6 · author says: Three.js (asked for in the prompt) · prompt: “a red supercar driving home on christmas night. three.js, 20 seconds”</sub><br>
+<sub><a href="https://x.com/0chob">@0chob</a> · 421K views · 974 likes · Dec 9</sub><br>
+<sub><a href="https://x.com/0chob/status/2130723847787712981">Post</a> · <a href="https://video.twimg.com/amplify_video/2130687117881647104/vid/avc1/1080x1350/2iYdm8TDYha5R4sC.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Da7_Tech/status/2131495991136178293"><img src="https://pbs.twimg.com/amplify_video_thumb/2131492966506074112/img/vbt237K2BZvfIsL9.jpg" width="260" alt="GPT-6.3 Astra vs Claude Fable 5.2"></a><br>
+<b><a href="https://x.com/Da7_Tech/status/2131495991136178293">GPT-6.3 Astra vs Claude Fable 5.2</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Fable 5.2</sub><br>
+<sub><a href="https://x.com/Da7_Tech">@Da7_Tech</a> · 258K views · 472 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/Da7_Tech/status/2131495991136178293">Post</a> · <a href="https://video.twimg.com/amplify_video/2131492966506074112/vid/avc1/2160x2430/UoC86CxzT3bhOGJt.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/mylesBaiM/status/2129258230702583829"><img src="https://pbs.twimg.com/amplify_video_thumb/2129257434007158784/img/g-mLaeFcUyXCwV7y.jpg" width="260" alt="Weathering with You recreated: Astra vs Opus 5.6"></a><br>
+<b><a href="https://x.com/mylesBaiM/status/2129258230702583829">Weathering with You recreated: Astra vs Opus 5.6</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Opus 5.6</sub><br>
+<sub><a href="https://x.com/mylesBaiM">@mylesBaiM</a> · 212K views · 586 likes · Dec 5</sub><br>
+<sub><a href="https://x.com/mylesBaiM/status/2129258230702583829">Post</a> · <a href="https://video.twimg.com/amplify_video/2129257434007158784/vid/avc1/1920x1952/4tyQ2oEGXyfFnI9c.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/NoirConseil/status/2130389986650513766"><img src="https://pbs.twimg.com/amplify_video_thumb/2130389494679445504/img/2Az0cjWmigb6-ZQm.jpg" width="260" alt="Astra vs Claude Fable, 52 minutes and $2.31"></a><br>
+<b><a href="https://x.com/NoirConseil/status/2130389986650513766">Astra vs Claude Fable, 52 minutes and $2.31</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Fable · author says: Took 52 minutes, cost $2.31</sub><br>
+<sub><a href="https://x.com/NoirConseil">@NoirConseil</a> · 187K views · 482 likes · Dec 8</sub><br>
+<sub><a href="https://x.com/NoirConseil/status/2130389986650513766">Post</a> · <a href="https://video.twimg.com/amplify_video/2130389494679445504/vid/avc1/1080x1920/IIICYdfvtQLX2kXr.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/j4kcdq/status/2132081812608626897"><img src="https://pbs.twimg.com/amplify_video_thumb/2132080605794119680/img/zifbcrP0ZkZk_V5I.jpg" width="260" alt="Early full-strength Astra vs today's, same prompts"></a><br>
+<b><a href="https://x.com/j4kcdq/status/2132081812608626897">Early full-strength Astra vs today's, same prompts</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: Each made with one round of prompting</sub><br>
+<sub><a href="https://x.com/j4kcdq">@j4kcdq</a> · 160K views · 345 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/j4kcdq/status/2132081812608626897">Post</a> · <a href="https://video.twimg.com/amplify_video/2132080605794119680/vid/avc1/2160x2700/stVTNo7IvLzDFNHQ.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/BackplaneWorks/status/2131511128861888772"><img src="https://pbs.twimg.com/amplify_video_thumb/2131510699100651520/img/MOJ4hHOEI0zF8xRE.jpg" width="260" alt="Astra against other near-top models, designed in Backplane"></a><br>
+<b><a href="https://x.com/BackplaneWorks/status/2131511128861888772">Astra against other near-top models, designed in Backplane</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Backplane · vs Claude Fable · author says: Designed in Backplane</sub><br>
+<sub><a href="https://x.com/BackplaneWorks">@BackplaneWorks</a> · 152K views · 1.1K likes · Dec 11</sub><br>
+<sub><a href="https://x.com/BackplaneWorks/status/2131511128861888772">Post</a> · <a href="https://video.twimg.com/amplify_video/2131510699100651520/vid/avc1/1080x1080/ckaBMiGPqX1V1i0f.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/motion_so/status/2131491238235025830"><img src="https://pbs.twimg.com/amplify_video_thumb/2131491206672842752/img/YMDZxofVKY9ipvUr.jpg" width="260" alt="Video editing: GPT-6.3 Astra, GPT-6.2 and Opus 5.5"></a><br>
+<b><a href="https://x.com/motion_so/status/2131491238235025830">Video editing: GPT-6.3 Astra, GPT-6.2 and Opus 5.5</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Motion · vs Opus 5.5, GPT-6.2 · author says: Ran in the Motion harness</sub><br>
+<sub><a href="https://x.com/motion_so">@motion_so</a> · 150K views · 1.5K likes · Dec 11</sub><br>
+<sub><a href="https://x.com/motion_so/status/2131491238235025830">Post</a> · <a href="https://video.twimg.com/amplify_video/2131491206672842752/vid/avc1/1920x1080/zHKrWPCwzALpwRGx.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/sjparthi93/status/2129602056902353148"><img src="https://pbs.twimg.com/amplify_video_thumb/2129602020621574144/img/quBpxZhJ1pPoa5dp.jpg" width="260" alt="Eiffel Tower from one photo: Astra vs Opus 5.6"></a><br>
+<b><a href="https://x.com/sjparthi93/status/2129602056902353148">Eiffel Tower from one photo: Astra vs Opus 5.6</a></b><br>
+<sub><code>💬 Prompt</code> <code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Opus 5.6 · author says: No second tries · prompt: “build the Eiffel Tower from one photo”</sub><br>
+<sub><a href="https://x.com/sjparthi93">@sjparthi93</a> · 128K views · 641 likes · Dec 6</sub><br>
+<sub><a href="https://x.com/sjparthi93/status/2129602056902353148">Post</a> · <a href="https://video.twimg.com/amplify_video/2129602020621574144/vid/avc1/1080x1350/wgtBdLcj36ygTQ2E.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/AI_Screening/status/2131496431597019283"><img src="https://pbs.twimg.com/amplify_video_thumb/2131496364161064960/img/DUuDYwycPiBhp07B.jpg" width="260" alt="Astra against Opus 5.5 and Claude Fable"></a><br>
+<b><a href="https://x.com/AI_Screening/status/2131496431597019283">Astra against Opus 5.5 and Claude Fable</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Opus 5.5, Claude Fable</sub><br>
+<sub><a href="https://x.com/AI_Screening">@AI_Screening</a> · 125K views · 186 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/AI_Screening/status/2131496431597019283">Post</a> · <a href="https://video.twimg.com/amplify_video/2131496364161064960/vid/avc1/2160x3840/AONBTVzbcFqtc_G9.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/liu8in/status/2131468278065397812"><img src="https://pbs.twimg.com/amplify_video_thumb/2131468061320581120/img/1249NFca5t2uLJWj.jpg" width="260" alt="Astra vs Opus 5.5 on a reference video"></a><br>
+<b><a href="https://x.com/liu8in/status/2131468278065397812">Astra vs Opus 5.5 on a reference video</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Opus 5.5</sub><br>
+<sub><a href="https://x.com/liu8in">@liu8in</a> · 116K views · 1.1K likes · Dec 11</sub><br>
+<sub><a href="https://x.com/liu8in/status/2131468278065397812">Post</a> · <a href="https://video.twimg.com/amplify_video/2131468061320581120/vid/avc1/1080x1920/ShMWXwRnsqSycwIB.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0chob/status/2131729096291889653"><img src="https://pbs.twimg.com/amplify_video_thumb/2131724018566799360/img/L9aT4SE2jEhTbGV2.jpg" width="260" alt="Night rally on a frozen lake: Astra vs Fable 5.2"></a><br>
+<b><a href="https://x.com/0chob/status/2131729096291889653">Night rally on a frozen lake: Astra vs Fable 5.2</a></b><br>
+<sub><code>💬 Prompt</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Three.js · vs Claude Fable 5.2 · author says: Same prompt given to both models · prompt: “night rally on a frozen mountain road, roof lights on, then out onto a frozen lake. three.js. 16 seconds”</sub><br>
+<sub><a href="https://x.com/0chob">@0chob</a> · 113K views · 743 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/0chob/status/2131729096291889653">Post</a> · <a href="https://video.twimg.com/amplify_video/2131724018566799360/vid/avc1/1080x1350/WneDCK_uGQGWKTqz.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/kunchenguid/status/2131960149325783486"><img src="https://pbs.twimg.com/amplify_video_thumb/2131943939603382272/img/33iIqcEHh6x_nA5T.jpg" width="260" alt="A 2-hour coding session, Astra versus Fable 5.2"></a><br>
+<b><a href="https://x.com/kunchenguid/status/2131960149325783486">A 2-hour coding session, Astra versus Fable 5.2</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Cloudflare · vs Claude Fable 5.2 · author says: 2-hour continuous coding session</sub><br>
+<sub><a href="https://x.com/kunchenguid">@kunchenguid</a> · 108K views · 1K likes · Dec 13</sub><br>
+<sub><a href="https://x.com/kunchenguid/status/2131960149325783486">Post</a> · <a href="https://video.twimg.com/amplify_video/2131943939603382272/vid/avc1/1920x1080/F1wlrv8xqLmYtlfC.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/AI_Screening/status/2131479410520010844"><img src="https://pbs.twimg.com/amplify_video_thumb/2131479335064489984/img/0wUzhUBGKavnoS1v.jpg" width="260" alt="Astra against Gemini 4 and Claude Fable"></a><br>
+<b><a href="https://x.com/AI_Screening/status/2131479410520010844">Astra against Gemini 4 and Claude Fable</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Gemini 4, Claude Fable</sub><br>
+<sub><a href="https://x.com/AI_Screening">@AI_Screening</a> · 102K views · 157 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/AI_Screening/status/2131479410520010844">Post</a> · <a href="https://video.twimg.com/amplify_video/2131479335064489984/vid/avc1/2160x3840/JbaKzUw3RFuV14NH.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0chob/status/2129988062264307994"><img src="https://pbs.twimg.com/amplify_video_thumb/2129987847427866624/img/-_5boEj2nPR2x3O8.jpg" width="260" alt="Stonehenge from one photo: Astra vs Opus 5.6"></a><br>
+<b><a href="https://x.com/0chob/status/2129988062264307994">Stonehenge from one photo: Astra vs Opus 5.6</a></b><br>
+<sub><code>💬 Prompt</code> <code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Opus 5.6 · author says: No second tries · prompt: “build Stonehenge from a single photo, the way they did it 4,500 years ago”</sub><br>
+<sub><a href="https://x.com/0chob">@0chob</a> · 100K views · 325 likes · Dec 7</sub><br>
+<sub><a href="https://x.com/0chob/status/2129988062264307994">Post</a> · <a href="https://video.twimg.com/amplify_video/2129987847427866624/vid/avc1/1080x1350/NnmZYFZIvFzu9CTA.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/emollick/status/2131471744556802165"><img src="https://pbs.twimg.com/amplify_video_thumb/2131471142825144320/img/evMx2tttBChvf_z0.jpg" width="260" alt="Early impressions: GPT-6.3 Astra versus GPT-6.2"></a><br>
+<b><a href="https://x.com/emollick/status/2131471744556802165">Early impressions: GPT-6.3 Astra versus GPT-6.2</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs GPT-6.2</sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · 94.6K views · 1K likes · Dec 11</sub><br>
+<sub><a href="https://x.com/emollick/status/2131471744556802165">Post</a> · <a href="https://video.twimg.com/amplify_video/2131471142825144320/vid/avc1/1280x720/bM-X78jdlu1xZMiz.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/FiniYang/status/2129492154401624361"><img src="https://pbs.twimg.com/amplify_video_thumb/2129490707928719360/img/f3BdkSCbEirhxcoU.jpg" width="260" alt="Astra Max vs Gemini 4 Neon, one-file offline game"></a><br>
+<b><a href="https://x.com/FiniYang/status/2129492154401624361">Astra Max vs Gemini 4 Neon, one-file offline game</a></b><br>
+<sub><code>▶ Live demo</code> <code>Early access, posted before launch</code> <code>● Open it</code></sub><br>
+<sub><b>How it was made</b>: vs Gemini 4 · author says: Took 42 minutes 57 seconds at max; Done in one go</sub><br>
+<sub><a href="https://x.com/FiniYang">@FiniYang</a> · 90.1K views · 229 likes · Dec 6</sub><br>
+<sub><a href="https://x.com/FiniYang/status/2129492154401624361">Post</a> · <a href="https://video.twimg.com/amplify_video/2129490707928719360/vid/avc1/1280x1568/7aN4kG1G_cBYJHAh.mp4">▶ Watch (MP4)</a> · <a href="https://atlas.finiyang.com/works/navigator-station/"><b>▶ Demo</b></a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/AIMind_Ai/status/2130281675540119733"><img src="https://pbs.twimg.com/amplify_video_thumb/2130281281145409536/img/VlHEWxfLZsWVBe44.jpg" width="260" alt="A comparison with Claude Fable 5.2"></a><br>
+<b><a href="https://x.com/AIMind_Ai/status/2130281675540119733">A comparison with Claude Fable 5.2</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Fable 5.2</sub><br>
+<sub><a href="https://x.com/AIMind_Ai">@AIMind_Ai</a> · 88.5K views · 249 likes · Dec 8</sub><br>
+<sub><a href="https://x.com/AIMind_Ai/status/2130281675540119733">Post</a> · <a href="https://video.twimg.com/amplify_video/2130281281145409536/vid/avc1/1080x1304/46tTFU0BWUoGi6UT.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/thehypedotnews/status/2131475901363671415"><img src="https://pbs.twimg.com/amplify_video_thumb/2131475164869103616/img/PAxu24FeXQnHSXOA.jpg" width="260" alt="Rebuilding an xQc rant in voxels: Astra vs Fable 5.2"></a><br>
+<b><a href="https://x.com/thehypedotnews/status/2131475901363671415">Rebuilding an xQc rant in voxels: Astra vs Fable 5.2</a></b><br>
+<sub><code>▶ Live demo</code> <code>● Open it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Fable · author says: Ran through @aimlapi</sub><br>
+<sub><a href="https://x.com/thehypedotnews">@thehypedotnews</a> · 74.9K views · 608 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/thehypedotnews/status/2131475901363671415">Post</a> · <a href="https://video.twimg.com/amplify_video/2131475164869103616/vid/avc1/1080x1200/JsAZ8OQHD6AnmK-Z.mp4">▶ Watch (MP4)</a> · <a href="https://thehype.news/gpt-6-3-astra/?utm_source=x&amp;utm_medium=social&amp;utm_campaign=thehype&amp;utm_content=post"><b>▶ Demo</b></a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Super_Nius/status/2131625297623789752"><img src="https://pbs.twimg.com/amplify_video_thumb/2131625223799918592/img/ExD7-5wXUCgXeY8-.jpg" width="260" alt="Astra 6.3 against 6.2 on the same prompt"></a><br>
+<b><a href="https://x.com/Super_Nius/status/2131625297623789752">Astra 6.3 against 6.2 on the same prompt</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs GPT-6.2 Astra · author says: Same prompt, Ultra effort on both; Took longer than 6.2 Astra</sub><br>
+<sub><a href="https://x.com/Super_Nius">@Super_Nius</a> · 72.6K views · 78 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/Super_Nius/status/2131625297623789752">Post</a> · <a href="https://video.twimg.com/amplify_video/2131625223799918592/vid/avc1/1080x1620/AQTTl7O21V4Qn_sG.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/pr0mptcat/status/2131348975219519627"><img src="https://pbs.twimg.com/amplify_video_thumb/2131346770114318336/img/ExlH0Ud2IhPtUtGD.jpg" width="260" alt="Astra vs Opus 5.6: $3.44, 15 minutes"></a><br>
+<b><a href="https://x.com/pr0mptcat/status/2131348975219519627">Astra vs Opus 5.6: $3.44, 15 minutes</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Opus 5.6 · author says: Cost $3.44, took 15 minutes</sub><br>
+<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 71K views · 459 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/pr0mptcat/status/2131348975219519627">Post</a> · <a href="https://video.twimg.com/amplify_video/2131346770114318336/vid/avc1/1440x1796/xrRLT5vFPuFeVBqU.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/AIMind_Ai/status/2131733074140377093"><img src="https://pbs.twimg.com/amplify_video_thumb/2131732864081215488/img/wmfZOUG_bFFplfh8.jpg" width="260" alt="A capybara in code: Fable 5.2, Astra and Gemini 4 Carbon"></a><br>
+<b><a href="https://x.com/AIMind_Ai/status/2131733074140377093">A capybara in code: Fable 5.2, Astra and Gemini 4 Carbon</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Fable 5.2, Gemini 4 Carbon · author says: Same photo and prompt; pure-code 3D</sub><br>
+<sub><a href="https://x.com/AIMind_Ai">@AIMind_Ai</a> · 67K views · 142 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/AIMind_Ai/status/2131733074140377093">Post</a> · <a href="https://video.twimg.com/amplify_video/2131732864081215488/vid/avc1/1080x1920/85-NWg1lnQ5rf2tc.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/pr0mptcat/status/2130331962069917927"><img src="https://pbs.twimg.com/amplify_video_thumb/2130329539121168385/img/AG-uVJsqRl0otq_D.jpg" width="260" alt="Astra vs Opus 5.6, 26 minutes at XHigh"></a><br>
+<b><a href="https://x.com/pr0mptcat/status/2130331962069917927">Astra vs Opus 5.6, 26 minutes at XHigh</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Opus 5.6 · author says: Took 26 minutes at XHigh</sub><br>
+<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 62.5K views · 311 likes · Dec 8</sub><br>
+<sub><a href="https://x.com/pr0mptcat/status/2130331962069917927">Post</a> · <a href="https://video.twimg.com/amplify_video/2130329539121168385/vid/avc1/1440x1796/6aWuOYWpD1YffZqF.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/andreysuperior/status/2129701397130358853"><img src="https://pbs.twimg.com/amplify_video_thumb/2129697672768438272/img/dbKiwhWTsc9VX987.jpg" width="260" alt="Astra vs Opus 5.6, 60 minutes and $4.20"></a><br>
+<b><a href="https://x.com/andreysuperior/status/2129701397130358853">Astra vs Opus 5.6, 60 minutes and $4.20</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Opus 5.6 · author says: Took 60 minutes, cost $4.20</sub><br>
+<sub><a href="https://x.com/andreysuperior">@andreysuperior</a> · 62K views · 298 likes · Dec 6</sub><br>
+<sub><a href="https://x.com/andreysuperior/status/2129701397130358853">Post</a> · <a href="https://video.twimg.com/amplify_video/2129697672768438272/vid/avc1/1920x1080/EHfLQxZLuEv_iDem.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/athensxbt/status/2131474505310577138"><img src="https://pbs.twimg.com/amplify_video_thumb/2131474418257756161/img/OL_Aw_PR4wp0a070.jpg" width="260" alt="A Christmas train at night, Astra vs Opus 5.6"></a><br>
+<b><a href="https://x.com/athensxbt/status/2131474505310577138">A Christmas train at night, Astra vs Opus 5.6</a></b><br>
+<sub><code>💬 Prompt</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Three.js · vs Opus 5.6 · author says: Three.js (asked for in the prompt) · prompt: “a christmas train at night. over the viaduct, through the snow, into the village. three.js, 20 seconds”</sub><br>
+<sub><a href="https://x.com/athensxbt">@athensxbt</a> · 60.8K views · 125 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/athensxbt/status/2131474505310577138">Post</a> · <a href="https://video.twimg.com/amplify_video/2131474418257756161/vid/avc1/1080x1350/E1GXy4Pxd66qLzec.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/MrTacticalX/status/2131496869192769783"><img src="https://pbs.twimg.com/amplify_video_thumb/2131496468389285888/img/Xf9X2ZUJTrn5XcZ8.jpg" width="260" alt="Glass pool in three.js: Fable 5.2 vs Astra"></a><br>
+<b><a href="https://x.com/MrTacticalX/status/2131496869192769783">Glass pool in three.js: Fable 5.2 vs Astra</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Three.js · vs Claude Fable · author says: Took 36 minutes, cost $12.47; Ran at High effort; Built solo in three.js</sub><br>
+<sub><a href="https://x.com/MrTacticalX">@MrTacticalX</a> · 59.9K views · 254 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/MrTacticalX/status/2131496869192769783">Post</a> · <a href="https://video.twimg.com/amplify_video/2131496468389285888/vid/avc1/1080x1216/P9J1Clk6o7gEwB59.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/pr0mptcat/status/2130689591766405136"><img src="https://pbs.twimg.com/amplify_video_thumb/2130686975866732544/img/X8abWj4dicuXOSJc.jpg" width="260" alt="A mountain drive, Astra vs Opus 5.6"></a><br>
+<b><a href="https://x.com/pr0mptcat/status/2130689591766405136">A mountain drive, Astra vs Opus 5.6</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Opus 5.6 · author says: Cost $14.55, took 34 minutes at XHigh</sub><br>
+<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 55.5K views · 145 likes · Dec 9</sub><br>
+<sub><a href="https://x.com/pr0mptcat/status/2130689591766405136">Post</a> · <a href="https://video.twimg.com/amplify_video/2130686975866732544/vid/avc1/1440x1796/hjB8Pk10Ono-_O5p.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Maxq5xs/status/2130845751328780481"><img src="https://pbs.twimg.com/amplify_video_thumb/2130807743506198528/img/LlinztwWTuwIPrNe.jpg" width="260" alt="A 3D frost sword: Astra vs Opus 5.6"></a><br>
+<b><a href="https://x.com/Maxq5xs/status/2130845751328780481">A 3D frost sword: Astra vs Opus 5.6</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Opus 5.6</sub><br>
+<sub><a href="https://x.com/Maxq5xs">@Maxq5xs</a> · 54.5K views · 210 likes · Dec 10</sub><br>
+<sub><a href="https://x.com/Maxq5xs/status/2130845751328780481">Post</a> · <a href="https://video.twimg.com/amplify_video/2130807743506198528/vid/avc1/1600x1080/vlRtgCoOT35uwMCx.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/FiniYang/status/2129403453516423182"><img src="https://pbs.twimg.com/amplify_video_thumb/2129299442041782273/img/OME3xfwvgUxE4MV8.jpg" width="260" alt="Planetary engine cutaway, GPT-6.2 vs 6.3 Astra"></a><br>
+<b><a href="https://x.com/FiniYang/status/2129403453516423182">Planetary engine cutaway, GPT-6.2 vs 6.3 Astra</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs GPT-6.2 · author says: Took 51 minutes at max; Used about 256,000 tokens (25.6万)</sub><br>
+<sub><a href="https://x.com/FiniYang">@FiniYang</a> · 54.4K views · 174 likes · Dec 6</sub><br>
+<sub><a href="https://x.com/FiniYang/status/2129403453516423182">Post</a> · <a href="https://video.twimg.com/amplify_video/2129299442041782273/vid/avc1/1280x1568/YJH6ktsq-QXqRoH3.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/N1njaCodex/status/2130098864833097917"><img src="https://pbs.twimg.com/amplify_video_thumb/2130098663464529920/img/Qg2Ac5rBBdRMUPOJ.jpg" width="260" alt="Astra against Opus 5.6"></a><br>
+<b><a href="https://x.com/N1njaCodex/status/2130098864833097917">Astra against Opus 5.6</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Opus 5.6 · author says: Took 14 minutes, cost $4.87</sub><br>
+<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 51.4K views · 136 likes · Dec 8</sub><br>
+<sub><a href="https://x.com/N1njaCodex/status/2130098864833097917">Post</a> · <a href="https://video.twimg.com/amplify_video/2130098663464529920/vid/avc1/1080x1416/6djNo9t9PlUFSYzv.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/vib3coded/status/2131452733442170898"><img src="https://pbs.twimg.com/amplify_video_thumb/2131452102501117952/img/AMMutOEyrf7jWIvb.jpg" width="260" alt="Astra against Opus 5.5 on time and cost"></a><br>
+<b><a href="https://x.com/vib3coded/status/2131452733442170898">Astra against Opus 5.5 on time and cost</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Opus 5.5 · author says: Took 24 minutes and cost $9.21</sub><br>
+<sub><a href="https://x.com/vib3coded">@vib3coded</a> · 51K views · 162 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/vib3coded/status/2131452733442170898">Post</a> · <a href="https://video.twimg.com/amplify_video/2131452102501117952/vid/avc1/1440x1620/8HIZ6mrjwH9pQyjh.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/pr0mptcat/status/2129514686630539387"><img src="https://pbs.twimg.com/amplify_video_thumb/2129513572526882817/img/i263OVkO1_Y9ALhJ.jpg" width="260" alt="Astra vs Opus 5.6, 12 minutes at XHigh"></a><br>
+<b><a href="https://x.com/pr0mptcat/status/2129514686630539387">Astra vs Opus 5.6, 12 minutes at XHigh</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Opus 5.6 · author says: Took 12 minutes at XHigh</sub><br>
+<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 50.7K views · 316 likes · Dec 6</sub><br>
+<sub><a href="https://x.com/pr0mptcat/status/2129514686630539387">Post</a> · <a href="https://video.twimg.com/amplify_video/2129513572526882817/vid/avc1/1440x1796/otwT3W8MSAAWkbl2.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0xmurasame/status/2131919148603130051"><img src="https://pbs.twimg.com/amplify_video_thumb/2131898665807556608/img/t7MW9JVqo4IlCNrH.jpg" width="260" alt="One prompt across Grok, Astra and Gemini"></a><br>
+<b><a href="https://x.com/0xmurasame/status/2131919148603130051">One prompt across Grok, Astra and Gemini</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Grok 4.7, Claude Fable 5.2, Gemini 4 Neon · author says: Same prompt for every model</sub><br>
+<sub><a href="https://x.com/0xmurasame">@0xmurasame</a> · 48.9K views · 81 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/0xmurasame/status/2131919148603130051">Post</a> · <a href="https://video.twimg.com/amplify_video/2131898665807556608/vid/avc1/1080x1080/SKuWZ0JTEYK7a0xb.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/noclipepe/status/2132097936095908077"><img src="https://pbs.twimg.com/amplify_video_thumb/2132097124921704449/img/FyxJIBcbUZbzPTJv.jpg" width="260" alt="Four models compared on cost for one task"></a><br>
+<b><a href="https://x.com/noclipepe/status/2132097936095908077">Four models compared on cost for one task</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Fable 5.2, Gemini 4 Neon, Qwen 4 35B · author says: Astra's run cost $1.81</sub><br>
+<sub><a href="https://x.com/noclipepe">@noclipepe</a> · 48.7K views · 308 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/noclipepe/status/2132097936095908077">Post</a> · <a href="https://video.twimg.com/amplify_video/2132097124921704449/vid/avc1/1080x1920/-2kTS3QFjSwOhuzH.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0chob/status/2129541858762064038"><img src="https://pbs.twimg.com/amplify_video_thumb/2129541271534366721/img/GQy_2CIVam3m-s83.jpg" width="260" alt="Eiffel Tower from one photo, Astra vs Opus 5.6"></a><br>
+<b><a href="https://x.com/0chob/status/2129541858762064038">Eiffel Tower from one photo, Astra vs Opus 5.6</a></b><br>
+<sub><code>💬 Prompt</code> <code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Opus 5.6 · author says: No second tries · prompt: “build the Eiffel Tower from one photo”</sub><br>
+<sub><a href="https://x.com/0chob">@0chob</a> · 47.8K views · 199 likes · Dec 6</sub><br>
+<sub><a href="https://x.com/0chob/status/2129541858762064038">Post</a> · <a href="https://video.twimg.com/amplify_video/2129541271534366721/vid/avc1/1080x1350/QKgDvkpKg1_NDEIX.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/emollick/status/2131837838727467199"><img src="https://pbs.twimg.com/amplify_video_thumb/2131837265349320705/img/EZTSNOmEA4PYbBAe.jpg" width="260" alt="Rebuilding a cenotaph from drawings: GPT-6 vs GPT-6.3"></a><br>
+<b><a href="https://x.com/emollick/status/2131837838727467199">Rebuilding a cenotaph from drawings: GPT-6 vs GPT-6.3</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Blender · vs GPT-6 · author says: Same task as GPT-6: rebuild cenotaph from drawings</sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · 47.4K views · 569 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/emollick/status/2131837838727467199">Post</a> · <a href="https://video.twimg.com/amplify_video/2131837265349320705/vid/avc1/1920x1080/ypzXq65Fg-nMXG0z.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/AmirMushich/status/2131503993704816766"><img src="https://pbs.twimg.com/amplify_video_thumb/2131501039333330944/img/xyQpmv_ODwYQuIXA.jpg" width="260" alt="A robotic hand built and animated, 6.3 vs 6.2"></a><br>
+<b><a href="https://x.com/AmirMushich/status/2131503993704816766">A robotic hand built and animated, 6.3 vs 6.2</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Blender · vs Claude Fable, GPT-6.2 · author says: Built and animated in Blender on an RTX 4070 laptop; Took 21 minutes 10 seconds for a 5-second animation; Logged about 8M input tokens; Rendered locally in Blender Cycles; one run, including rendering and checking</sub><br>
+<sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · 46.5K views · 221 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/AmirMushich/status/2131503993704816766">Post</a> · <a href="https://video.twimg.com/amplify_video/2131501039333330944/vid/avc1/1920x1080/a48o8FIAJQFg_PkX.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/BilalGreyrat/status/2131612662324711576"><img src="https://pbs.twimg.com/amplify_video_thumb/2131492966506074112/img/vbt237K2BZvfIsL9.jpg" width="260" alt="Fable 5.2 vs GPT-6.3 Astra on one prompt"></a><br>
+<b><a href="https://x.com/BilalGreyrat/status/2131612662324711576">Fable 5.2 vs GPT-6.3 Astra on one prompt</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Fable 5.2 · author says: Same prompt for both models</sub><br>
+<sub><a href="https://x.com/BilalGreyrat">@BilalGreyrat</a> · 45.8K views · 802 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/BilalGreyrat/status/2131612662324711576">Post</a> · <a href="https://video.twimg.com/amplify_video/2131492966506074112/vid/avc1/2160x2430/UoC86CxzT3bhOGJt.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/EnvolDev/status/2131848564389109886"><img src="https://pbs.twimg.com/amplify_video_thumb/2131842222056501248/img/KpSNy8Jw0kcHcURD.jpg" width="260" alt="One orca film at four effort levels"></a><br>
+<b><a href="https://x.com/EnvolDev/status/2131848564389109886">One orca film at four effort levels</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: Same Orca prompt at four effort levels; Max: $9.32, 1h 8m 39s; Medium: $2.77, 42m 31s</sub><br>
+<sub><a href="https://x.com/EnvolDev">@EnvolDev</a> · 44.1K views · 112 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/EnvolDev/status/2131848564389109886">Post</a> · <a href="https://video.twimg.com/amplify_video/2131842222056501248/vid/avc1/2160x1920/wQ2LHFmzEaBErPGZ.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/GrandVisionsAI/status/2131410478731530256"><img src="https://pbs.twimg.com/amplify_video_thumb/2131410171557548032/img/4VxXrj_aQqLYPbWb.jpg" width="260" alt="A no-assets scene, Sonnet 5.6 vs Astra"></a><br>
+<b><a href="https://x.com/GrandVisionsAI/status/2131410478731530256">A no-assets scene, Sonnet 5.6 vs Astra</a></b><br>
+<sub><code>💻 Code</code> <code>Early access, posted before launch</code> <code>● Open it</code></sub><br>
+<sub><b>How it was made</b>: vs Sonnet 5.6</sub><br>
+<sub><a href="https://x.com/GrandVisionsAI">@GrandVisionsAI</a> · 43.5K views · 199 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/GrandVisionsAI/status/2131410478731530256">Post</a> · <a href="https://video.twimg.com/amplify_video/2131410171557548032/vid/avc1/3840x2160/hP8Xtf55hdx8LOx3.mp4">▶ Watch (MP4)</a> · <a href="https://github.com/grandvisionsai/Skyfire-Descent"><b>↻ Code</b></a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/vib3coded/status/2131507606032433619"><img src="https://pbs.twimg.com/amplify_video_thumb/2131507495352901633/img/1qgA3Auhc5SNZiyi.jpg" width="260" alt="Astra 6.3 vs Astra 6.2: 16 vs 33 minutes"></a><br>
+<b><a href="https://x.com/vib3coded/status/2131507606032433619">Astra 6.3 vs Astra 6.2: 16 vs 33 minutes</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs GPT-6.2 Astra · author says: Took 16 minutes and cost $6.55</sub><br>
+<sub><a href="https://x.com/vib3coded">@vib3coded</a> · 41.4K views · 219 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/vib3coded/status/2131507606032433619">Post</a> · <a href="https://video.twimg.com/amplify_video/2131507495352901633/vid/avc1/1440x1620/oHfbYwhrWZWGjmfR.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/iskunzhenbai/status/2131585534657273888"><img src="https://pbs.twimg.com/amplify_video_thumb/2131585385428140032/img/1KV_LHVGIP8POMoB.jpg" width="260" alt="Black Myth: Wukong in code, 6.3 vs 6.2"></a><br>
+<b><a href="https://x.com/iskunzhenbai/status/2131585534657273888">Black Myth: Wukong in code, 6.3 vs 6.2</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs GPT-6.2 · author says: Pure code from a single prompt</sub><br>
+<sub><a href="https://x.com/iskunzhenbai">@iskunzhenbai</a> · 41K views · 119 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/iskunzhenbai/status/2131585534657273888">Post</a> · <a href="https://video.twimg.com/amplify_video/2131585385428140032/vid/avc1/2160x2160/e8Ahqm8JRnCohc7f.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/softpoo/status/2131907495841112341"><img src="https://pbs.twimg.com/amplify_video_thumb/2131905467802914816/img/QMzTIeJJfStf8jeY.jpg" width="260" alt="Five models painting with real brushstrokes"></a><br>
+<b><a href="https://x.com/softpoo/status/2131907495841112341">Five models painting with real brushstrokes</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Fable 5.2, Gemini 4 Neon, DeepSeek, Qwen4 · author says: Real editable brushstrokes, not a pasted image; With the refinement loop, Astra's color error was 3.20; Painting app vibe-coded by the author</sub><br>
+<sub><a href="https://x.com/softpoo">@softpoo</a> · 40.4K views · 131 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/softpoo/status/2131907495841112341">Post</a> · <a href="https://video.twimg.com/amplify_video/2131905467802914816/vid/avc1/1920x1080/_cUuzsuTul4ldlGg.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/RJasonHA/status/2130566768867635367"><img src="https://pbs.twimg.com/amplify_video_thumb/2130552511086182400/img/KKL-iYJfNT2b5ssV.jpg" width="260" alt="Astra vs Sonnet 5.6, with Sonnet judged better"></a><br>
+<b><a href="https://x.com/RJasonHA/status/2130566768867635367">Astra vs Sonnet 5.6, with Sonnet judged better</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Opus 5.6, Sonnet 5.6, Claude Fable</sub><br>
+<sub><a href="https://x.com/RJasonHA">@RJasonHA</a> · 39.7K views · 346 likes · Dec 9</sub><br>
+<sub><a href="https://x.com/RJasonHA/status/2130566768867635367">Post</a> · <a href="https://video.twimg.com/amplify_video/2130552511086182400/vid/avc1/3840x2160/Dg2-xt433ryhzUkx.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/devdivygoyal/status/2131476264276140538"><img src="https://pbs.twimg.com/amplify_video_thumb/2131476168146857984/img/MYbc4RrQKs4e5ECY.jpg" width="260" alt="Astra against Opus 5.6 (routed), about 12 minutes"></a><br>
+<b><a href="https://x.com/devdivygoyal/status/2131476264276140538">Astra against Opus 5.6 (routed), about 12 minutes</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Opus 5.6</sub><br>
+<sub><a href="https://x.com/devdivygoyal">@devdivygoyal</a> · 38K views · 164 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/devdivygoyal/status/2131476264276140538">Post</a> · <a href="https://video.twimg.com/amplify_video/2131476168146857984/vid/avc1/1280x720/7Wpl1Z7DPr6_bLNw.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/issui_ikeda/status/2131529364982641010"><img src="https://pbs.twimg.com/amplify_video_thumb/2131529285244723200/img/cpVBxx1AZy_JqWdq.jpg" width="260" alt="A design test that beats Fable"></a><br>
+<b><a href="https://x.com/issui_ikeda/status/2131529364982641010">A design test that beats Fable</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Fable</sub><br>
+<sub><a href="https://x.com/issui_ikeda">@issui_ikeda</a> · 37.5K views · 568 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/issui_ikeda/status/2131529364982641010">Post</a> · <a href="https://video.twimg.com/amplify_video/2131529285244723200/vid/avc1/1280x720/e384dE_ciLJ6sUCv.mp4?tag=14">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Bhavani_00007/status/2131791562455785732"><img src="https://pbs.twimg.com/amplify_video_thumb/2131791408352923648/img/fzZC2jg9BXfPbPkS.jpg" width="260" alt="One rocket launch prompt across four models"></a><br>
+<b><a href="https://x.com/Bhavani_00007/status/2131791562455785732">One rocket launch prompt across four models</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs GPT-6.2 Astra, Claude Opus 5.5, Gemini 4 Neon · author says: Same rocket launch prompt for all four; Astra run: $5.10, 8 minutes</sub><br>
+<sub><a href="https://x.com/Bhavani_00007">@Bhavani_00007</a> · 37.4K views · 306 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/Bhavani_00007/status/2131791562455785732">Post</a> · <a href="https://video.twimg.com/amplify_video/2131791408352923648/vid/avc1/1200x1600/AzESjnQm_5aVdVVh.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Aurora0x3f/status/2129268725140648076"><img src="https://pbs.twimg.com/amplify_video_thumb/2129268084657758208/img/7V9nQhyLCF9gNTSB.jpg" width="260" alt="Frontend style, 6.3 against 6.2"></a><br>
+<b><a href="https://x.com/Aurora0x3f/status/2129268725140648076">Frontend style, 6.3 against 6.2</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs GPT-6.2 Astra</sub><br>
+<sub><a href="https://x.com/Aurora0x3f">@Aurora0x3f</a> · 35.8K views · 74 likes · Dec 5</sub><br>
+<sub><a href="https://x.com/Aurora0x3f/status/2129268725140648076">Post</a> · <a href="https://video.twimg.com/amplify_video/2129268084657758208/vid/avc1/1280x1884/9skkXpVrh8yRFQvs.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/runtimesi/status/2131592184004755529"><img src="https://pbs.twimg.com/amplify_video_thumb/2131589582785556480/img/YVrZP_rJZwYkCf8Q.jpg" width="260" alt="Seven hard robotics tasks from the Embodied First Exam"></a><br>
+<b><a href="https://x.com/runtimesi/status/2131592184004755529">Seven hard robotics tasks from the Embodied First Exam</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs GPT-6.2 · author says: Astra made the video and music itself; Tested on 7 hard Embodied First Exam tasks</sub><br>
+<sub><a href="https://x.com/runtimesi">@runtimesi</a> · 34.5K views · 368 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/runtimesi/status/2131592184004755529">Post</a> · <a href="https://video.twimg.com/amplify_video/2131589582785556480/vid/avc1/1280x720/-0yOch-y7Qs6_Vuh.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/pr0mptcat/status/2131054081179357265"><img src="https://pbs.twimg.com/amplify_video_thumb/2131050256645115904/img/4qCfWsgzX1h8A8la.jpg" width="260" alt="Astra vs Opus 5.6: $7.44 and 21 minutes"></a><br>
+<b><a href="https://x.com/pr0mptcat/status/2131054081179357265">Astra vs Opus 5.6: $7.44 and 21 minutes</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Opus 5.6 · author says: Cost $7.44, took 21 minutes</sub><br>
+<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 34.5K views · 215 likes · Dec 10</sub><br>
+<sub><a href="https://x.com/pr0mptcat/status/2131054081179357265">Post</a> · <a href="https://video.twimg.com/amplify_video/2131050256645115904/vid/avc1/1440x1796/0fwlmIa_7MsSR6Ew.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/EnvolDev/status/2131503961979212154"><img src="https://pbs.twimg.com/amplify_video_thumb/2131503855028600832/img/oxBbpjL8khzghwDV.jpg" width="260" alt="GPT-6.3 Astra vs Fable 5.2 at a seventh of the cost"></a><br>
+<b><a href="https://x.com/EnvolDev/status/2131503961979212154">GPT-6.3 Astra vs Fable 5.2 at a seventh of the cost</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Fable, GPT-6.2 · author says: Cost $10.95, took 1 hour 1 minute 39 seconds</sub><br>
+<sub><a href="https://x.com/EnvolDev">@EnvolDev</a> · 34.1K views · 128 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/EnvolDev/status/2131503961979212154">Post</a> · <a href="https://video.twimg.com/amplify_video/2131503855028600832/vid/avc1/2880x2880/BXl-o53b2j-ohxpI.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/j4kcdq/status/2131579793409745298"><img src="https://pbs.twimg.com/amplify_video_thumb/2131513855302127616/img/A55buLUxJOMVmVmi.jpg" width="260" alt="Musk 3D model: GPT-6.2 Astra vs GPT-6.3 Astra"></a><br>
+<b><a href="https://x.com/j4kcdq/status/2131579793409745298">Musk 3D model: GPT-6.2 Astra vs GPT-6.3 Astra</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs GPT-6.2 Astra</sub><br>
+<sub><a href="https://x.com/j4kcdq">@j4kcdq</a> · 32.4K views · 234 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/j4kcdq/status/2131579793409745298">Post</a> · <a href="https://video.twimg.com/amplify_video/2131513855302127616/vid/avc1/3840x2160/wKG_k_1vhpBZI__L.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/gamemangaanime/status/2131539601630347516"><img src="https://pbs.twimg.com/amplify_video_thumb/2131538875311169536/img/sFyUO0gMvsBizRg3.jpg" width="260" alt="A low-poly model, compared with Fable 5.2"></a><br>
+<b><a href="https://x.com/gamemangaanime/status/2131539601630347516">A low-poly model, compared with Fable 5.2</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Fable 5.2</sub><br>
+<sub><a href="https://x.com/gamemangaanime">@gamemangaanime</a> · 31.1K views · 699 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/gamemangaanime/status/2131539601630347516">Post</a> · <a href="https://video.twimg.com/amplify_video/2131538875311169536/vid/avc1/1080x1350/1q6dVLohSctI8Gnf.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/MichaelLee009/status/2129410000858845198"><img src="https://pbs.twimg.com/amplify_video_thumb/2129398410088488960/img/FiOGt44rcOiRdIux.jpg" width="260" alt="Astra against MiniMax M4"></a><br>
+<b><a href="https://x.com/MichaelLee009/status/2129410000858845198">Astra against MiniMax M4</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs MiniMax M4</sub><br>
+<sub><a href="https://x.com/MichaelLee009">@MichaelLee009</a> · 29.7K views · 103 likes · Dec 6</sub><br>
+<sub><a href="https://x.com/MichaelLee009/status/2129410000858845198">Post</a> · <a href="https://video.twimg.com/amplify_video/2129398410088488960/vid/avc1/1920x1200/yXBOIBd2kltQJhG6.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/pr0mptcat/status/2129235852333322526"><img src="https://pbs.twimg.com/amplify_video_thumb/2129234435404902400/img/2BUSsnwb2OFGl1rz.jpg" width="260" alt="Astra 6.3 vs Astra 6.2 on Max, 13 minutes"></a><br>
+<b><a href="https://x.com/pr0mptcat/status/2129235852333322526">Astra 6.3 vs Astra 6.2 on Max, 13 minutes</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs GPT-6.2 Astra · author says: Took 13 minutes on Max</sub><br>
+<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 29.1K views · 212 likes · Dec 5</sub><br>
+<sub><a href="https://x.com/pr0mptcat/status/2129235852333322526">Post</a> · <a href="https://video.twimg.com/amplify_video/2129234435404902400/vid/avc1/1440x1796/zwUwWx7jNTo1mnx2.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/EnvolDev/status/2131517659976261993"><img src="https://pbs.twimg.com/amplify_video_thumb/2131516017176412161/img/6nHK6psyf9Hywn0G.jpg" width="260" alt="Alpine Gold prompt across four models"></a><br>
+<b><a href="https://x.com/EnvolDev/status/2131517659976261993">Alpine Gold prompt across four models</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Fable 5.2, GPT-6.2 Astra, Claude Opus 5.5 · author says: One shot from the Alpine Gold prompt; Cost $15.13, took 2h 42m</sub><br>
+<sub><a href="https://x.com/EnvolDev">@EnvolDev</a> · 27.9K views · 171 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/EnvolDev/status/2131517659976261993">Post</a> · <a href="https://video.twimg.com/amplify_video/2131516017176412161/vid/avc1/2160x1920/8UMrweDxVDcaU5lW.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/N1njaCodex/status/2129530007483515107"><img src="https://pbs.twimg.com/amplify_video_thumb/2129529832308420609/img/8I78LLWtLmtSqlvK.jpg" width="260" alt="Ice-carved Christmas tree, Astra vs Opus 5.6"></a><br>
+<b><a href="https://x.com/N1njaCodex/status/2129530007483515107">Ice-carved Christmas tree, Astra vs Opus 5.6</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Opus 5.6 · author says: Took 14 minutes, cost $4.49</sub><br>
+<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 26.6K views · 175 likes · Dec 6</sub><br>
+<sub><a href="https://x.com/N1njaCodex/status/2129530007483515107">Post</a> · <a href="https://video.twimg.com/amplify_video/2129529832308420609/vid/avc1/1080x1504/HgNEgdi72SL41GON.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Smlay_ero/status/2130588809150840975"><img src="https://pbs.twimg.com/amplify_video_thumb/2130562534877106176/img/P-RposZVyuM9GIR5.jpg" width="260" alt="A video made with Astra, ranked above Opus 5.6"></a><br>
+<b><a href="https://x.com/Smlay_ero/status/2130588809150840975">A video made with Astra, ranked above Opus 5.6</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Opus 5.6, Sonnet 5.6, Krypton</sub><br>
+<sub><a href="https://x.com/Smlay_ero">@Smlay_ero</a> · 24.6K views · 437 likes · Dec 9</sub><br>
+<sub><a href="https://x.com/Smlay_ero/status/2130588809150840975">Post</a> · <a href="https://video.twimg.com/amplify_video/2130562534877106176/vid/avc1/3840x2160/sySz5K3yZYCabl7J.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/TypingMindApp/status/2131704488675434542"><img src="https://pbs.twimg.com/amplify_video_thumb/2131704432442372096/img/aoABYo-fqoRDu6ba.jpg" width="260" alt="A Three.js bamboo forest, Astra vs Fable 5.2"></a><br>
+<b><a href="https://x.com/TypingMindApp/status/2131704488675434542">A Three.js bamboo forest, Astra vs Fable 5.2</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Three.js · vs Claude Fable 5.2 · author says: Both on high thinking; Astra cost $2.12</sub><br>
+<sub><a href="https://x.com/TypingMindApp">@TypingMindApp</a> · 24.4K views · 206 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/TypingMindApp/status/2131704488675434542">Post</a> · <a href="https://video.twimg.com/amplify_video/2131704432442372096/vid/avc1/1080x1350/95v7WPHW2ubeS3Mf.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/noclipepe/status/2130680651338637604"><img src="https://pbs.twimg.com/amplify_video_thumb/2130680619155800064/img/uQT8J5PgazLwWDxu.jpg" width="260" alt="A cat scene: Opus 5.6, Astra and Neon 4"></a><br>
+<b><a href="https://x.com/noclipepe/status/2130680651338637604">A cat scene: Opus 5.6, Astra and Neon 4</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Opus 5.6 · author says: Took 61 minutes, cost $4.20</sub><br>
+<sub><a href="https://x.com/noclipepe">@noclipepe</a> · 24K views · 113 likes · Dec 9</sub><br>
+<sub><a href="https://x.com/noclipepe/status/2130680651338637604">Post</a> · <a href="https://video.twimg.com/amplify_video/2130680619155800064/vid/avc1/1080x1920/RjfToo_H_Fi2eeTk.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/manxlab/status/2131690517624971515"><img src="https://pbs.twimg.com/amplify_video_thumb/2131689927779790848/img/Ctr4sTnnH9Ef_Rbr.jpg" width="260" alt="Coffee in Three.js: Astra vs Gemini 4 Neon"></a><br>
+<b><a href="https://x.com/manxlab/status/2131690517624971515">Coffee in Three.js: Astra vs Gemini 4 Neon</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Three.js · vs Gemini 4 Neon · author says: All built in Three.js; Same prompt for both models</sub><br>
+<sub><a href="https://x.com/manxlab">@manxlab</a> · 23.8K views · 156 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/manxlab/status/2131690517624971515">Post</a> · <a href="https://video.twimg.com/amplify_video/2131689927779790848/vid/avc1/1080x1350/9H5HcRyxM3HJPHZ2.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/AYi_AInotes/status/2132071512983384521"><img src="https://pbs.twimg.com/amplify_video_thumb/2132070035665625088/img/zc5NNDU3tOj7n3ev.jpg" width="260" alt="Ink-wash animation from a poem: Astra against MiniMax M4"></a><br>
+<b><a href="https://x.com/AYi_AInotes/status/2132071512983384521">Ink-wash animation from a poem: Astra against MiniMax M4</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs MiniMax M4 · author says: Same prompt, 30-second ink animation each; No poem was specified</sub><br>
+<sub><a href="https://x.com/AYi_AInotes">@AYi_AInotes</a> · 23.5K views · 98 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/AYi_AInotes/status/2132071512983384521">Post</a> · <a href="https://video.twimg.com/amplify_video/2132070035665625088/vid/avc1/1920x2160/7golJNylw3KXPXya.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/j4kcdq/status/2131661044225614059"><img src="https://pbs.twimg.com/amplify_video_thumb/2131658334810091520/img/FUPsS2YkgiXFX6TE.jpg" width="260" alt="A dragon, full release vs early test build"></a><br>
+<b><a href="https://x.com/j4kcdq/status/2131661044225614059">A dragon, full release vs early test build</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><a href="https://x.com/j4kcdq">@j4kcdq</a> · 23.2K views · 195 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/j4kcdq/status/2131661044225614059">Post</a> · <a href="https://video.twimg.com/amplify_video/2131658334810091520/vid/avc1/1920x1080/yGo49y2Ozz4orEU4.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/aura_uniiiii/status/2129270105309851672"><img src="https://pbs.twimg.com/amplify_video_thumb/2129269924761837568/img/mIvYSz5WV4xwX214.jpg" width="260" alt="A shipwreck video: Astra against Fable 5.2"></a><br>
+<b><a href="https://x.com/aura_uniiiii/status/2129270105309851672">A shipwreck video: Astra against Fable 5.2</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Fable · author says: Ran at Max effort</sub><br>
+<sub><a href="https://x.com/aura_uniiiii">@aura_uniiiii</a> · 22.8K views · 41 likes · Dec 5</sub><br>
+<sub><a href="https://x.com/aura_uniiiii/status/2129270105309851672">Post</a> · <a href="https://video.twimg.com/amplify_video/2129269924761837568/vid/avc1/1674x1960/jZJGrz98L9DbejYr.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Angaisb_/status/2131480840492421453"><img src="https://pbs.twimg.com/amplify_video_thumb/2131480632995766272/img/YOUzRWBXSMWPobBP.jpg" width="260" alt="GPT-6.3 Astra versus GPT-6.2 Astra"></a><br>
+<b><a href="https://x.com/Angaisb_/status/2131480840492421453">GPT-6.3 Astra versus GPT-6.2 Astra</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs GPT-6.2</sub><br>
+<sub><a href="https://x.com/Angaisb_">@Angaisb_</a> · 21.5K views · 450 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/Angaisb_/status/2131480840492421453">Post</a> · <a href="https://video.twimg.com/amplify_video/2131480632995766272/vid/avc1/1920x1080/_dZLmaTOShxLsrcQ.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/remoteugur/status/2131513264068772335"><img src="https://pbs.twimg.com/amplify_video_thumb/2131513155482169344/img/0B5KFkTQjCUeizuv.jpg" width="260" alt="A ship scene from a prompt first given to Gemini 4 Carbon"></a><br>
+<b><a href="https://x.com/remoteugur/status/2131513264068772335">A ship scene from a prompt first given to Gemini 4 Carbon</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Gemini 4 Carbon · author says: Run on high effort; Took 14 minutes and cost $3</sub><br>
+<sub><a href="https://x.com/remoteugur">@remoteugur</a> · 20.7K views · 72 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/remoteugur/status/2131513264068772335">Post</a> · <a href="https://video.twimg.com/amplify_video/2131513155482169344/vid/avc1/1920x644/DUCXzxBYyPWqA4zs.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/0xOrionVega/status/2129521973642580065"><img src="https://pbs.twimg.com/amplify_video_thumb/2129521851034370048/img/FhMDQSeHtkiIhQU9.jpg" width="260" alt="One image sculpted, modeled and painted, against Opus 5.6"></a><br>
+<b><a href="https://x.com/0xOrionVega/status/2129521973642580065">One image sculpted, modeled and painted, against Opus 5.6</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Opus 5.6</sub><br>
+<sub><a href="https://x.com/0xOrionVega">@0xOrionVega</a> · 20.5K views · 58 likes · Dec 6</sub><br>
+<sub><a href="https://x.com/0xOrionVega/status/2129521973642580065">Post</a> · <a href="https://video.twimg.com/amplify_video/2129521851034370048/vid/avc1/1080x1350/mS0lWtP7mS9Mk7km.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/vib3coded/status/2131147010770100657"><img src="https://pbs.twimg.com/amplify_video_thumb/2131146954797088768/img/cjA2Hi50cozBAiC_.jpg" width="260" alt="Jelly physics, Astra vs Opus 5.5"></a><br>
+<b><a href="https://x.com/vib3coded/status/2131147010770100657">Jelly physics, Astra vs Opus 5.5</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Opus 5.5 · author says: Took 14 minutes and cost $3.57</sub><br>
+<sub><a href="https://x.com/vib3coded">@vib3coded</a> · 19.7K views · 126 likes · Dec 10</sub><br>
+<sub><a href="https://x.com/vib3coded/status/2131147010770100657">Post</a> · <a href="https://video.twimg.com/amplify_video/2131146954797088768/vid/avc1/1440x1620/TaB25T5RLN6Jw7qj.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/aifindr/status/2131529730046169558"><img src="https://pbs.twimg.com/amplify_video_thumb/2131529383932309504/img/ikpG_i8zTqPKo7v1.jpg" width="260" alt="Astra against Claude Opus 5.5 on a visual task"></a><br>
+<b><a href="https://x.com/aifindr/status/2131529730046169558">Astra against Claude Opus 5.5 on a visual task</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Opus 5.5</sub><br>
+<sub><a href="https://x.com/aifindr">@aifindr</a> · 19.7K views · 42 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/aifindr/status/2131529730046169558">Post</a> · <a href="https://video.twimg.com/amplify_video/2131529383932309504/vid/avc1/1080x1920/HOVPfyhRIPDDM_6o.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/PhyrexNi/status/2132037236413579607"><img src="https://pbs.twimg.com/amplify_video_thumb/2132035077018357760/img/4r0R1W8qLgpEXLZ3.jpg" width="260" alt="A Bitcoin price history video, four models compared"></a><br>
+<b><a href="https://x.com/PhyrexNi/status/2132037236413579607">A Bitcoin price history video, four models compared</a></b><br>
+<sub><code>💬 Prompt</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Muse, Grok 4.7 Build, Claude Opus 5.5 · author says: All made in code, then converted to MP4; Same prompt, every model at its highest setting; Astra ran on Ultra and finished fastest · prompt: “帮我用代码生成一段视频，内容是 BTC 的价格从第一天开始一直到现在的走势，标记上重点环节”</sub><br>
+<sub><a href="https://x.com/PhyrexNi">@PhyrexNi</a> · 19.5K views · 27 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/PhyrexNi/status/2132037236413579607">Post</a> · <a href="https://video.twimg.com/amplify_video/2132035077018357760/vid/avc1/1920x1080/pYRTGyquxRqyYxa2.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/RezAIT00/status/2131368810745655561"><img src="https://pbs.twimg.com/amplify_video_thumb/2131367299152068608/img/FgMrw7r3qbxw_bA1.jpg" width="260" alt="A guess that Astra launches today"></a><br>
+<b><a href="https://x.com/RezAIT00/status/2131368810745655561">A guess that Astra launches today</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Opus 5.5, Claude Fable</sub><br>
+<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · 19.2K views · 90 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/RezAIT00/status/2131368810745655561">Post</a> · <a href="https://video.twimg.com/amplify_video/2131367299152068608/vid/avc1/1920x1080/cOy2I3UFWNPRE4_P.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/FlorianGallwitz/status/2131504954884112869"><img src="https://pbs.twimg.com/amplify_video_thumb/2131504558538932224/img/rOfpQ7rwwKy_8nvJ.jpg" width="260" alt="A Nuremberg Christmas market in the browser"></a><br>
+<b><a href="https://x.com/FlorianGallwitz/status/2131504954884112869">A Nuremberg Christmas market in the browser</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><a href="https://x.com/FlorianGallwitz">@FlorianGallwitz</a> · 18.8K views · 393 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/FlorianGallwitz/status/2131504954884112869">Post</a> · <a href="https://video.twimg.com/amplify_video/2131504558538932224/vid/avc1/2730x1892/WFt_EzmPxwcE65AJ.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/AdamHoltererer/status/2131484907197333872"><img src="https://pbs.twimg.com/amplify_video_thumb/2131484891577495552/img/mxZXZjY7ND6DVNYn.jpg" width="260" alt="Frontend test with and without skills"></a><br>
+<b><a href="https://x.com/AdamHoltererer/status/2131484907197333872">Frontend test with and without skills</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><a href="https://x.com/AdamHoltererer">@AdamHoltererer</a> · 18.6K views · 215 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/AdamHoltererer/status/2131484907197333872">Post</a> · <a href="https://video.twimg.com/amplify_video/2131484891577495552/vid/avc1/1280x720/Lkq-8MN8GlfxJ6am.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/N1njaCodex/status/2131469609093984621"><img src="https://pbs.twimg.com/amplify_video_thumb/2131469573023027200/img/M2UpL6Op2vWkUUDU.jpg" width="260" alt="A Christmas cake: Astra against Opus 5.6"></a><br>
+<b><a href="https://x.com/N1njaCodex/status/2131469609093984621">A Christmas cake: Astra against Opus 5.6</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Opus 5.6 · author says: Cost $5.33, took 16 minutes</sub><br>
+<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 18.4K views · 64 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/N1njaCodex/status/2131469609093984621">Post</a> · <a href="https://video.twimg.com/amplify_video/2131469573023027200/vid/avc1/1080x1408/3rTw8TTlcXMq2K_f.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/_musecase/status/2131980448288952541"><img src="https://pbs.twimg.com/amplify_video_thumb/2131980387064643584/img/Xq2zyq67EZSt7hVW.jpg" width="260" alt="JollyBench day 13: Astra in persistent mode"></a><br>
+<b><a href="https://x.com/_musecase/status/2131980448288952541">JollyBench day 13: Astra in persistent mode</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: Persistent mode, fresh session</sub><br>
+<sub><a href="https://x.com/_musecase">@_musecase</a> · 18.1K views · 332 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/_musecase/status/2131980448288952541">Post</a> · <a href="https://video.twimg.com/amplify_video/2131980387064643584/vid/avc1/1080x1920/Uu2ifi4iQgqNY_i0.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/N1njaCodex/status/2129884509847814263"><img src="https://pbs.twimg.com/amplify_video_thumb/2129883469484335104/img/NnqPmoMuBuwgv73h.jpg" width="260" alt="Astra vs Opus 5.6 from the same reference"></a><br>
+<b><a href="https://x.com/N1njaCodex/status/2129884509847814263">Astra vs Opus 5.6 from the same reference</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Opus 5.6 · author says: Took 15 minutes, cost $4.69</sub><br>
+<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 17.3K views · 93 likes · Dec 7</sub><br>
+<sub><a href="https://x.com/N1njaCodex/status/2129884509847814263">Post</a> · <a href="https://video.twimg.com/amplify_video/2129883469484335104/vid/avc1/1080x1416/KaIpQgsS_i-vnKOv.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/aifindr/status/2130081729234825618"><img src="https://pbs.twimg.com/amplify_video_thumb/2130081587567996928/img/Fk2oH1LKy1U8lxb6.jpg" width="260" alt="A 3D scene against Opus 5.5 in 12 minutes"></a><br>
+<b><a href="https://x.com/aifindr/status/2130081729234825618">A 3D scene against Opus 5.5 in 12 minutes</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Opus 5.5 · author says: Cost $4.76, took 12 minutes 39 seconds</sub><br>
+<sub><a href="https://x.com/aifindr">@aifindr</a> · 16.7K views · 19 likes · Dec 7</sub><br>
+<sub><a href="https://x.com/aifindr/status/2130081729234825618">Post</a> · <a href="https://video.twimg.com/amplify_video/2130081587567996928/vid/avc1/1080x1920/BcYcvepb8IDH5slD.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/vib3coded/status/2129646247262986729"><img src="https://pbs.twimg.com/amplify_video_thumb/2129645627202002944/img/LeM-7BkX4brCxX3A.jpg" width="260" alt="Jelly scene: Astra vs Opus 5.5 on cost"></a><br>
+<b><a href="https://x.com/vib3coded/status/2129646247262986729">Jelly scene: Astra vs Opus 5.5 on cost</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Opus 5.5 · author says: Took 19 minutes, cost $5.86</sub><br>
+<sub><a href="https://x.com/vib3coded">@vib3coded</a> · 16.6K views · 98 likes · Dec 6</sub><br>
+<sub><a href="https://x.com/vib3coded/status/2129646247262986729">Post</a> · <a href="https://video.twimg.com/amplify_video/2129645627202002944/vid/avc1/1280x1620/heSlBrMoKDiiVvKh.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/369Serena/status/2131626759481180169"><img src="https://pbs.twimg.com/amplify_video_thumb/2131625669700313088/img/VbUQEmHD8mwrqTxW.jpg" width="260" alt="Matching motion graphics to a voiceover video"></a><br>
+<b><a href="https://x.com/369Serena/status/2131626759481180169">Matching motion graphics to a voiceover video</a></b><br>
+<sub><code>💬 Prompt</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Gemini 4 Neon · prompt: “根据这段口播视频的表达内容和情绪，帮我匹配合适的 MG 动画”</sub><br>
+<sub><a href="https://x.com/369Serena">@369Serena</a> · 16.6K views · 78 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/369Serena/status/2131626759481180169">Post</a> · <a href="https://video.twimg.com/amplify_video/2131625669700313088/vid/avc1/1080x1440/yjY9f-0feak9UIcr.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/N1njaCodex/status/2130612518846681345"><img src="https://pbs.twimg.com/amplify_video_thumb/2130612099453685760/img/JXBqGG3wU60kFcxn.jpg" width="260" alt="Astra against Opus 5.6, second round"></a><br>
+<b><a href="https://x.com/N1njaCodex/status/2130612518846681345">Astra against Opus 5.6, second round</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Opus 5.6 · author says: Took 18 minutes, cost $6.85</sub><br>
+<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 16.5K views · 119 likes · Dec 9</sub><br>
+<sub><a href="https://x.com/N1njaCodex/status/2130612518846681345">Post</a> · <a href="https://video.twimg.com/amplify_video/2130612099453685760/vid/avc1/1080x1408/MyC1319Bq4zLyfKZ.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/itsnoahd/status/2131541715940962661"><img src="https://pbs.twimg.com/amplify_video_thumb/2131541531194544128/img/AWIX-f6lfzHMiOjr.jpg" width="260" alt="A NoahBench result against three other models"></a><br>
+<b><a href="https://x.com/itsnoahd/status/2131541715940962661">A NoahBench result against three other models</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Opus 5.5, Claude Fable, GPT-6.2</sub><br>
+<sub><a href="https://x.com/itsnoahd">@itsnoahd</a> · 16.5K views · 116 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/itsnoahd/status/2131541715940962661">Post</a> · <a href="https://video.twimg.com/amplify_video/2131541531194544128/vid/avc1/1360x2388/acoMI43A9bweJ5nC.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/pr0mptcat/status/2129698923627323574"><img src="https://pbs.twimg.com/amplify_video_thumb/2129694314355646464/img/SMW9HLnSTgFfdhDx.jpg" width="260" alt="A 26-second build against Opus 5.6"></a><br>
+<b><a href="https://x.com/pr0mptcat/status/2129698923627323574">A 26-second build against Opus 5.6</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Opus 5.6 · author says: Took 16 minutes on XHigh</sub><br>
+<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 16.1K views · 127 likes · Dec 6</sub><br>
+<sub><a href="https://x.com/pr0mptcat/status/2129698923627323574">Post</a> · <a href="https://video.twimg.com/amplify_video/2129694314355646464/vid/avc1/1440x1796/lf06uYifDFp_jKmB.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/petergyang/status/2131811612319428695"><img src="https://pbs.twimg.com/amplify_video_thumb/2131811573966786560/img/1hiV4vAl9x-hJV_V.jpg" width="260" alt="GPT-6.3 Astra against Gemini 4 Neon"></a><br>
+<b><a href="https://x.com/petergyang/status/2131811612319428695">GPT-6.3 Astra against Gemini 4 Neon</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Gemini 4 Neon · author says: Same prompt, Extra High effort for both</sub><br>
+<sub><a href="https://x.com/petergyang">@petergyang</a> · 15.8K views · 33 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/petergyang/status/2131811612319428695">Post</a> · <a href="https://video.twimg.com/amplify_video/2131811573966786560/vid/avc1/1080x1920/MDpRHWZl7mZnM5pf.mp4?tag=16">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/halukik_0520/status/2131628132365148615"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2131628071568707584/pu/img/88kjOorVMEg2HPzs.jpg" width="260" alt="A florist landing page: Astra against Fable 5.2"></a><br>
+<b><a href="https://x.com/halukik_0520/status/2131628132365148615">A florist landing page: Astra against Fable 5.2</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Fable 5.2 · author says: Same prompt for both models</sub><br>
+<sub><a href="https://x.com/halukik_0520">@halukik_0520</a> · 15.1K views · 72 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/halukik_0520/status/2131628132365148615">Post</a> · <a href="https://video.twimg.com/ext_tw_video/2131628071568707584/pu/vid/avc1/720x822/gDmjK3O3lgvgCg2z.mp4?tag=12">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/jony_palino/status/2131494008824246490"><img src="https://pbs.twimg.com/amplify_video_thumb/2131491917535842305/img/jXNO7lrAOxqotHXY.jpg" width="260" alt="Four models compared, including Gemini 4 Carbon"></a><br>
+<b><a href="https://x.com/jony_palino/status/2131494008824246490">Four models compared, including Gemini 4 Carbon</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs GPT-6 Astra, Gemini 4 Carbon</sub><br>
+<sub><a href="https://x.com/jony_palino">@jony_palino</a> · 15K views · 152 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/jony_palino/status/2131494008824246490">Post</a> · <a href="https://video.twimg.com/amplify_video/2131491917535842305/vid/avc1/2160x2160/u9_DMMhNWfHvXj9L.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/iskunzhenbai/status/2131598830126927983"><img src="https://pbs.twimg.com/amplify_video_thumb/2131598574979047424/img/Q295ya-O18hMq9Fw.jpg" width="260" alt="2D animation: GPT-6.3 Astra vs Gemini Neon"></a><br>
+<b><a href="https://x.com/iskunzhenbai/status/2131598830126927983">2D animation: GPT-6.3 Astra vs Gemini Neon</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: One prompt; No reference, pure code</sub><br>
+<sub><a href="https://x.com/iskunzhenbai">@iskunzhenbai</a> · 14.7K views · 59 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/iskunzhenbai/status/2131598830126927983">Post</a> · <a href="https://video.twimg.com/amplify_video/2131598574979047424/vid/avc1/2160x2160/8IFRWxkFSNlYgrbg.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/noclipepe/status/2130749005462204886"><img src="https://pbs.twimg.com/amplify_video_thumb/2130748859865329664/img/WHlunoB4kwUFIuDZ.jpg" width="260" alt="A lemon opened to a water park, Astra vs Opus"></a><br>
+<b><a href="https://x.com/noclipepe/status/2130749005462204886">A lemon opened to a water park, Astra vs Opus</a></b><br>
+<sub><code>💬 Prompt</code> <code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Opus 5.6 · author says: Took 1 hour 23 minutes · prompt: “slice a lemon open and reveal a miniature water park inside, with tiny people riding the slides.”</sub><br>
+<sub><a href="https://x.com/noclipepe">@noclipepe</a> · 13.9K views · 94 likes · Dec 9</sub><br>
+<sub><a href="https://x.com/noclipepe/status/2130749005462204886">Post</a> · <a href="https://video.twimg.com/amplify_video/2130748859865329664/vid/avc1/1600x900/ESvu_ZHTSeSJsfPo.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/defimeron/status/2130015459902640201"><img src="https://pbs.twimg.com/amplify_video_thumb/2130015407050219520/img/jxYg6qDKRT6oRoT7.jpg" width="260" alt="An early look against GPT-6.2"></a><br>
+<b><a href="https://x.com/defimeron/status/2130015459902640201">An early look against GPT-6.2</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs GPT-6.2 · author says: Took 13 minutes</sub><br>
+<sub><a href="https://x.com/defimeron">@defimeron</a> · 13.7K views · 42 likes · Dec 7</sub><br>
+<sub><a href="https://x.com/defimeron/status/2130015459902640201">Post</a> · <a href="https://video.twimg.com/amplify_video/2130015407050219520/vid/avc1/720x898/YpENm9l5oryx_kqo.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Zyphorrl/status/2130017839373287764"><img src="https://pbs.twimg.com/amplify_video_thumb/2130017792229277696/img/d-e9WXEn0L5LHorN.jpg" width="260" alt="A grabbable jelly slice: Astra against Opus 5.5"></a><br>
+<b><a href="https://x.com/Zyphorrl/status/2130017839373287764">A grabbable jelly slice: Astra against Opus 5.5</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Opus 5.5 · author says: Cost $5.86</sub><br>
+<sub><a href="https://x.com/Zyphorrl">@Zyphorrl</a> · 13.4K views · 40 likes · Dec 7</sub><br>
+<sub><a href="https://x.com/Zyphorrl/status/2130017839373287764">Post</a> · <a href="https://video.twimg.com/amplify_video/2130017792229277696/vid/avc1/718x910/52Dz2_j8habHaW5J.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/shmopixbzn/status/2130330895538147502"><img src="https://pbs.twimg.com/amplify_video_thumb/2130330393567952896/img/Osk4FydkYwpnbUBW.jpg" width="260" alt="Astra against Opus 5.6 on High"></a><br>
+<b><a href="https://x.com/shmopixbzn/status/2130330895538147502">Astra against Opus 5.6 on High</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Opus 5.6 · author says: Took 40 minutes on High</sub><br>
+<sub><a href="https://x.com/shmopixbzn">@shmopixbzn</a> · 13.1K views · 140 likes · Dec 8</sub><br>
+<sub><a href="https://x.com/shmopixbzn/status/2130330895538147502">Post</a> · <a href="https://video.twimg.com/amplify_video/2130330393567952896/vid/avc1/1600x1080/yYN9mBxNQzBh8tNW.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/RezAIT00/status/2131478128111354271"><img src="https://pbs.twimg.com/amplify_video_thumb/2131477849756340224/img/G6gs6T6fzJK2vzB8.jpg" width="260" alt="Astra against Opus 5.5"></a><br>
+<b><a href="https://x.com/RezAIT00/status/2131478128111354271">Astra against Opus 5.5</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Opus 5.5</sub><br>
+<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · 13K views · 221 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/RezAIT00/status/2131478128111354271">Post</a> · <a href="https://video.twimg.com/amplify_video/2131477849756340224/vid/avc1/1920x960/dBUWsGKh2Bl5XEXb.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/spawn/status/2131761734683673040"><img src="https://pbs.twimg.com/amplify_video_thumb/2131761383314268160/img/UzQB6PfE18Aq1Evx.jpg" width="260" alt="Spawn's assistant before and after Astra"></a><br>
+<b><a href="https://x.com/spawn/status/2131761734683673040">Spawn's assistant before and after Astra</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Spawn · author says: Same prompts before and after</sub><br>
+<sub><a href="https://x.com/spawn">@spawn</a> · 12.4K views · 193 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/spawn/status/2131761734683673040">Post</a> · <a href="https://video.twimg.com/amplify_video/2131761383314268160/vid/avc1/1920x1080/5DgLgqEWkj5IAgoL.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/MiaAI_lab/status/2131763514520043949"><img src="https://pbs.twimg.com/amplify_video_thumb/2131763047551131648/img/mRugZiGDyhGBBrBB.jpg" width="260" alt="Building a computer, Astra vs Fable 5.2"></a><br>
+<b><a href="https://x.com/MiaAI_lab/status/2131763514520043949">Building a computer, Astra vs Fable 5.2</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Fable 5.2 · author says: Used another creator's original prompt</sub><br>
+<sub><a href="https://x.com/MiaAI_lab">@MiaAI_lab</a> · 12.3K views · 104 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/MiaAI_lab/status/2131763514520043949">Post</a> · <a href="https://video.twimg.com/amplify_video/2131763047551131648/vid/avc1/1920x1080/zraBo_hBdCqNh1ST.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/vib3coded/status/2129255652820181200"><img src="https://pbs.twimg.com/amplify_video_thumb/2129255525976014849/img/Tj3qrAGsCudWy5Q_.jpg" width="260" alt="Astra vs MiniMax M4 on time and cost"></a><br>
+<b><a href="https://x.com/vib3coded/status/2129255652820181200">Astra vs MiniMax M4 on time and cost</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs MiniMax M4 · author says: Took 27 minutes, cost $8.92</sub><br>
+<sub><a href="https://x.com/vib3coded">@vib3coded</a> · 12.1K views · 125 likes · Dec 5</sub><br>
+<sub><a href="https://x.com/vib3coded/status/2129255652820181200">Post</a> · <a href="https://video.twimg.com/amplify_video/2129255525976014849/vid/avc1/1280x1600/k8ILGygFSHH0vg7V.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/FiniYang/status/2130884047325053314"><img src="https://pbs.twimg.com/amplify_video_thumb/2130882651854905344/img/UwFz-In6BzdobFO2.jpg" width="260" alt="A 729,000-face model in 551 KB, against Neon"></a><br>
+<b><a href="https://x.com/FiniYang/status/2130884047325053314">A 729,000-face model in 551 KB, against Neon</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Gemini 4 Neon · author says: Run on max setting; 551 KB file with 729,000 faces</sub><br>
+<sub><a href="https://x.com/FiniYang">@FiniYang</a> · 12.1K views · 51 likes · Dec 10</sub><br>
+<sub><a href="https://x.com/FiniYang/status/2130884047325053314">Post</a> · <a href="https://video.twimg.com/amplify_video/2130882651854905344/vid/avc1/1280x1568/eot36JmG1umqNQYb.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/AIMind_Ai/status/2131369549928767883"><img src="https://pbs.twimg.com/amplify_video_thumb/2131368980149334017/img/ER2LctidYHJk1TSc.jpg" width="260" alt="A side-by-side with Claude Opus 5.6"></a><br>
+<b><a href="https://x.com/AIMind_Ai/status/2131369549928767883">A side-by-side with Claude Opus 5.6</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Opus 5.6 · author says: Run on high effort; First run crashed; result shown after a 3-line fix</sub><br>
+<sub><a href="https://x.com/AIMind_Ai">@AIMind_Ai</a> · 12K views · 39 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/AIMind_Ai/status/2131369549928767883">Post</a> · <a href="https://video.twimg.com/amplify_video/2131368980149334017/vid/avc1/1080x1304/FrVWcA7ldFRFoFc6.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/0xOrionVega/status/2130031460044165227"><img src="https://pbs.twimg.com/amplify_video_thumb/2130031062210289665/img/yB6ROLqZsI0DvWKL.jpg" width="260" alt="A character face sculpted, against Opus 5.6"></a><br>
+<b><a href="https://x.com/0xOrionVega/status/2130031460044165227">A character face sculpted, against Opus 5.6</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Opus 5.6</sub><br>
+<sub><a href="https://x.com/0xOrionVega">@0xOrionVega</a> · 11.9K views · 54 likes · Dec 7</sub><br>
+<sub><a href="https://x.com/0xOrionVega/status/2130031460044165227">Post</a> · <a href="https://video.twimg.com/amplify_video/2130031062210289665/vid/avc1/1080x1350/yfBfFfO7lslcffps.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/xiaosangawa/status/2129827302431142054"><img src="https://pbs.twimg.com/amplify_video_thumb/2129827246101721088/img/6r3jWuyB7pWbwrJK.jpg" width="260" alt="Switching from Opus 5.6 to Astra after a test"></a><br>
+<b><a href="https://x.com/xiaosangawa/status/2129827302431142054">Switching from Opus 5.6 to Astra after a test</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Opus 5.6</sub><br>
+<sub><a href="https://x.com/xiaosangawa">@xiaosangawa</a> · 10.6K views · 48 likes · Dec 7</sub><br>
+<sub><a href="https://x.com/xiaosangawa/status/2129827302431142054">Post</a> · <a href="https://video.twimg.com/amplify_video/2129827246101721088/vid/avc1/1080x1350/ov8pUvSXBvn9n1Rf.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/ben_corde/status/2131519199625568544"><img src="https://pbs.twimg.com/amplify_video_thumb/2131519044599623680/img/sOJsWAUwzQq_-xmz.jpg" width="260" alt="A long video at US$4.40, against Fable"></a><br>
+<b><a href="https://x.com/ben_corde/status/2131519199625568544">A long video at US$4.40, against Fable</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Fable · author says: Cost US$4.40, 11 times less than Fable</sub><br>
+<sub><a href="https://x.com/ben_corde">@ben_corde</a> · 10.2K views · 153 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/ben_corde/status/2131519199625568544">Post</a> · <a href="https://video.twimg.com/amplify_video/2131519044599623680/vid/avc1/1920x1080/KMTZRJo5kCZ2LInG.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/0xRhinoX/status/2131109805443920130"><img src="https://pbs.twimg.com/amplify_video_thumb/2131109650460258304/img/6kyy2fqa9vJoxa--.jpg" width="260" alt="A Christmas steam train: Astra against Seedance 2.5"></a><br>
+<b><a href="https://x.com/0xRhinoX/status/2131109805443920130">A Christmas steam train: Astra against Seedance 2.5</a></b><br>
+<sub><code>💬 Prompt</code> <code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Seedance · prompt: “a steam train through a snowy village on christmas night, ending on the big tree”</sub><br>
+<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 10K views · 65 likes · Dec 10</sub><br>
+<sub><a href="https://x.com/0xRhinoX/status/2131109805443920130">Post</a> · <a href="https://video.twimg.com/amplify_video/2131109650460258304/vid/avc1/1080x1216/0YELGTzF9GVZputV.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/SahilPanhotra/status/2131733931049492583"><img src="https://pbs.twimg.com/amplify_video_thumb/2131733086165762048/img/_zyf3gNWSSsBKH2c.jpg" width="260" alt="A storybook world: Astra vs Gemini 4 Carbon"></a><br>
+<b><a href="https://x.com/SahilPanhotra/status/2131733931049492583">A storybook world: Astra vs Gemini 4 Carbon</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Gemini 4 Carbon · author says: Same prompt, single HTML file; Astra ran on the Max setting</sub><br>
+<sub><a href="https://x.com/SahilPanhotra">@SahilPanhotra</a> · 9.6K views · 158 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/SahilPanhotra/status/2131733931049492583">Post</a> · <a href="https://video.twimg.com/amplify_video/2131733086165762048/vid/avc1/2160x2160/WLaM35pPz-MEIcm7.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/NoirConseil/status/2130765307757330760"><img src="https://pbs.twimg.com/amplify_video_thumb/2130765185585422336/img/vcgtXanW8WWJzjfr.jpg" width="260" alt="A fighter jet over a night city, Astra vs Opus 5.6"></a><br>
+<b><a href="https://x.com/NoirConseil/status/2130765307757330760">A fighter jet over a night city, Astra vs Opus 5.6</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Opus 5.6 · author says: Took 26 minutes 10 seconds</sub><br>
+<sub><a href="https://x.com/NoirConseil">@NoirConseil</a> · 9.2K views · 20 likes · Dec 9</sub><br>
+<sub><a href="https://x.com/NoirConseil/status/2130765307757330760">Post</a> · <a href="https://video.twimg.com/amplify_video/2130765185585422336/vid/avc1/1080x1920/ocH8oBLZ27DE8-TU.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/0xmurasame/status/2131557044360470819"><img src="https://pbs.twimg.com/amplify_video_thumb/2131533793500463104/img/tYNRoTYiTnQlCzHw.jpg" width="260" alt="Same prompt across Astra, Gemini, Fable and MiniMax"></a><br>
+<b><a href="https://x.com/0xmurasame/status/2131557044360470819">Same prompt across Astra, Gemini, Fable and MiniMax</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Gemini 4 Neon, Claude Fable 5.2, MiniMax M4 · author says: Cost $4 and took 6 minutes; Same prompt for each model</sub><br>
+<sub><a href="https://x.com/0xmurasame">@0xmurasame</a> · 9.2K views · 38 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/0xmurasame/status/2131557044360470819">Post</a> · <a href="https://video.twimg.com/amplify_video/2131533793500463104/vid/avc1/1080x1080/d03dY9o-t-S2iOuI.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/pr0mptcat/status/2130421837179806111"><img src="https://pbs.twimg.com/amplify_video_thumb/2130421691452968961/img/f_97M9raGCeFKbyI.jpg" width="260" alt="Cost and time of Astra against Opus 5.6"></a><br>
+<b><a href="https://x.com/pr0mptcat/status/2130421837179806111">Cost and time of Astra against Opus 5.6</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Opus 5.6 · author says: Cost $14.33, took 26 minutes at XHigh</sub><br>
+<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 9.1K views · 82 likes · Dec 8</sub><br>
+<sub><a href="https://x.com/pr0mptcat/status/2130421837179806111">Post</a> · <a href="https://video.twimg.com/amplify_video/2130421691452968961/vid/avc1/1440x1796/lU2tgFbG8-x0Hu-z.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0xRhinoX/status/2130984564638310755"><img src="https://pbs.twimg.com/amplify_video_thumb/2130982909477601280/img/J607eW-nzlDfFpon.jpg" width="260" alt="A snow globe from one photo, against Opus 5.6"></a><br>
+<b><a href="https://x.com/0xRhinoX/status/2130984564638310755">A snow globe from one photo, against Opus 5.6</a></b><br>
+<sub><code>💬 Prompt</code> <code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Opus 5.6 · prompt: “a snow globe with two snowmen, from one photo. 20 seconds”</sub><br>
+<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 9.1K views · 57 likes · Dec 10</sub><br>
+<sub><a href="https://x.com/0xRhinoX/status/2130984564638310755">Post</a> · <a href="https://video.twimg.com/amplify_video/2130982909477601280/vid/avc1/1080x1350/f5LksOiDIH7k8ShR.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/ivanfioravanti/status/2131512567596192180"><img src="https://pbs.twimg.com/amplify_video_thumb/2131512143660851201/img/vuhPPkVq7DCiaM6z.jpg" width="260" alt="The kinetic sand prompt across three models"></a><br>
+<b><a href="https://x.com/ivanfioravanti/status/2131512567596192180">The kinetic sand prompt across three models</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Opus 5.5, Claude Fable · author says: Ran at xhigh effort</sub><br>
+<sub><a href="https://x.com/ivanfioravanti">@ivanfioravanti</a> · 9K views · 120 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/ivanfioravanti/status/2131512567596192180">Post</a> · <a href="https://video.twimg.com/amplify_video/2131512143660851201/vid/avc1/3322x2160/Ex61kps0QAohW-y4.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/thebuggeddev/status/2131671616786763783"><img src="https://pbs.twimg.com/amplify_video_thumb/2131671073548877825/img/TmE8iXCOD8yQCVDu.jpg" width="260" alt="Astra 6.3 compared with 6.2 and others"></a><br>
+<b><a href="https://x.com/thebuggeddev/status/2131671616786763783">Astra 6.3 compared with 6.2 and others</a></b><br>
+<sub><code>▶ Live demo</code> <code>● Open it</code></sub><br>
+<sub><b>How it was made</b>: vs GPT-6.2 Astra</sub><br>
+<sub><a href="https://x.com/thebuggeddev">@thebuggeddev</a> · 8.9K views · 226 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/thebuggeddev/status/2131671616786763783">Post</a> · <a href="https://video.twimg.com/amplify_video/2131671073548877825/vid/avc1/2828x1848/-EfuxuP5j5Y-QM4U.mp4">▶ Watch (MP4)</a> · <a href="https://drift-house.thebuggeddev.chatgpt.site/"><b>▶ Demo</b></a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0chob/status/2129323669235101932"><img src="https://pbs.twimg.com/amplify_video_thumb/2129322854239916032/img/FvwMDsymnz_TrBDy.jpg" width="260" alt="A fried donut against Opus 5.6"></a><br>
+<b><a href="https://x.com/0chob/status/2129323669235101932">A fried donut against Opus 5.6</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Opus 5.6</sub><br>
+<sub><a href="https://x.com/0chob">@0chob</a> · 8.9K views · 58 likes · Dec 5</sub><br>
+<sub><a href="https://x.com/0chob/status/2129323669235101932">Post</a> · <a href="https://video.twimg.com/amplify_video/2129322854239916032/vid/avc1/1080x1350/W_LfOGrmvuI9WwmJ.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/coco_not_01/status/2131609060688462221"><img src="https://pbs.twimg.com/amplify_video_thumb/2131608941272383488/img/LoA9-nzku1Cikj8n.jpg" width="260" alt="Sonnet-next against Astra Max on one tweet"></a><br>
+<b><a href="https://x.com/coco_not_01/status/2131609060688462221">Sonnet-next against Astra Max on one tweet</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Sonnet-next · author says: Astra ran on the Max setting</sub><br>
+<sub><a href="https://x.com/coco_not_01">@coco_not_01</a> · 8.8K views · 11 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/coco_not_01/status/2131609060688462221">Post</a> · <a href="https://video.twimg.com/amplify_video/2131608941272383488/vid/avc1/1920x1080/eGDxWa9E0mxDI2fr.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/heRiverYY/status/2129584147786248199"><img src="https://pbs.twimg.com/amplify_video_thumb/2129572631662002176/img/N0H-HGg8q0A501nb.jpg" width="260" alt="Weathering With You rooftop scene via MiniMax M4"></a><br>
+<b><a href="https://x.com/heRiverYY/status/2129584147786248199">Weathering With You rooftop scene via MiniMax M4</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Codex · vs MiniMax M4</sub><br>
+<sub><a href="https://x.com/heRiverYY">@heRiverYY</a> · 8.5K views · 35 likes · Dec 6</sub><br>
+<sub><a href="https://x.com/heRiverYY/status/2129584147786248199">Post</a> · <a href="https://video.twimg.com/amplify_video/2129572631662002176/vid/avc1/1920x1080/20RzUGOJ0EizluZX.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Stefan_3D_AI/status/2131711904339157296"><img src="https://pbs.twimg.com/amplify_video_thumb/2131711750856966144/img/H5zM5WESmtmeKKgE.jpg" width="260" alt="A tiger scene: Astra, Fable 5.2, Gemini 4 Neon"></a><br>
+<b><a href="https://x.com/Stefan_3D_AI/status/2131711904339157296">A tiger scene: Astra, Fable 5.2, Gemini 4 Neon</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Tripo P2, Nano Banana 3, Higgsfield CLI · vs Claude Fable 5.2, Gemini 4 Neon · author says: Same prompt and tiger design for all; Astra: 51 minutes, $15.86; Tiger models from Tripo P2 / Nano Banana 3</sub><br>
+<sub><a href="https://x.com/Stefan_3D_AI">@Stefan_3D_AI</a> · 8.4K views · 153 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/Stefan_3D_AI/status/2131711904339157296">Post</a> · <a href="https://video.twimg.com/amplify_video/2131711750856966144/vid/avc1/1080x1080/RgPpnAUjlke6G156.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/IndependentEco/status/2131485588503081238"><img src="https://pbs.twimg.com/amplify_video_thumb/2131484728502910976/img/Z0-DrdwzKgS8hOVn.jpg" width="260" alt="Astra against Fable 5.2 on a timed task"></a><br>
+<b><a href="https://x.com/IndependentEco/status/2131485588503081238">Astra against Fable 5.2 on a timed task</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Fable 5.2 · author says: Had 30 minutes to complete the task</sub><br>
+<sub><a href="https://x.com/IndependentEco">@IndependentEco</a> · 8.4K views · 89 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/IndependentEco/status/2131485588503081238">Post</a> · <a href="https://video.twimg.com/amplify_video/2131484728502910976/vid/avc1/1920x1080/jVQnw7V3CbSvSkn4.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/aonami73_/status/2131635692749144292"><img src="https://pbs.twimg.com/media/HZUXUBzacAAcmZ-.jpg" width="260" alt="Same footage as Opus 5.5: a bridge car and a clock"></a><br>
+<b><a href="https://x.com/aonami73_/status/2131635692749144292">Same footage as Opus 5.5: a bridge car and a clock</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Opus 5.5 · author says: Same video requested from both</sub><br>
+<sub><a href="https://x.com/aonami73_">@aonami73_</a> · 8.4K views · 58 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/aonami73_/status/2131635692749144292">Post</a> · <a href="https://video.twimg.com/amplify_video/2131635631558406144/vid/avc1/1920x1734/B3nwsCNH9xb7aIE8.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/pradeepXkapoor/status/2131883041786409423"><img src="https://pbs.twimg.com/amplify_video_thumb/2131854151030362112/img/5UMfq2-8jIRfv_pC.jpg" width="260" alt="A favorite prompt, Astra against Opus 5.5"></a><br>
+<b><a href="https://x.com/pradeepXkapoor/status/2131883041786409423">A favorite prompt, Astra against Opus 5.5</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Opus 5.5 · author says: Reused a favorite prompt, slightly tweaked</sub><br>
+<sub><a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · 8.3K views · 100 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/pradeepXkapoor/status/2131883041786409423">Post</a> · <a href="https://video.twimg.com/amplify_video/2131854151030362112/vid/avc1/1920x1080/j7o6ViibQdZ9_027.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/YxzRainy/status/2130328926413345196"><img src="https://pbs.twimg.com/amplify_video_thumb/2130325459170992128/img/M1bqZBW4lxRHaG4K.jpg" width="260" alt="MiniMax M4 against Astra on a 3D scene"></a><br>
+<b><a href="https://x.com/YxzRainy/status/2130328926413345196">MiniMax M4 against Astra on a 3D scene</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs MiniMax M4</sub><br>
+<sub><a href="https://x.com/YxzRainy">@YxzRainy</a> · 8.2K views · 55 likes · Dec 8</sub><br>
+<sub><a href="https://x.com/YxzRainy/status/2130328926413345196">Post</a> · <a href="https://video.twimg.com/amplify_video/2130325459170992128/vid/avc1/1700x1080/iKccSxMMBY4mqmve.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0xRhinoX/status/2129908523702030669"><img src="https://pbs.twimg.com/amplify_video_thumb/2129908432203386880/img/-7Q7Ghqaw7SpcMJB.jpg" width="260" alt="Astra against Opus 5.6 through Blender"></a><br>
+<b><a href="https://x.com/0xRhinoX/status/2129908523702030669">Astra against Opus 5.6 through Blender</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Blender · vs Opus 5.6 · author says: Run through Blender</sub><br>
+<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 8.1K views · 51 likes · Dec 7</sub><br>
+<sub><a href="https://x.com/0xRhinoX/status/2129908523702030669">Post</a> · <a href="https://video.twimg.com/amplify_video/2129908432203386880/vid/avc1/1080x1350/DQe-3TH7u_ft4dN-.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Lumesssss/status/2130060387878084683"><img src="https://pbs.twimg.com/amplify_video_thumb/2130059994808700929/img/_WL5vqcncilvCWEa.jpg" width="260" alt="Same job, Astra against Opus 5.6"></a><br>
+<b><a href="https://x.com/Lumesssss/status/2130060387878084683">Same job, Astra against Opus 5.6</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Opus 5.6 · author says: Took 52 minutes, cost $3.70</sub><br>
+<sub><a href="https://x.com/Lumesssss">@Lumesssss</a> · 8K views · 50 likes · Dec 7</sub><br>
+<sub><a href="https://x.com/Lumesssss/status/2130060387878084683">Post</a> · <a href="https://video.twimg.com/amplify_video/2130059994808700929/vid/avc1/1920x1080/oy0eJ5V0EoCKq1l_.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Rames_Jusso/status/2131497714755993700"><img src="https://pbs.twimg.com/amplify_video_thumb/2131497129398894592/img/adGmPTtA8iAACBTG.jpg" width="260" alt="GPT-6.3 Astra video compared with Opus 5.5 and Fable 5.2"></a><br>
+<b><a href="https://x.com/Rames_Jusso/status/2131497714755993700">GPT-6.3 Astra video compared with Opus 5.5 and Fable 5.2</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: Each video was essentially a single prompt</sub><br>
+<sub><a href="https://x.com/Rames_Jusso">@Rames_Jusso</a> · 7.9K views · 44 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/Rames_Jusso/status/2131497714755993700">Post</a> · <a href="https://video.twimg.com/amplify_video/2131497129398894592/vid/avc1/1920x1080/7SgZmorHVM8cJcY_.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/charliejhills/status/2131775565275570571"><img src="https://pbs.twimg.com/amplify_video_thumb/2131774509212663808/img/BrUCN1nveAP6nDtg.jpg" width="260" alt="Astra vs Fable 5.2 on cost and time"></a><br>
+<b><a href="https://x.com/charliejhills/status/2131775565275570571">Astra vs Fable 5.2 on cost and time</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Fable 5.2 · author says: Astra: $2.46 in 16 minutes; Same prompt, one shot each</sub><br>
+<sub><a href="https://x.com/charliejhills">@charliejhills</a> · 7.6K views · 131 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/charliejhills/status/2131775565275570571">Post</a> · <a href="https://video.twimg.com/amplify_video/2131774509212663808/vid/avc1/1080x1216/Tq08f6xqhlDsC7hQ.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/karminski3/status/2131644693137990066"><img src="https://pbs.twimg.com/amplify_video_thumb/2131643033057902592/img/P1NhG5kBcfra7nrs.jpg" width="260" alt="Astra against Fable 5.2 and Opus 5.5"></a><br>
+<b><a href="https://x.com/karminski3/status/2131644693137990066">Astra against Fable 5.2 and Opus 5.5</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Fable 5.2, Claude Opus 5.5 · author says: Astra took 11 minutes to build; Astra cost $5.90</sub><br>
+<sub><a href="https://x.com/karminski3">@karminski3</a> · 7.5K views · 25 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/karminski3/status/2131644693137990066">Post</a> · <a href="https://video.twimg.com/amplify_video/2131643033057902592/vid/avc1/2160x3840/dQiIpxr5r2AukhjN.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/FiniYang/status/2129849909897531668"><img src="https://pbs.twimg.com/amplify_video_thumb/2129849517180641280/img/64WHx7I8Oc1ofvaw.jpg" width="260" alt="A star-ring dome, Astra against Gemini 4 Neon"></a><br>
+<b><a href="https://x.com/FiniYang/status/2129849909897531668">A star-ring dome, Astra against Gemini 4 Neon</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Gemini 4 Neon · author says: Run on max setting; Pure code in a single file of 600+ KB; 1.3M faces in 166 draw calls</sub><br>
+<sub><a href="https://x.com/FiniYang">@FiniYang</a> · 7.3K views · 19 likes · Dec 7</sub><br>
+<sub><a href="https://x.com/FiniYang/status/2129849909897531668">Post</a> · <a href="https://video.twimg.com/amplify_video/2129849517180641280/vid/avc1/1280x1568/biTwzNXgwcYxaB95.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/JamesMalsawm/status/2129765339265175809"><img src="https://pbs.twimg.com/amplify_video_thumb/2129611883317690368/img/xUVxmmplImOPgTJO.jpg" width="260" alt="Astra against Claude Opus 5.6"></a><br>
+<b><a href="https://x.com/JamesMalsawm/status/2129765339265175809">Astra against Claude Opus 5.6</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Opus 5.6 · author says: Took 15 minutes, cost $5.20</sub><br>
+<sub><a href="https://x.com/JamesMalsawm">@JamesMalsawm</a> · 7.2K views · 50 likes · Dec 7</sub><br>
+<sub><a href="https://x.com/JamesMalsawm/status/2129765339265175809">Post</a> · <a href="https://video.twimg.com/amplify_video/2129611883317690368/vid/avc1/1080x1080/16wxk9AaxFOHiaqY.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/N1njaCodex/status/2131097449972539864"><img src="https://pbs.twimg.com/amplify_video_thumb/2131097378304208896/img/BWlPn_pzcSVeUhnr.jpg" width="260" alt="A test against Claude Opus 5.6"></a><br>
+<b><a href="https://x.com/N1njaCodex/status/2131097449972539864">A test against Claude Opus 5.6</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Opus 5.6 · author says: Took 54 minutes and cost $27.54</sub><br>
+<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 7K views · 91 likes · Dec 10</sub><br>
+<sub><a href="https://x.com/N1njaCodex/status/2131097449972539864">Post</a> · <a href="https://video.twimg.com/amplify_video/2131097378304208896/vid/avc1/1996x670/OIjhpluzq_0RkuAp.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/jan_volad/status/2131540127071564158"><img src="https://pbs.twimg.com/amplify_video_thumb/2131539849555456000/img/WE2qZwYUnn6ulD4t.jpg" width="260" alt="A haunted vampire cathedral in Minecraft: Astra vs Gemini 4 Neon"></a><br>
+<b><a href="https://x.com/jan_volad/status/2131540127071564158">A haunted vampire cathedral in Minecraft: Astra vs Gemini 4 Neon</a></b><br>
+<sub><code>💬 Prompt</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Minecraft · vs Gemini 4 Neon · author says: Built inside Minecraft; Cost $2.85 and took 12 minutes · prompt: “Build a huge haunted vampire cathedral”</sub><br>
+<sub><a href="https://x.com/jan_volad">@jan_volad</a> · 7K views · 80 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/jan_volad/status/2131540127071564158">Post</a> · <a href="https://video.twimg.com/amplify_video/2131539849555456000/vid/avc1/1920x1080/lDvqP1PDipe85Oj7.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/EnvolDev/status/2131778210991898798"><img src="https://pbs.twimg.com/amplify_video_thumb/2131778126288207872/img/3HuJDiOBYtHRTDTz.jpg" width="260" alt="Beluga film: three models, one prompt"></a><br>
+<b><a href="https://x.com/EnvolDev/status/2131778210991898798">Beluga film: three models, one prompt</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Fable 5.2, GPT-6.2 Astra · author says: Same prompt, one shot; Astra run: $7.45, 51 min 7 s</sub><br>
+<sub><a href="https://x.com/EnvolDev">@EnvolDev</a> · 6.7K views · 22 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/EnvolDev/status/2131778210991898798">Post</a> · <a href="https://video.twimg.com/amplify_video/2131778126288207872/vid/avc1/1080x1920/ZCVztRQ7zfFSjvug.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Tech_girl/status/2131656129193160704"><img src="https://pbs.twimg.com/amplify_video_thumb/2131516017176412161/img/6nHK6psyf9Hywn0G.jpg" width="260" alt="One 3D scene prompt on four models"></a><br>
+<b><a href="https://x.com/Tech_girl/status/2131656129193160704">One 3D scene prompt on four models</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Fable 5.2 · author says: Same 3D scene prompt on four models; Astra run cost $15</sub><br>
+<sub><a href="https://x.com/Tech_girl">@Tech_girl</a> · 6.6K views · 45 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/Tech_girl/status/2131656129193160704">Post</a> · <a href="https://video.twimg.com/amplify_video/2131516017176412161/vid/avc1/2160x1920/8UMrweDxVDcaU5lW.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/FiniYang/status/2130973288642031721"><img src="https://pbs.twimg.com/amplify_video_thumb/2130970901500051457/img/ICEk-9D_RxxLxJ7Z.jpg" width="260" alt="A max-effort one-go result against Gemini 4"></a><br>
+<b><a href="https://x.com/FiniYang/status/2130973288642031721">A max-effort one-go result against Gemini 4</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Gemini 4 · author says: Ran at max effort; In one go</sub><br>
+<sub><a href="https://x.com/FiniYang">@FiniYang</a> · 6.6K views · 26 likes · Dec 10</sub><br>
+<sub><a href="https://x.com/FiniYang/status/2130973288642031721">Post</a> · <a href="https://video.twimg.com/amplify_video/2130970901500051457/vid/avc1/1280x1568/bzm22seQRzmRMvxF.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/LDT0545/status/2131484542577856665"><img src="https://pbs.twimg.com/amplify_video_thumb/2131484194291265536/img/JAF8ibogDUycp-cq.jpg" width="260" alt="GPT-6.3 Astra against GPT-6.2 Astra"></a><br>
+<b><a href="https://x.com/LDT0545/status/2131484542577856665">GPT-6.3 Astra against GPT-6.2 Astra</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs GPT-6.2</sub><br>
+<sub><a href="https://x.com/LDT0545">@LDT0545</a> · 6.5K views · 74 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/LDT0545/status/2131484542577856665">Post</a> · <a href="https://video.twimg.com/amplify_video/2131484194291265536/vid/avc1/1920x1080/ke3k2B7g4X835QBA.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0chob/status/2131139109821317255"><img src="https://pbs.twimg.com/amplify_video_thumb/2131139071200157696/img/08vScHEBMbz0GF-f.jpg" width="260" alt="A reindeer carved from ice, Astra vs Opus 5.6"></a><br>
+<b><a href="https://x.com/0chob/status/2131139109821317255">A reindeer carved from ice, Astra vs Opus 5.6</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Opus 5.6 · author says: Made from a reference picture</sub><br>
+<sub><a href="https://x.com/0chob">@0chob</a> · 6.5K views · 32 likes · Dec 10</sub><br>
+<sub><a href="https://x.com/0chob/status/2131139109821317255">Post</a> · <a href="https://video.twimg.com/amplify_video/2131139071200157696/vid/avc1/1080x1350/dkZQo-j-6p4bDyJW.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/zuvexxx/status/2130339384364876007"><img src="https://pbs.twimg.com/amplify_video_thumb/2130339271508635648/img/Qs7jRFBgtv28CY48.jpg" width="260" alt="An early-access clip next to Opus 5.6"></a><br>
+<b><a href="https://x.com/zuvexxx/status/2130339384364876007">An early-access clip next to Opus 5.6</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Opus 5.6</sub><br>
+<sub><a href="https://x.com/zuvexxx">@zuvexxx</a> · 6.4K views · 91 likes · Dec 8</sub><br>
+<sub><a href="https://x.com/zuvexxx/status/2130339384364876007">Post</a> · <a href="https://video.twimg.com/amplify_video/2130339271508635648/vid/avc1/1080x1350/4hUj_oa4SZU0wmQf.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/vib3coded/status/2130349898570826036"><img src="https://pbs.twimg.com/amplify_video_thumb/2130349722074255360/img/2nWPlbil6PxLz5rg.jpg" width="260" alt="A test against GPT-6.2 Astra"></a><br>
+<b><a href="https://x.com/vib3coded/status/2130349898570826036">A test against GPT-6.2 Astra</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs GPT-6.2 Astra · author says: Took 22 minutes and cost $7.84</sub><br>
+<sub><a href="https://x.com/vib3coded">@vib3coded</a> · 6.4K views · 86 likes · Dec 8</sub><br>
+<sub><a href="https://x.com/vib3coded/status/2130349898570826036">Post</a> · <a href="https://video.twimg.com/amplify_video/2130349722074255360/vid/avc1/1280x1664/ATmiWVm476FjZ47p.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0xRhinoX/status/2129535772889956676"><img src="https://pbs.twimg.com/amplify_video_thumb/2129534046963154944/img/Vs3n0UHiWwl8gJgQ.jpg" width="260" alt="A gingerbread house with a crane, against Opus 5.6"></a><br>
+<b><a href="https://x.com/0xRhinoX/status/2129535772889956676">A gingerbread house with a crane, against Opus 5.6</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Opus 5.6</sub><br>
+<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 6.4K views · 55 likes · Dec 6</sub><br>
+<sub><a href="https://x.com/0xRhinoX/status/2129535772889956676">Post</a> · <a href="https://video.twimg.com/amplify_video/2129534046963154944/vid/avc1/1080x1350/R0DfYQiTMBoHqaTZ.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/N1njaCodex/status/2130975859112890827"><img src="https://pbs.twimg.com/amplify_video_thumb/2130975799159193600/img/JwW2KKdPhQWLf3sO.jpg" width="260" alt="GPT-6.3 Astra against Opus 5.6"></a><br>
+<b><a href="https://x.com/N1njaCodex/status/2130975859112890827">GPT-6.3 Astra against Opus 5.6</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Opus 5.6 · author says: Cost $5.48, took 17 minutes</sub><br>
+<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 6.2K views · 59 likes · Dec 10</sub><br>
+<sub><a href="https://x.com/N1njaCodex/status/2130975859112890827">Post</a> · <a href="https://video.twimg.com/amplify_video/2130975799159193600/vid/avc1/1080x1408/NLD3j8kto9ultszR.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/AlicanKiraz0/status/2131721344521842845"><img src="https://pbs.twimg.com/amplify_video_thumb/2131719706251833344/img/nrwghtxJ0qqwwZRf.jpg" width="260" alt="A self-running factory in one HTML file, four models"></a><br>
+<b><a href="https://x.com/AlicanKiraz0/status/2131721344521842845">A self-running factory in one HTML file, four models</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Fable 5.2, Gemini 4 Neon, GLM 5.4 · author says: Plan, build, then two iteration passes; Astra on max effort; Astra scored 92/100, $13.83, 25 minutes</sub><br>
+<sub><a href="https://x.com/AlicanKiraz0">@AlicanKiraz0</a> · 6.2K views · 58 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/AlicanKiraz0/status/2131721344521842845">Post</a> · <a href="https://video.twimg.com/amplify_video/2131719706251833344/vid/avc1/3862x2146/3RnCNwAjWV8PCZ43.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0xRhinoX/status/2130764580137619715"><img src="https://pbs.twimg.com/amplify_video_thumb/2130764400969539584/img/yqtBHtzSanA40EP4.jpg" width="260" alt="A comparison with Opus 5.6"></a><br>
+<b><a href="https://x.com/0xRhinoX/status/2130764580137619715">A comparison with Opus 5.6</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Opus 5.6</sub><br>
+<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 6.2K views · 44 likes · Dec 9</sub><br>
+<sub><a href="https://x.com/0xRhinoX/status/2130764580137619715">Post</a> · <a href="https://video.twimg.com/amplify_video/2130764400969539584/vid/avc1/1080x1350/-ilyNDhdmIgZAMQy.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/0xOrionVega/status/2129901818486407602"><img src="https://pbs.twimg.com/amplify_video_thumb/2129900530793140225/img/n2bsxPvzjdPzcfl2.jpg" width="260" alt="A shrine maiden Miku sculpted and painted, vs Opus 5.6"></a><br>
+<b><a href="https://x.com/0xOrionVega/status/2129901818486407602">A shrine maiden Miku sculpted and painted, vs Opus 5.6</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Opus 5.6</sub><br>
+<sub><a href="https://x.com/0xOrionVega">@0xOrionVega</a> · 6.2K views · 34 likes · Dec 7</sub><br>
+<sub><a href="https://x.com/0xOrionVega/status/2129901818486407602">Post</a> · <a href="https://video.twimg.com/amplify_video/2129900530793140225/vid/avc1/1080x1350/u1a-d61Xir6RG2Ql.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/AIMind_Ai/status/2131006910203662646"><img src="https://pbs.twimg.com/amplify_video_thumb/2131006429137928192/img/UwmHR8LZYrnYZ43a.jpg" width="260" alt="A Krampus figurine sculpted in Blender, two models"></a><br>
+<b><a href="https://x.com/AIMind_Ai/status/2131006910203662646">A Krampus figurine sculpted in Blender, two models</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Blender · vs Opus 5.6 · author says: Sculpted in Blender</sub><br>
+<sub><a href="https://x.com/AIMind_Ai">@AIMind_Ai</a> · 6.2K views · 35 likes · Dec 10</sub><br>
+<sub><a href="https://x.com/AIMind_Ai/status/2131006910203662646">Post</a> · <a href="https://video.twimg.com/amplify_video/2131006429137928192/vid/avc1/1080x1282/eZnW-zs5oYkr5jcN.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/FiniYang/status/2131239871096426873"><img src="https://pbs.twimg.com/amplify_video_thumb/2131239372733472768/img/VJZm8Bh9tPnl-zMc.jpg" width="260" alt="Avatar floating mountains, Astra against Gemini 4 Neon"></a><br>
+<b><a href="https://x.com/FiniYang/status/2131239871096426873">Avatar floating mountains, Astra against Gemini 4 Neon</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Gemini 4 Neon · author says: Run on max setting; Delivered as a single file; 548 KB, 3.6M faces, 280 draw calls</sub><br>
+<sub><a href="https://x.com/FiniYang">@FiniYang</a> · 6.2K views · 26 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/FiniYang/status/2131239871096426873">Post</a> · <a href="https://video.twimg.com/amplify_video/2131239372733472768/vid/avc1/1280x1568/d4KBTPcbNM0oMgAw.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/pr0mptcat/status/2132058194914505163"><img src="https://pbs.twimg.com/amplify_video_thumb/2132052102255874048/img/nel59aBGBfM4rfl_.jpg" width="260" alt="Astra against Opus 5.6 at High"></a><br>
+<b><a href="https://x.com/pr0mptcat/status/2132058194914505163">Astra against Opus 5.6 at High</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Opus 5.6 · author says: Astra: $3.12, 25 minutes, High; Opus 5.6: $6.58, 40 minutes, High</sub><br>
+<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 6.1K views · 60 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/pr0mptcat/status/2132058194914505163">Post</a> · <a href="https://video.twimg.com/amplify_video/2132052102255874048/vid/avc1/1440x1796/1hpb2WTxH60j7_O1.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/FiniYang/status/2130237984490336608"><img src="https://pbs.twimg.com/amplify_video_thumb/2130236973361049601/img/panIqu6JyXRLyaoW.jpg" width="260" alt="Kunlun sky palace: GPT-6.3 Astra vs Gemini 4 Neon"></a><br>
+<b><a href="https://x.com/FiniYang/status/2130237984490336608">Kunlun sky palace: GPT-6.3 Astra vs Gemini 4 Neon</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Gemini 4 Neon · author says: Run on max setting; 1.415M faces, 89 draw calls, 584 KB; Guzheng and chime sounds computed in code</sub><br>
+<sub><a href="https://x.com/FiniYang">@FiniYang</a> · 6.1K views · 23 likes · Dec 8</sub><br>
+<sub><a href="https://x.com/FiniYang/status/2130237984490336608">Post</a> · <a href="https://video.twimg.com/amplify_video/2130236973361049601/vid/avc1/1280x1568/fX2U3ik_7kEXvSp_.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/ivanfioravanti/status/2131813836776771921"><img src="https://pbs.twimg.com/amplify_video_thumb/2131791409048887296/img/eWMKJBsDtlTY0lxM.jpg" width="260" alt="The 8-world voxel benchmark: Astra against Gemini 4 Neon"></a><br>
+<b><a href="https://x.com/ivanfioravanti/status/2131813836776771921">The 8-world voxel benchmark: Astra against Gemini 4 Neon</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Codex, WebGL · vs Gemini 4 Neon · author says: Astra ran on Ultra via Codex; Each model built its own WebGL engine from scratch</sub><br>
+<sub><a href="https://x.com/ivanfioravanti">@ivanfioravanti</a> · 6K views · 59 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/ivanfioravanti/status/2131813836776771921">Post</a> · <a href="https://video.twimg.com/amplify_video/2131791409048887296/vid/avc1/1920x810/czxWqRj6KMWcdGag.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/noclipepe/status/2130623130024423434"><img src="https://pbs.twimg.com/amplify_video_thumb/2130623090728087552/img/ypTZ2wy-kxp2pXyv.jpg" width="260" alt="A spider knitting a sweater: Astra against Fable 5.2"></a><br>
+<b><a href="https://x.com/noclipepe/status/2130623130024423434">A spider knitting a sweater: Astra against Fable 5.2</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Fable · author says: Took 43 minutes</sub><br>
+<sub><a href="https://x.com/noclipepe">@noclipepe</a> · 6K views · 59 likes · Dec 9</sub><br>
+<sub><a href="https://x.com/noclipepe/status/2130623130024423434">Post</a> · <a href="https://video.twimg.com/amplify_video/2130623090728087552/vid/avc1/1200x1200/f-C5ePTrdYnTMLny.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/vib3coded/status/2130625902057070867"><img src="https://pbs.twimg.com/amplify_video_thumb/2130625676256464896/img/1xPYVG8EZVG1S7SD.jpg" width="260" alt="Jelly island: Astra vs MiniMax M4 on XHigh"></a><br>
+<b><a href="https://x.com/vib3coded/status/2130625902057070867">Jelly island: Astra vs MiniMax M4 on XHigh</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs MiniMax M4 · author says: Took 28 minutes, cost $8.57; Ran at XHigh effort</sub><br>
+<sub><a href="https://x.com/vib3coded">@vib3coded</a> · 5.9K views · 110 likes · Dec 9</sub><br>
+<sub><a href="https://x.com/vib3coded/status/2130625902057070867">Post</a> · <a href="https://video.twimg.com/amplify_video/2130625676256464896/vid/avc1/1280x1592/wZirWN3bI7i2rr_o.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/wono_strategy/status/2131782111006990592"><img src="https://pbs.twimg.com/amplify_video_thumb/2131781892256997376/img/SEiKCoKVzEWxtd6s.jpg" width="260" alt="A click-prediction race against other frontier models"></a><br>
+<b><a href="https://x.com/wono_strategy/status/2131782111006990592">A click-prediction race against other frontier models</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><a href="https://x.com/wono_strategy">@wono_strategy</a> · 5.9K views · 38 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/wono_strategy/status/2131782111006990592">Post</a> · <a href="https://video.twimg.com/amplify_video/2131781892256997376/vid/avc1/1080x1080/IOohfISW4zMutRM4.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Zh_Crypto517/status/2131642574918328474"><img src="https://pbs.twimg.com/amplify_video_thumb/2131642037485424640/img/9oP3mEMd6LKGiBLJ.jpg" width="260" alt="Motion graphics reel: Astra against two rivals"></a><br>
+<b><a href="https://x.com/Zh_Crypto517/status/2131642574918328474">Motion graphics reel: Astra against two rivals</a></b><br>
+<sub><code>💬 Prompt</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Gemini 4 Carbon, Claude Opus 5.5 · author says: Max thinking for all three models; Empty folder, new chat, no animation skills · prompt: “制作一段动感十足的 15 秒动态图形（Motion Graphics）视频，展示你作为一名动态设计师有多么出色”</sub><br>
+<sub><a href="https://x.com/Zh_Crypto517">@Zh_Crypto517</a> · 5.7K views · 62 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/Zh_Crypto517/status/2131642574918328474">Post</a> · <a href="https://video.twimg.com/amplify_video/2131642037485424640/vid/avc1/1920x1080/4jGVC5c_RfysuBk5.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/N1njaCodex/status/2130791988652114372"><img src="https://pbs.twimg.com/amplify_video_thumb/2130791885094494209/img/3loEG3lXeMNuZJK-.jpg" width="260" alt="Casting a bronze knight: Astra against Opus 5.6"></a><br>
+<b><a href="https://x.com/N1njaCodex/status/2130791988652114372">Casting a bronze knight: Astra against Opus 5.6</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Opus 5.6 · author says: Worked from a reference the author supplied; Took 18 minutes and cost $6.44</sub><br>
+<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 5.6K views · 64 likes · Dec 9</sub><br>
+<sub><a href="https://x.com/N1njaCodex/status/2130791988652114372">Post</a> · <a href="https://video.twimg.com/amplify_video/2130791885094494209/vid/avc1/1080x1408/HVYpGVE9Mvg0qtbL.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/YxzRainy/status/2131052828454236551"><img src="https://pbs.twimg.com/amplify_video_thumb/2131050298877894657/img/2j_kOBrNfm14rkSa.jpg" width="260" alt="A city scene kept as Astra 6.2's last piece"></a><br>
+<b><a href="https://x.com/YxzRainy/status/2131052828454236551">A city scene kept as Astra 6.2's last piece</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs GPT-6.2</sub><br>
+<sub><a href="https://x.com/YxzRainy">@YxzRainy</a> · 5.6K views · 59 likes · Dec 10</sub><br>
+<sub><a href="https://x.com/YxzRainy/status/2131052828454236551">Post</a> · <a href="https://video.twimg.com/amplify_video/2131050298877894657/vid/avc1/1920x1080/Ow7zvvU3GZeOfcU8.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/0X_Vetra/status/2130427524874109124"><img src="https://pbs.twimg.com/amplify_video_thumb/2130427492309610497/img/nCxHhwZ5S2pGQ-RQ.jpg" width="260" alt="An early run against GPT-6.2"></a><br>
+<b><a href="https://x.com/0X_Vetra/status/2130427524874109124">An early run against GPT-6.2</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs GPT-6.2 · author says: Ran at max, in one pass; Took 51 minutes 3 seconds</sub><br>
+<sub><a href="https://x.com/0X_Vetra">@0X_Vetra</a> · 5.6K views · 48 likes · Dec 8</sub><br>
+<sub><a href="https://x.com/0X_Vetra/status/2130427524874109124">Post</a> · <a href="https://video.twimg.com/amplify_video/2130427492309610497/vid/avc1/720x882/bLm__9BJy0dJav7i.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Stefan_3D_AI/status/2131739597629698129"><img src="https://pbs.twimg.com/amplify_video_thumb/2131712939598245888/img/BrlqEzEI_jFBCeQ_.jpg" width="260" alt="The same castle prompt, September and now"></a><br>
+<b><a href="https://x.com/Stefan_3D_AI/status/2131739597629698129">The same castle prompt, September and now</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Blender · vs GPT-6 Astra · author says: Same castle prompt as the September GPT-6 run; 61 minutes, $15.33 at API prices; Whole scene procedural in Blender, nothing generated</sub><br>
+<sub><a href="https://x.com/Stefan_3D_AI">@Stefan_3D_AI</a> · 5.5K views · 118 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/Stefan_3D_AI/status/2131739597629698129">Post</a> · <a href="https://video.twimg.com/amplify_video/2131712939598245888/vid/avc1/1080x1080/kpajaG2fUVYO0ZsU.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/shmopixbzn/status/2130425115158655402"><img src="https://pbs.twimg.com/amplify_video_thumb/2130424488390950912/img/Pz-iwyLCiP5xxI70.jpg" width="260" alt="Is Astra worth $4 more than Claude 5.6?"></a><br>
+<b><a href="https://x.com/shmopixbzn/status/2130425115158655402">Is Astra worth $4 more than Claude 5.6?</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: Cost $16.31</sub><br>
+<sub><a href="https://x.com/shmopixbzn">@shmopixbzn</a> · 5.5K views · 29 likes · Dec 8</sub><br>
+<sub><a href="https://x.com/shmopixbzn/status/2130425115158655402">Post</a> · <a href="https://video.twimg.com/amplify_video/2130424488390950912/vid/avc1/1920x2160/ltUDhZm6kbc1BBSF.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/MichaelLee009/status/2129438056877048079"><img src="https://pbs.twimg.com/amplify_video_thumb/2129349512040747008/img/vQ4z98adBS11EPnY.jpg" width="260" alt="A comparison with GPT-6.2"></a><br>
+<b><a href="https://x.com/MichaelLee009/status/2129438056877048079">A comparison with GPT-6.2</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs GPT-6.2</sub><br>
+<sub><a href="https://x.com/MichaelLee009">@MichaelLee009</a> · 5.5K views · 28 likes · Dec 6</sub><br>
+<sub><a href="https://x.com/MichaelLee009/status/2129438056877048079">Post</a> · <a href="https://video.twimg.com/amplify_video/2129349512040747008/vid/avc1/1440x1796/a6E3tw5fIazQ3jk8.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/pr0mptcat/status/2130054677752385612"><img src="https://pbs.twimg.com/amplify_video_thumb/2130054112532131840/img/vl7wB8sw0WViMW3F.jpg" width="260" alt="With and without Tripo"></a><br>
+<b><a href="https://x.com/pr0mptcat/status/2130054677752385612">With and without Tripo</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Tripo · author says: Without Tripo: 18 minutes at XHigh; With Tripo: 24 minutes at XHigh</sub><br>
+<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 5.4K views · 60 likes · Dec 7</sub><br>
+<sub><a href="https://x.com/pr0mptcat/status/2130054677752385612">Post</a> · <a href="https://video.twimg.com/amplify_video/2130054112532131840/vid/avc1/1440x1796/sdbQ4PPjKOPhp8vm.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/shmopixbzn/status/2129524252688748721"><img src="https://pbs.twimg.com/amplify_video_thumb/2129524188079599618/img/_QkMAEiTWaXEcN4k.jpg" width="260" alt="A freeride ski game: Astra against MiniMax M4"></a><br>
+<b><a href="https://x.com/shmopixbzn/status/2129524252688748721">A freeride ski game: Astra against MiniMax M4</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Three.js · vs MiniMax M4 · author says: Cost $23.73; Ran at High effort; Built in Three.js</sub><br>
+<sub><a href="https://x.com/shmopixbzn">@shmopixbzn</a> · 5.4K views · 54 likes · Dec 6</sub><br>
+<sub><a href="https://x.com/shmopixbzn/status/2129524252688748721">Post</a> · <a href="https://video.twimg.com/amplify_video/2129524188079599618/vid/avc1/1080x1412/ZCagk8mdSgf60fCz.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/sergeybunas/status/2131525423385464877"><img src="https://pbs.twimg.com/amplify_video_thumb/2131524112178900992/img/dUO_tuItwHdSx073.jpg" width="260" alt="GPT-6.3 Astra against Claude Opus 5.5"></a><br>
+<b><a href="https://x.com/sergeybunas/status/2131525423385464877">GPT-6.3 Astra against Claude Opus 5.5</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Opus 5.5</sub><br>
+<sub><a href="https://x.com/sergeybunas">@sergeybunas</a> · 5.4K views · 80 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/sergeybunas/status/2131525423385464877">Post</a> · <a href="https://video.twimg.com/amplify_video/2131524112178900992/vid/avc1/1080x1686/jn3ZrjnKxtYEq-wD.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0xOrionVega/status/2131532906812334262"><img src="https://pbs.twimg.com/amplify_video_thumb/2131532829729112064/img/Oi_CSXA5UgU5UAwl.jpg" width="260" alt="Spring Festival dragon: Astra vs Fable 5.2"></a><br>
+<b><a href="https://x.com/0xOrionVega/status/2131532906812334262">Spring Festival dragon: Astra vs Fable 5.2</a></b><br>
+<sub><code>💬 Prompt</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Fable 5.2 · author says: One-line prompt: "surprise me"; Everything written in code · prompt: “给我个惊喜”</sub><br>
+<sub><a href="https://x.com/0xOrionVega">@0xOrionVega</a> · 5.3K views · 10 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/0xOrionVega/status/2131532906812334262">Post</a> · <a href="https://video.twimg.com/amplify_video/2131532829729112064/vid/avc1/1080x1350/JeRNXoNIwc-ARLZz.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/AdamHoltererer/status/2131484925606178992"><img src="https://pbs.twimg.com/amplify_video_thumb/2131484909613027328/img/H4M8zyQSFhHq4hVg.jpg" width="260" alt="Frontend test with and without Skills"></a><br>
+<b><a href="https://x.com/AdamHoltererer/status/2131484925606178992">Frontend test with and without Skills</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: One version without Skills, one with Skills</sub><br>
+<sub><a href="https://x.com/AdamHoltererer">@AdamHoltererer</a> · 5K views · 43 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/AdamHoltererer/status/2131484925606178992">Post</a> · <a href="https://video.twimg.com/amplify_video/2131484909613027328/vid/avc1/1280x720/lZzOtWY6Zvd-9vry.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/0xRhinoX/status/2130243180549300578"><img src="https://pbs.twimg.com/amplify_video_thumb/2130242995530207232/img/CRfKdFHzqsqgBbfV.jpg" width="260" alt="Babylon's Hanging Gardens, against Opus 5.6"></a><br>
+<b><a href="https://x.com/0xRhinoX/status/2130243180549300578">Babylon's Hanging Gardens, against Opus 5.6</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Opus 5.6</sub><br>
+<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 4.9K views · 57 likes · Dec 8</sub><br>
+<sub><a href="https://x.com/0xRhinoX/status/2130243180549300578">Post</a> · <a href="https://video.twimg.com/amplify_video/2130242995530207232/vid/avc1/1080x1350/clFEEkVLY8eoDhr8.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/EnvolDev/status/2131806286199095761"><img src="https://pbs.twimg.com/amplify_video_thumb/2131784281328693248/img/-V8iX6HdOvxPodLZ.jpg" width="260" alt="Space Train prompt across four models"></a><br>
+<b><a href="https://x.com/EnvolDev/status/2131806286199095761">Space Train prompt across four models</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Fable 5.2, GPT-6.2 Astra, Opus 5.5 · author says: Astra cost $5.07 and took 59m 4s; Same Space Train prompt for every model</sub><br>
+<sub><a href="https://x.com/EnvolDev">@EnvolDev</a> · 4.9K views · 53 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/EnvolDev/status/2131806286199095761">Post</a> · <a href="https://video.twimg.com/amplify_video/2131784281328693248/vid/avc1/2160x1920/qiJVLpeV6KkkUtOQ.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/cfenghub/status/2132001824207176063"><img src="https://pbs.twimg.com/amplify_video_thumb/2131984091193188352/img/8UhEIKqT3-wqaDnC.jpg" width="260" alt="MiniMax M4 against Astra on the same prompts"></a><br>
+<b><a href="https://x.com/cfenghub/status/2132001824207176063">MiniMax M4 against Astra on the same prompts</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs MiniMax M4 · author says: Same prompt set for both models; Astra took 27 minutes</sub><br>
+<sub><a href="https://x.com/cfenghub">@cfenghub</a> · 4.9K views · 30 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/cfenghub/status/2132001824207176063">Post</a> · <a href="https://video.twimg.com/amplify_video/2131984091193188352/vid/avc1/2160x2400/2XtS0qCoi7XZdbaD.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Super_Nius/status/2131498388080456082"><img src="https://pbs.twimg.com/amplify_video_thumb/2131498348255518720/img/Alon0alAHsHxDkf0.jpg" width="260" alt="Rainy-night convenience store: Astra vs Opus 5.5"></a><br>
+<b><a href="https://x.com/Super_Nius/status/2131498388080456082">Rainy-night convenience store: Astra vs Opus 5.5</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Opus 5.5 · author says: Took 12 min 26 s; About $2 in tokens</sub><br>
+<sub><a href="https://x.com/Super_Nius">@Super_Nius</a> · 4.8K views · 9 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/Super_Nius/status/2131498388080456082">Post</a> · <a href="https://video.twimg.com/amplify_video/2131498348255518720/vid/avc1/1920x1080/XSLfTSeLsm5uKPeA.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/IryhaCodex/status/2131479522776416305"><img src="https://pbs.twimg.com/amplify_video_thumb/2131479136573026304/img/9Woaf7iQwbAdmTUP.jpg" width="260" alt="A 3D monkey: Astra against Claude Opus 5.6"></a><br>
+<b><a href="https://x.com/IryhaCodex/status/2131479522776416305">A 3D monkey: Astra against Claude Opus 5.6</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Opus 5.6 · author says: XHigh, took 13 minutes, cost $3.44</sub><br>
+<sub><a href="https://x.com/IryhaCodex">@IryhaCodex</a> · 4.7K views · 33 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/IryhaCodex/status/2131479522776416305">Post</a> · <a href="https://video.twimg.com/amplify_video/2131479136573026304/vid/avc1/1280x1440/2SYUjN4jhVy6ZD40.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/N1njaCodex/status/2129630992201658439"><img src="https://pbs.twimg.com/amplify_video_thumb/2129630941425369089/img/qcg6nqV46HgK2aGJ.jpg" width="260" alt="The same reference and task: Astra against Opus 5.6"></a><br>
+<b><a href="https://x.com/N1njaCodex/status/2129630992201658439">The same reference and task: Astra against Opus 5.6</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Opus 5.6 · author says: Took 14 minutes, cost $5.21, at XHigh</sub><br>
+<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 4.4K views · 37 likes · Dec 6</sub><br>
+<sub><a href="https://x.com/N1njaCodex/status/2129630992201658439">Post</a> · <a href="https://video.twimg.com/amplify_video/2129630941425369089/vid/avc1/1080x1504/LhpjlmUBFG_R1iyb.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/smartcoin69/status/2131063895494140111"><img src="https://pbs.twimg.com/amplify_video_thumb/2131053614953029632/img/UfRXWizb1IZ0p-eL.jpg" width="260" alt="A red supercar on Christmas night, Astra vs Opus 5.6"></a><br>
+<b><a href="https://x.com/smartcoin69/status/2131063895494140111">A red supercar on Christmas night, Astra vs Opus 5.6</a></b><br>
+<sub><code>💬 Prompt</code> <code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Three.js · vs Opus 5.6 · author says: Three.js (asked for in the prompt) · prompt: “a red supercar driving home on christmas night, three.js, 20 seconds”</sub><br>
+<sub><a href="https://x.com/smartcoin69">@smartcoin69</a> · 4.3K views · 105 likes · Dec 10</sub><br>
+<sub><a href="https://x.com/smartcoin69/status/2131063895494140111">Post</a> · <a href="https://video.twimg.com/amplify_video/2131053614953029632/vid/avc1/1080x1350/x6xh6xOA7KTL1W_9.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/VeknQAQ/status/2129841946474770843"><img src="https://pbs.twimg.com/amplify_video_thumb/2129841866690711552/img/fdlhYEyTBxyPWs9c.jpg" width="260" alt="Four models each play with a pile of sand"></a><br>
+<b><a href="https://x.com/VeknQAQ/status/2129841946474770843">Four models each play with a pile of sand</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs GPT-6.2 Astra, Gemini 4 Neon, MiniMax M4</sub><br>
+<sub><a href="https://x.com/VeknQAQ">@VeknQAQ</a> · 4.3K views · 24 likes · Dec 7</sub><br>
+<sub><a href="https://x.com/VeknQAQ/status/2129841946474770843">Post</a> · <a href="https://video.twimg.com/amplify_video/2129841866690711552/vid/avc1/1920x1200/DbzqA113Fe5oeK87.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/leo114119/status/2129872931543228694"><img src="https://pbs.twimg.com/amplify_video_thumb/2129872838207447040/img/tVPaWoIQ1SS11HLm.jpg" width="260" alt="Wandering Earth space station: Astra vs Gemini 4 Carbon"></a><br>
+<b><a href="https://x.com/leo114119/status/2129872931543228694">Wandering Earth space station: Astra vs Gemini 4 Carbon</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Gemini 4 Carbon</sub><br>
+<sub><a href="https://x.com/leo114119">@leo114119</a> · 4.3K views · 24 likes · Dec 7</sub><br>
+<sub><a href="https://x.com/leo114119/status/2129872931543228694">Post</a> · <a href="https://video.twimg.com/amplify_video/2129872838207447040/vid/avc1/1752x1796/UtAXXIURMPDPIeJp.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/guochen622/status/2129801072869024161"><img src="https://pbs.twimg.com/amplify_video_thumb/2129258939892322304/img/C_dLekPsXAixR2j2.jpg" width="260" alt="Astra against Fable 5.2 on quality and speed"></a><br>
+<b><a href="https://x.com/guochen622/status/2129801072869024161">Astra against Fable 5.2 on quality and speed</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Fable 5.2 · author says: Generated about 4-5x faster than Fable 5.2</sub><br>
+<sub><a href="https://x.com/guochen622">@guochen622</a> · 4.2K views · 15 likes · Dec 7</sub><br>
+<sub><a href="https://x.com/guochen622/status/2129801072869024161">Post</a> · <a href="https://video.twimg.com/amplify_video/2129258939892322304/vid/avc1/1686x1956/t_m6I8A2UX4sOhjK.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/NicolaManzini/status/2131492458253123928"><img src="https://pbs.twimg.com/amplify_video_thumb/2131492433191981056/img/g7XsTI-2MlwWR9fG.jpg" width="260" alt="Eiffel Tower in Three.js: four models compared"></a><br>
+<b><a href="https://x.com/NicolaManzini/status/2131492458253123928">Eiffel Tower in Three.js: four models compared</a></b><br>
+<sub><code>▶ Live demo</code> <code>● Open it</code></sub><br>
+<sub><b>How it was made</b>: Three.js · vs Claude Fable 5.2, Gemini 4 Neon, GPT-6 Astra</sub><br>
+<sub><a href="https://x.com/NicolaManzini">@NicolaManzini</a> · 4.2K views · 12 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/NicolaManzini/status/2131492458253123928">Post</a> · <a href="https://video.twimg.com/amplify_video/2131492433191981056/vid/avc1/720x720/ws8nigDaH3uYI_Za.mp4">▶ Watch (MP4)</a> · <a href="https://threejseval.com/vote"><b>▶ Demo</b></a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/wholemars/status/2132119115330621672"><img src="https://pbs.twimg.com/amplify_video_thumb/2132119051229081600/img/lQvr6Uqg1pvqrPqa.jpg" width="260" alt="The same ad made by two models"></a><br>
+<b><a href="https://x.com/wholemars/status/2132119115330621672">The same ad made by two models</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Fable 5.2 · author says: Both models made the same ad</sub><br>
+<sub><a href="https://x.com/wholemars">@wholemars</a> · 4.1K views · 15 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/wholemars/status/2132119115330621672">Post</a> · <a href="https://video.twimg.com/amplify_video/2132119051229081600/vid/avc1/1920x1080/L8MEKr2ICb0bm0eS.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/RezAIT00/status/2131481465074729418"><img src="https://pbs.twimg.com/amplify_video_thumb/2131480147605794817/img/hzHpIiKYONfg_7IS.jpg" width="260" alt="A side-by-side with Claude Sonnet 5.6"></a><br>
+<b><a href="https://x.com/RezAIT00/status/2131481465074729418">A side-by-side with Claude Sonnet 5.6</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Sonnet 5.6 · author says: Took 30 minutes</sub><br>
+<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · 4K views · 56 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/RezAIT00/status/2131481465074729418">Post</a> · <a href="https://video.twimg.com/amplify_video/2131480147605794817/vid/avc1/1080x1350/9yqgcFw3ZPxZDlGp.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0xRhinoX/status/2130374207041093877"><img src="https://pbs.twimg.com/amplify_video_thumb/2130373591417966592/img/hJlGXAYdWu6gIJSa.jpg" width="260" alt="Sword in the stone, Astra against Opus 5.6"></a><br>
+<b><a href="https://x.com/0xRhinoX/status/2130374207041093877">Sword in the stone, Astra against Opus 5.6</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Opus 5.6</sub><br>
+<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 4K views · 34 likes · Dec 8</sub><br>
+<sub><a href="https://x.com/0xRhinoX/status/2130374207041093877">Post</a> · <a href="https://video.twimg.com/amplify_video/2130373591417966592/vid/avc1/1080x1350/Ku367pMqPoPwPGJv.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0xOrionVega/status/2130744517254840757"><img src="https://pbs.twimg.com/amplify_video_thumb/2130744319212490752/img/5beoSyp8LCRp3RbH.jpg" width="260" alt="A Three.js crystal ball vs Claude Opus 5.6"></a><br>
+<b><a href="https://x.com/0xOrionVega/status/2130744517254840757">A Three.js crystal ball vs Claude Opus 5.6</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Three.js · vs Claude Opus 5.6 · author says: Asked for three.js, no images; No retries</sub><br>
+<sub><a href="https://x.com/0xOrionVega">@0xOrionVega</a> · 4K views · 22 likes · Dec 9</sub><br>
+<sub><a href="https://x.com/0xOrionVega/status/2130744517254840757">Post</a> · <a href="https://video.twimg.com/amplify_video/2130744319212490752/vid/avc1/1080x1348/-0jQhaiaTjzFBuaT.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/xujennyc/status/2131568117210104017"><img src="https://pbs.twimg.com/amplify_video_thumb/2131568085656342528/img/h40ApWAq9pLNyYBR.jpg" width="260" alt="One otter roguelike game, three models compared"></a><br>
+<b><a href="https://x.com/xujennyc/status/2131568117210104017">One otter roguelike game, three models compared</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Devin, Blender, Three.js · vs GPT-6.2 Sol, Claude Fable 5.2 · author says: One-shot, same game across three models; Used Devin bots, a game studio template, Blender, Three.js; Cheapest of the three</sub><br>
+<sub><a href="https://x.com/xujennyc">@xujennyc</a> · 4K views · 48 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/xujennyc/status/2131568117210104017">Post</a> · <a href="https://video.twimg.com/amplify_video/2131568085656342528/vid/avc1/1920x1080/PnOVkOf83JTqOPky.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/N1njaCodex/status/2130385069491548496"><img src="https://pbs.twimg.com/amplify_video_thumb/2130384919318736896/img/clxvcL3_eASd-4b4.jpg" width="260" alt="Carving an ice castle: Astra against Opus 5.6"></a><br>
+<b><a href="https://x.com/N1njaCodex/status/2130385069491548496">Carving an ice castle: Astra against Opus 5.6</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Opus 5.6 · author says: Cost $5.22, took 16 minutes</sub><br>
+<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 3.9K views · 38 likes · Dec 8</sub><br>
+<sub><a href="https://x.com/N1njaCodex/status/2130385069491548496">Post</a> · <a href="https://video.twimg.com/amplify_video/2130384919318736896/vid/avc1/1080x1416/UqERanB91MFk61kg.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/noclipepe/status/2129573576575758528"><img src="https://pbs.twimg.com/amplify_video_thumb/2129571210727993344/img/tQimge58frozoQVL.jpg" width="260" alt="A red-hot ball against nine Christmas objects: two models"></a><br>
+<b><a href="https://x.com/noclipepe/status/2129573576575758528">A red-hot ball against nine Christmas objects: two models</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Three.js · vs Opus 5.6 · author says: Pure three.js code, no assets; Took 37 minutes, cost $7.21</sub><br>
+<sub><a href="https://x.com/noclipepe">@noclipepe</a> · 3.9K views · 50 likes · Dec 6</sub><br>
+<sub><a href="https://x.com/noclipepe/status/2129573576575758528">Post</a> · <a href="https://video.twimg.com/amplify_video/2129571210727993344/vid/avc1/1200x1200/PzaYYfve4waAYNWX.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/itsPolloAI/status/2131596151233073430"><img src="https://pbs.twimg.com/amplify_video_thumb/2131586504527155200/img/0_kS4dBVpEMVFPuV.jpg" width="260" alt="Video editing with Pollo MCP across three models"></a><br>
+<b><a href="https://x.com/itsPolloAI/status/2131596151233073430">Video editing with Pollo MCP across three models</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Pollo MCP · vs Gemini Neon, Claude Opus 5.5 · author says: All edited the same footage with Pollo MCP</sub><br>
+<sub><a href="https://x.com/itsPolloAI">@itsPolloAI</a> · 3.9K views · 34 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/itsPolloAI/status/2131596151233073430">Post</a> · <a href="https://video.twimg.com/amplify_video/2131586504527155200/vid/avc1/1920x1080/RibgoJ9G3fy35m9m.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0xOrionVega/status/2131116492116869203"><img src="https://pbs.twimg.com/amplify_video_thumb/2131116259731263488/img/cXLbmN1Aejje0vuH.jpg" width="260" alt="A flying sleigh from one photo, against Opus 5.6"></a><br>
+<b><a href="https://x.com/0xOrionVega/status/2131116492116869203">A flying sleigh from one photo, against Opus 5.6</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Opus 5.6 · author says: Made from a single photo; No retries</sub><br>
+<sub><a href="https://x.com/0xOrionVega">@0xOrionVega</a> · 3.9K views · 28 likes · Dec 10</sub><br>
+<sub><a href="https://x.com/0xOrionVega/status/2131116492116869203">Post</a> · <a href="https://video.twimg.com/amplify_video/2131116259731263488/vid/avc1/1080x1350/tGzNoKpa8x7YWRsD.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Maxq5xs/status/2129581718898454555"><img src="https://pbs.twimg.com/amplify_video_thumb/2129581617555628033/img/KC1xMWfZvWoUUHH4.jpg" width="260" alt="The pelican test against MiniMax M4"></a><br>
+<b><a href="https://x.com/Maxq5xs/status/2129581718898454555">The pelican test against MiniMax M4</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs MiniMax M4</sub><br>
+<sub><a href="https://x.com/Maxq5xs">@Maxq5xs</a> · 3.8K views · 33 likes · Dec 6</sub><br>
+<sub><a href="https://x.com/Maxq5xs/status/2129581718898454555">Post</a> · <a href="https://video.twimg.com/amplify_video/2129581617555628033/vid/avc1/1920x2160/uiYQroi0aWJD-Tpp.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/0hearl/status/2131652984551420382"><img src="https://pbs.twimg.com/amplify_video_thumb/2131652536985690112/img/5E1Zn2q6SoN-HclG.jpg" width="260" alt="GPT-6.3 Astra vs Fable 5.2 on the same prompt"></a><br>
+<b><a href="https://x.com/0hearl/status/2131652984551420382">GPT-6.3 Astra vs Fable 5.2 on the same prompt</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Fable 5.2 · author says: Same prompt for both models</sub><br>
+<sub><a href="https://x.com/0hearl">@0hearl</a> · 3.7K views · 36 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/0hearl/status/2131652984551420382">Post</a> · <a href="https://video.twimg.com/amplify_video/2131652536985690112/vid/avc1/1080x1350/uVEVM__m4Vp1iusc.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0xtobiet_/status/2131340989289927019"><img src="https://pbs.twimg.com/amplify_video_thumb/2131318476291588097/img/GrP94Dks0ZMrxesC.jpg" width="260" alt="A 51-minute build compared with Sonnet 5.6"></a><br>
+<b><a href="https://x.com/0xtobiet_/status/2131340989289927019">A 51-minute build compared with Sonnet 5.6</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Three.js · vs Sonnet 5.6</sub><br>
+<sub><a href="https://x.com/0xtobiet_">@0xtobiet_</a> · 3.6K views · 154 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/0xtobiet_/status/2131340989289927019">Post</a> · <a href="https://video.twimg.com/amplify_video/2131318476291588097/vid/avc1/1920x1080/Ebbsp-CE1Movo-rw.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/pr0mptcat/status/2131694473990344740"><img src="https://pbs.twimg.com/amplify_video_thumb/2131679345672380416/img/1tcGUFBiQrDIrQIy.jpg" width="260" alt="Astra against Opus 5.6 on cost and time"></a><br>
+<b><a href="https://x.com/pr0mptcat/status/2131694473990344740">Astra against Opus 5.6 on cost and time</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Opus 5.6 · author says: 6.3 Astra: $7.82, 14 minutes; Opus 5.6: $49.63, 37 minutes</sub><br>
+<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 3.6K views · 58 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/pr0mptcat/status/2131694473990344740">Post</a> · <a href="https://video.twimg.com/amplify_video/2131679345672380416/vid/avc1/1440x1796/DX59OPrw_UFmPA7Y.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/NicolaManzini/status/2131507989248905659"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2131507959909769216/pu/img/WMl4AL_-UL0QPCM5.jpg" width="260" alt="Three.js benchmark scenes, first 8 on High"></a><br>
+<b><a href="https://x.com/NicolaManzini/status/2131507989248905659">Three.js benchmark scenes, first 8 on High</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Three.js · author says: Run at the High setting; Three.js scenes for the threejseval benchmark</sub><br>
+<sub><a href="https://x.com/NicolaManzini">@NicolaManzini</a> · 3.6K views · 33 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/NicolaManzini/status/2131507989248905659">Post</a> · <a href="https://video.twimg.com/ext_tw_video/2131507959909769216/pu/vid/avc1/720x720/GzwAXol5ExhCmh8R.mp4?tag=12">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Kairovth/status/2132004053206892579"><img src="https://pbs.twimg.com/amplify_video_thumb/2132003779675369472/img/wqXdCVBDZIE5lk1O.jpg" width="260" alt="A bear's smile and wink, Astra vs Fable 5.2"></a><br>
+<b><a href="https://x.com/Kairovth/status/2132004053206892579">A bear's smile and wink, Astra vs Fable 5.2</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Fable 5.2 · author says: Same prompt for both</sub><br>
+<sub><a href="https://x.com/Kairovth">@Kairovth</a> · 3.5K views · 134 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/Kairovth/status/2132004053206892579">Post</a> · <a href="https://video.twimg.com/amplify_video/2132003779675369472/vid/avc1/1024x1280/-TSTw2Z4QIKzeTh3.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/IryhaCodex/status/2131142618591777056"><img src="https://pbs.twimg.com/amplify_video_thumb/2131140460231942144/img/cPPr6TWFvIoC7WEm.jpg" width="260" alt="Astra against MiniMax M4 at XHigh"></a><br>
+<b><a href="https://x.com/IryhaCodex/status/2131142618591777056">Astra against MiniMax M4 at XHigh</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs MiniMax M4 · author says: XHigh, took 24 minutes, cost $5.67</sub><br>
+<sub><a href="https://x.com/IryhaCodex">@IryhaCodex</a> · 3.5K views · 57 likes · Dec 10</sub><br>
+<sub><a href="https://x.com/IryhaCodex/status/2131142618591777056">Post</a> · <a href="https://video.twimg.com/amplify_video/2131140460231942144/vid/avc1/1280x1440/l0mQdlpJQTXPjFPv.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/UFO2002616/status/2131655095410675899"><img src="https://pbs.twimg.com/amplify_video_thumb/2131654736843878400/img/kebGotbjV6Z7jTqI.jpg" width="260" alt="GPT-6.2 vs 6.3: a silver-armored knight drawn"></a><br>
+<b><a href="https://x.com/UFO2002616/status/2131655095410675899">GPT-6.2 vs 6.3: a silver-armored knight drawn</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs GPT-6.2 Astra · author says: Same prompt for both versions; 6.3 drew a base body, then the armor</sub><br>
+<sub><a href="https://x.com/UFO2002616">@UFO2002616</a> · 3.5K views · 22 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/UFO2002616/status/2131655095410675899">Post</a> · <a href="https://video.twimg.com/amplify_video/2131654736843878400/vid/avc1/1920x1080/92DpbYb_mf_g-9hQ.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Haleeeemahh/status/2131806180083421318"><img src="https://pbs.twimg.com/amplify_video_thumb/2131805258682642432/img/D5t8YiNPws5mXNN8.jpg" width="260" alt="The same prompt on Astra and Opus 5.5"></a><br>
+<b><a href="https://x.com/Haleeeemahh/status/2131806180083421318">The same prompt on Astra and Opus 5.5</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Opus 5.5 · author says: Same prompt on both models; 6.3 Astra: 15 minutes, $2.09; Opus 5.5: 55 minutes, $11.22</sub><br>
+<sub><a href="https://x.com/Haleeeemahh">@Haleeeemahh</a> · 3.4K views · 63 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/Haleeeemahh/status/2131806180083421318">Post</a> · <a href="https://video.twimg.com/amplify_video/2131805258682642432/vid/avc1/1920x2364/6cCHjGZPYu5Ampe3.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Mr_Salio/status/2132116393432588775"><img src="https://pbs.twimg.com/amplify_video_thumb/2132116340626333697/img/TqEnD6huCnKvK5U6.jpg" width="260" alt="A cat photo turned 3D: Astra vs Opus 5.5 and Fable 5.2"></a><br>
+<b><a href="https://x.com/Mr_Salio/status/2132116393432588775">A cat photo turned 3D: Astra vs Opus 5.5 and Fable 5.2</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Opus 5.5, Claude Fable 5.2 · author says: Same cat photo and prompt for each</sub><br>
+<sub><a href="https://x.com/Mr_Salio">@Mr_Salio</a> · 3.4K views · 47 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/Mr_Salio/status/2132116393432588775">Post</a> · <a href="https://video.twimg.com/amplify_video/2132116340626333697/vid/avc1/1084x1080/6PnG6bflynMqzM9D.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Super_Nius/status/2131515573129621746"><img src="https://pbs.twimg.com/amplify_video_thumb/2131515536794329088/img/u8QTtCNcHczOsadc.jpg" width="260" alt="Resin island test: Astra, Opus 5.5, Neon 4"></a><br>
+<b><a href="https://x.com/Super_Nius/status/2131515573129621746">Resin island test: Astra, Opus 5.5, Neon 4</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Opus 5.5, Gemini 4 Neon · author says: Cost about half of what Opus 5.5 cost</sub><br>
+<sub><a href="https://x.com/Super_Nius">@Super_Nius</a> · 3.3K views · 15 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/Super_Nius/status/2131515573129621746">Post</a> · <a href="https://video.twimg.com/amplify_video/2131515536794329088/vid/avc1/1280x720/gH602Y6o7qNm67xr.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/melvynx/status/2131612032504041724"><img src="https://pbs.twimg.com/amplify_video_thumb/2131612011926884353/img/Lco45PuX59zvb0-q.jpg" width="260" alt="A motion design video against Opus 5.5"></a><br>
+<b><a href="https://x.com/melvynx/status/2131612032504041724">A motion design video against Opus 5.5</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Opus 5.5</sub><br>
+<sub><a href="https://x.com/melvynx">@melvynx</a> · 3.2K views · 41 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/melvynx/status/2131612032504041724">Post</a> · <a href="https://video.twimg.com/amplify_video/2131612011926884353/vid/avc1/1920x1080/FN9z_n1yOrNEo_Tt.mp4?tag=16">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/pr0mptcat/status/2131793141242233033"><img src="https://pbs.twimg.com/amplify_video_thumb/2131785851285749760/img/TIbuBiB5tKeYE8xJ.jpg" width="260" alt="A new scene: Astra against Fable 5.2 at high"></a><br>
+<b><a href="https://x.com/pr0mptcat/status/2131793141242233033">A new scene: Astra against Fable 5.2 at high</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Fable 5.2 · author says: Astra: $3.58, 12 minutes, high setting</sub><br>
+<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 3.1K views · 34 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/pr0mptcat/status/2131793141242233033">Post</a> · <a href="https://video.twimg.com/amplify_video/2131785851285749760/vid/avc1/1440x1796/KXKTmhpx6WCjzRZr.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/AnikaCodes/status/2131587788508447078"><img src="https://pbs.twimg.com/amplify_video_thumb/2131587636045459456/img/D8vsfpDdsd5uBt41.jpg" width="260" alt="Near-identical prompts vs Claude Sonnet 5.6"></a><br>
+<b><a href="https://x.com/AnikaCodes/status/2131587788508447078">Near-identical prompts vs Claude Sonnet 5.6</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Sonnet 5.6 · author says: Nearly identical prompts for both</sub><br>
+<sub><a href="https://x.com/AnikaCodes">@AnikaCodes</a> · 3K views · 47 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/AnikaCodes/status/2131587788508447078">Post</a> · <a href="https://video.twimg.com/amplify_video/2131587636045459456/vid/avc1/1920x1080/ovdLH6xRyvpyNDy_.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/sakatayasha/status/2131690697233436925"><img src="https://pbs.twimg.com/amplify_video_thumb/2131690067848826880/img/vSNFW2y8FfZZwQR3.jpg" width="260" alt="The same prompt, Opus 5.5 against Astra"></a><br>
+<b><a href="https://x.com/sakatayasha/status/2131690697233436925">The same prompt, Opus 5.5 against Astra</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Opus 5.5 · author says: Same prompt for both; Astra cost $6.5 and took 1 hr 20 min</sub><br>
+<sub><a href="https://x.com/sakatayasha">@sakatayasha</a> · 3K views · 29 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/sakatayasha/status/2131690697233436925">Post</a> · <a href="https://video.twimg.com/amplify_video/2131690067848826880/vid/avc1/1440x1440/bOedrZrq6IvBuOVl.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/MichaelLee009/status/2131958672716628147"><img src="https://pbs.twimg.com/amplify_video_thumb/2131958234856493057/img/x7SFyUE_ghHDviXo.jpg" width="260" alt="A diving final, Astra on Ultra against Sonnet 5.6"></a><br>
+<b><a href="https://x.com/MichaelLee009/status/2131958672716628147">A diving final, Astra on Ultra against Sonnet 5.6</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Sonnet 5.6 · author says: Astra ran on Ultra</sub><br>
+<sub><a href="https://x.com/MichaelLee009">@MichaelLee009</a> · 2.9K views · 18 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/MichaelLee009/status/2131958672716628147">Post</a> · <a href="https://video.twimg.com/amplify_video/2131958234856493057/vid/avc1/1080x1296/XFTwVME-IIMcinmt.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/sunset_evm/status/2131667155838177715"><img src="https://pbs.twimg.com/amplify_video_thumb/2131667085709258753/img/odFo71CcnppPl62V.jpg" width="260" alt="Astra against Gemini 4 Neon, side by side"></a><br>
+<b><a href="https://x.com/sunset_evm/status/2131667155838177715">Astra against Gemini 4 Neon, side by side</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Gemini 4 Neon</sub><br>
+<sub><a href="https://x.com/sunset_evm">@sunset_evm</a> · 2.9K views · 25 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/sunset_evm/status/2131667155838177715">Post</a> · <a href="https://video.twimg.com/amplify_video/2131667085709258753/vid/avc1/1080x1350/B8w-yMftfWhx5gqu.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0xOrionVega/status/2130285942464520669"><img src="https://pbs.twimg.com/amplify_video_thumb/2130282516850298880/img/yMMk8Lp9x-8xR79A.jpg" width="260" alt="The Parthenon in 432 BC: Astra vs Claude Opus 5.6"></a><br>
+<b><a href="https://x.com/0xOrionVega/status/2130285942464520669">The Parthenon in 432 BC: Astra vs Claude Opus 5.6</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Opus 5.6 · author says: Same reference image and 3D pipeline as Opus</sub><br>
+<sub><a href="https://x.com/0xOrionVega">@0xOrionVega</a> · 2.9K views · 25 likes · Dec 8</sub><br>
+<sub><a href="https://x.com/0xOrionVega/status/2130285942464520669">Post</a> · <a href="https://video.twimg.com/amplify_video/2130282516850298880/vid/avc1/1080x1350/LpgyTA4rtGXZTUcJ.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Stefan_3D_AI/status/2132110868087480529"><img src="https://pbs.twimg.com/amplify_video_thumb/2132109899438096384/img/0Xe-1Yij-KGO6yTp.jpg" width="260" alt="Astra against Fable 5.2 and Gemini 4 Neon in Unity"></a><br>
+<b><a href="https://x.com/Stefan_3D_AI/status/2132110868087480529">Astra against Fable 5.2 and Gemini 4 Neon in Unity</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Unity · vs Claude Fable 5.2, Gemini 4 Neon · author says: 8 tasks across 3D and game dev; Compared visual quality, development time and API cost</sub><br>
+<sub><a href="https://x.com/Stefan_3D_AI">@Stefan_3D_AI</a> · 2.8K views · 53 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/Stefan_3D_AI/status/2132110868087480529">Post</a> · <a href="https://video.twimg.com/amplify_video/2132109899438096384/vid/avc1/2560x1440/Snmr-l0JgowT86Ai.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/athensxbt/status/2131704275696787857"><img src="https://pbs.twimg.com/amplify_video_thumb/2131704208151748608/img/ztqW8QUjXqWvpI5S.jpg" width="260" alt="Santa's sleigh over a city: Astra vs Claude Opus 5.6"></a><br>
+<b><a href="https://x.com/athensxbt/status/2131704275696787857">Santa's sleigh over a city: Astra vs Claude Opus 5.6</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Three.js · vs Claude Opus 5.6 · author says: Same prompt given to both models; Three.js scene, 20 seconds long</sub><br>
+<sub><a href="https://x.com/athensxbt">@athensxbt</a> · 2.8K views · 23 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/athensxbt/status/2131704275696787857">Post</a> · <a href="https://video.twimg.com/amplify_video/2131704208151748608/vid/avc1/1080x1350/qKzftLwckqzxMvoX.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/pr0mptcat/status/2132140273903751641"><img src="https://pbs.twimg.com/amplify_video_thumb/2132139252573949952/img/ZQNSg4k1juqqbzbf.jpg" width="260" alt="A side-by-side run against Claude Opus 5.5"></a><br>
+<b><a href="https://x.com/pr0mptcat/status/2132140273903751641">A side-by-side run against Claude Opus 5.5</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Opus 5.5 · author says: Astra run cost $2.52 and took 14 minutes</sub><br>
+<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 2.7K views · 49 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/pr0mptcat/status/2132140273903751641">Post</a> · <a href="https://video.twimg.com/amplify_video/2132139252573949952/vid/avc1/1440x1796/-C7578uHIeY2K6Ob.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/intheworldofai/status/2131615817028485568"><img src="https://pbs.twimg.com/amplify_video_thumb/2131613577417052160/img/B00Gk4jDL0z9xDvB.jpg" width="260" alt="A Three.js frontend task against Claude Fable 5.2"></a><br>
+<b><a href="https://x.com/intheworldofai/status/2131615817028485568">A Three.js frontend task against Claude Fable 5.2</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Three.js · vs Claude Fable 5.2 · author says: Same prompt for both models; Astra: 9m 25s, $1.64</sub><br>
+<sub><a href="https://x.com/intheworldofai">@intheworldofai</a> · 2.7K views · 49 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/intheworldofai/status/2131615817028485568">Post</a> · <a href="https://video.twimg.com/amplify_video/2131613577417052160/vid/avc1/1920x1080/FMXs2bMwg80qi7vf.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/JamesMalsawm/status/2131939667079532795"><img src="https://pbs.twimg.com/amplify_video_thumb/2131792292860264448/img/OSJKK-6X_uLsVRsL.jpg" width="260" alt="A pirate ship scene, Astra against Claude Fable 5.2"></a><br>
+<b><a href="https://x.com/JamesMalsawm/status/2131939667079532795">A pirate ship scene, Astra against Claude Fable 5.2</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Fable 5.2 · author says: Same pirate boat prompt for both; Astra 35 minutes, Fable 114 minutes; Astra $12.00, Fable $10.00</sub><br>
+<sub><a href="https://x.com/JamesMalsawm">@JamesMalsawm</a> · 2.7K views · 36 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/JamesMalsawm/status/2131939667079532795">Post</a> · <a href="https://video.twimg.com/amplify_video/2131792292860264448/vid/avc1/1920x1080/YLwMsA-tAMUvc4lS.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0chob/status/2130341414584320481"><img src="https://pbs.twimg.com/amplify_video_thumb/2130281503359741952/img/m7uytf3GguQsMSBX.jpg" width="260" alt="The Colosseum built from a single photo"></a><br>
+<b><a href="https://x.com/0chob/status/2130341414584320481">The Colosseum built from a single photo</a></b><br>
+<sub><code>💬 Prompt</code> <code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Opus 5.6 · author says: One prompt, built from a single photo; No second tries · prompt: “build the Colosseum from a single photo, the way Rome did it in 70 AD”</sub><br>
+<sub><a href="https://x.com/0chob">@0chob</a> · 2.7K views · 29 likes · Dec 8</sub><br>
+<sub><a href="https://x.com/0chob/status/2130341414584320481">Post</a> · <a href="https://video.twimg.com/amplify_video/2130281503359741952/vid/avc1/1080x1350/VCUxZ7XbXhVs-bzd.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/zzz_community/status/2132004772001845320"><img src="https://pbs.twimg.com/amplify_video_thumb/2132004195020804096/img/ZjbWlGjEJOFOu-Em.jpg" width="260" alt="2D Physics Sandbox benchmark: agent solutions compared"></a><br>
+<b><a href="https://x.com/zzz_community/status/2132004772001845320">2D Physics Sandbox benchmark: agent solutions compared</a></b><br>
+<sub><code>▶ Live demo</code> <code>● Open it</code></sub><br>
+<sub><b>How it was made</b>: author says: Made for the 2D Physics Sandbox benchmark</sub><br>
+<sub><a href="https://x.com/zzz_community">@zzz_community</a> · 2.7K views · 33 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/zzz_community/status/2132004772001845320">Post</a> · <a href="https://video.twimg.com/amplify_video/2132004195020804096/vid/avc1/2424x1604/cB9X_ffZc75Vc2By.mp4">▶ Watch (MP4)</a> · <a href="https://benchmarks.zzz.link/physics-sandbox-2d/2026-12-13"><b>▶ Demo</b></a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/noclipepe/status/2130420357626556637"><img src="https://pbs.twimg.com/amplify_video_thumb/2130419252679069696/img/ruS6SaMRBy1i0IEg.jpg" width="260" alt="Santa's sleigh pulled by pelicans on bikes: Astra vs Fable 5.2"></a><br>
+<b><a href="https://x.com/noclipepe/status/2130420357626556637">Santa's sleigh pulled by pelicans on bikes: Astra vs Fable 5.2</a></b><br>
+<sub><code>💬 Prompt</code> <code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Fable 5.2 · author says: Took 26 minutes · prompt: “Santa's sleigh, but the reindeer are pelicans on bicycles”</sub><br>
+<sub><a href="https://x.com/noclipepe">@noclipepe</a> · 2.7K views · 23 likes · Dec 8</sub><br>
+<sub><a href="https://x.com/noclipepe/status/2130420357626556637">Post</a> · <a href="https://video.twimg.com/amplify_video/2130419252679069696/vid/avc1/1600x900/iOmxchxOlY6R0Pf3.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Stargridcompass/status/2131509339362042355"><img src="https://pbs.twimg.com/amplify_video_thumb/2131497605599244288/img/eR9TIbmMwaJ2pbiB.jpg" width="260" alt="The pelican on a bicycle, Astra 6.3 against 6.2"></a><br>
+<b><a href="https://x.com/Stargridcompass/status/2131509339362042355">The pelican on a bicycle, Astra 6.3 against 6.2</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs GPT-6.2 Astra, Claude Sonnet 5.6</sub><br>
+<sub><a href="https://x.com/Stargridcompass">@Stargridcompass</a> · 2.7K views · 19 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/Stargridcompass/status/2131509339362042355">Post</a> · <a href="https://video.twimg.com/amplify_video/2131497605599244288/vid/avc1/1920x1080/_6C3Rv9uT3mTNHHR.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Trextxxy/status/2131712682944352614"><img src="https://pbs.twimg.com/amplify_video_thumb/2131507495352901633/img/1qgA3Auhc5SNZiyi.jpg" width="260" alt="The same build on 6.3 and 6.2"></a><br>
+<b><a href="https://x.com/Trextxxy/status/2131712682944352614">The same build on 6.3 and 6.2</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs GPT-6.2 Astra · author says: 6.3 Astra: 16 minutes, $6.55; 6.2 Astra: 33 minutes, $14.75</sub><br>
+<sub><a href="https://x.com/Trextxxy">@Trextxxy</a> · 2.6K views · 132 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/Trextxxy/status/2131712682944352614">Post</a> · <a href="https://video.twimg.com/amplify_video/2131507495352901633/vid/avc1/1440x1620/oHfbYwhrWZWGjmfR.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/RJasonHA/status/2131578467674440082"><img src="https://pbs.twimg.com/amplify_video_thumb/2131578197095718912/img/UcuvR4GMBewVM6wK.jpg" width="260" alt="Astra against Claude Sonnet after a single round"></a><br>
+<b><a href="https://x.com/RJasonHA/status/2131578467674440082">Astra against Claude Sonnet after a single round</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Sonnet · author says: Compared after a single round</sub><br>
+<sub><a href="https://x.com/RJasonHA">@RJasonHA</a> · 2.6K views · 49 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/RJasonHA/status/2131578467674440082">Post</a> · <a href="https://video.twimg.com/amplify_video/2131578197095718912/vid/avc1/1440x1920/C5MDv5inswq_6Jh8.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/DeepStarts/status/2131726997147766919"><img src="https://pbs.twimg.com/amplify_video_thumb/2131726969691938816/img/2vQzXhiJxtPIq3nU.jpg" width="260" alt="A cat built in 3D from one photo, against Opus 5.6"></a><br>
+<b><a href="https://x.com/DeepStarts/status/2131726997147766919">A cat built in 3D from one photo, against Opus 5.6</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Opus 5.6 · author says: Same input: one photo of a real cat</sub><br>
+<sub><a href="https://x.com/DeepStarts">@DeepStarts</a> · 2.6K views · 53 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/DeepStarts/status/2131726997147766919">Post</a> · <a href="https://video.twimg.com/amplify_video/2131726969691938816/vid/avc1/1080x1276/yN1IvaxlMjlV5mp_.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/teddyaisi/status/2131618478054662339"><img src="https://pbs.twimg.com/amplify_video_thumb/2131616754703212544/img/ZZYAencpvDEHlsfY.jpg" width="260" alt="A WebGPU drawbridge at dusk, 6.2 against 6.3"></a><br>
+<b><a href="https://x.com/teddyaisi/status/2131618478054662339">A WebGPU drawbridge at dusk, 6.2 against 6.3</a></b><br>
+<sub><code>💬 Prompt</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Three.js, WebGPU · vs GPT-6.2 Astra · author says: Same prompt for both, xhigh; 6.3 run: $13.73, 46m50s, xhigh · prompt: “Build a procedural Three.js WebGPU drawbridge in the rain at dusk, with exposed gears and a counterweight lifting the steel span”</sub><br>
+<sub><a href="https://x.com/teddyaisi">@teddyaisi</a> · 2.6K views · 37 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/teddyaisi/status/2131618478054662339">Post</a> · <a href="https://video.twimg.com/amplify_video/2131616754703212544/vid/avc1/2160x2430/HlKf9rZH3qv0Fsrl.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Maxq5xs/status/2132109578544599046"><img src="https://pbs.twimg.com/amplify_video_thumb/2132109294070030336/img/CYiV0JgNgLOtcXSO.jpg" width="260" alt="The pelican test at three points in time"></a><br>
+<b><a href="https://x.com/Maxq5xs/status/2132109578544599046">The pelican test at three points in time</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: Same prompt run in gray test, at launch, now</sub><br>
+<sub><a href="https://x.com/Maxq5xs">@Maxq5xs</a> · 2.6K views · 32 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/Maxq5xs/status/2132109578544599046">Post</a> · <a href="https://video.twimg.com/amplify_video/2132109294070030336/vid/avc1/960x1920/A3Jf1A68RC7wbiJa.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/lemomo_ai/status/2131687809484460042"><img src="https://pbs.twimg.com/amplify_video_thumb/2131687546707189760/img/N9-u3R9w2NR2O30_.jpg" width="260" alt="A one-shot video: Astra or Gemini 4 Neon?"></a><br>
+<b><a href="https://x.com/lemomo_ai/status/2131687809484460042">A one-shot video: Astra or Gemini 4 Neon?</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Opus 5.5, Gemini 4 Neon · author says: One-shot, no iteration</sub><br>
+<sub><a href="https://x.com/lemomo_ai">@lemomo_ai</a> · 2.6K views · 18 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/lemomo_ai/status/2131687809484460042">Post</a> · <a href="https://video.twimg.com/amplify_video/2131687546707189760/vid/avc1/1920x1080/ezGtOZtp-6A1ZfI5.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/AhmedAlaa23/status/2131880766435110952"><img src="https://pbs.twimg.com/amplify_video_thumb/2131879987850461184/img/PAre6aXy0qV4dVMB.jpg" width="260" alt="A year of progress: GPT-5.1 against 6.3 Astra"></a><br>
+<b><a href="https://x.com/AhmedAlaa23/status/2131880766435110952">A year of progress: GPT-5.1 against 6.3 Astra</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs GPT-5.1</sub><br>
+<sub><a href="https://x.com/AhmedAlaa23">@AhmedAlaa23</a> · 2.5K views · 28 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/AhmedAlaa23/status/2131880766435110952">Post</a> · <a href="https://video.twimg.com/amplify_video/2131879987850461184/vid/avc1/1080x1080/lDVtZ1DiX7bTMttt.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Super_Nius/status/2131492681906102304"><img src="https://pbs.twimg.com/amplify_video_thumb/2131474979745083392/img/yQEq0rTIze3rH2EM.jpg" width="260" alt="Astra against Fable 5.2 on a game"></a><br>
+<b><a href="https://x.com/Super_Nius/status/2131492681906102304">Astra against Fable 5.2 on a game</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Fable 5.2</sub><br>
+<sub><a href="https://x.com/Super_Nius">@Super_Nius</a> · 2.5K views · 14 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/Super_Nius/status/2131492681906102304">Post</a> · <a href="https://video.twimg.com/amplify_video/2131474979745083392/vid/avc1/1552x1620/v0CDlAhpRovMmNlZ.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Haruk9an/status/2131459691553157585"><img src="https://pbs.twimg.com/amplify_video_thumb/2131458294153633792/img/r3IbPATeT8pa59lJ.jpg" width="260" alt="Astra against Fable 5.2 in a short comparison"></a><br>
+<b><a href="https://x.com/Haruk9an/status/2131459691553157585">Astra against Fable 5.2 in a short comparison</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Fable 5.2</sub><br>
+<sub><a href="https://x.com/Haruk9an">@Haruk9an</a> · 2.5K views · 7 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/Haruk9an/status/2131459691553157585">Post</a> · <a href="https://video.twimg.com/amplify_video/2131458294153633792/vid/avc1/1920x1080/lGrbX4L2gwr9Gjfj.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/venmilxbt/status/2129574470918525401"><img src="https://pbs.twimg.com/amplify_video_thumb/2129571692884152320/img/nyTJfZ4uc61tsrzV.jpg" width="260" alt="A $2 treasure chest versus a pricier one"></a><br>
+<b><a href="https://x.com/venmilxbt/status/2129574470918525401">A $2 treasure chest versus a pricier one</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Opus 5.6 · author says: Cost $2</sub><br>
+<sub><a href="https://x.com/venmilxbt">@venmilxbt</a> · 2.5K views · 8 likes · Dec 6</sub><br>
+<sub><a href="https://x.com/venmilxbt/status/2129574470918525401">Post</a> · <a href="https://video.twimg.com/amplify_video/2129571692884152320/vid/avc1/1080x1216/Vbdo6hFVFzxj7Abg.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/madvortex_/status/2131638176376881457"><img src="https://pbs.twimg.com/amplify_video_thumb/2131630031139143680/img/uyryG-84ilWBtpuD.jpg" width="260" alt="Video editing tested in two creative tools"></a><br>
+<b><a href="https://x.com/madvortex_/status/2131638176376881457">Video editing tested in two creative tools</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: Same model, prompt and footage in both tools</sub><br>
+<sub><a href="https://x.com/madvortex_">@madvortex_</a> · 2.4K views · 39 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/madvortex_/status/2131638176376881457">Post</a> · <a href="https://video.twimg.com/amplify_video/2131630031139143680/vid/avc1/1920x1080/dVTfkdYyl8nuY2nu.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/shmopixbzn/status/2131473695461814564"><img src="https://pbs.twimg.com/amplify_video_thumb/2131473523142983680/img/rKOh3VscMbelLA6R.jpg" width="260" alt="Opus 5.6 vs GPT-6.3 Astra on the same prompt"></a><br>
+<b><a href="https://x.com/shmopixbzn/status/2131473695461814564">Opus 5.6 vs GPT-6.3 Astra on the same prompt</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Opus 5.6 · author says: Run on High effort</sub><br>
+<sub><a href="https://x.com/shmopixbzn">@shmopixbzn</a> · 2.4K views · 25 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/shmopixbzn/status/2131473695461814564">Post</a> · <a href="https://video.twimg.com/amplify_video/2131473523142983680/vid/avc1/1600x1080/X17DdhVhy2dViKOA.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/LucyShen014/status/2132049854348366017"><img src="https://pbs.twimg.com/amplify_video_thumb/2132049666732855296/img/I5x-DUUfhyAHwOe4.jpg" width="260" alt="A side-by-side test against GPT-6 Astra"></a><br>
+<b><a href="https://x.com/LucyShen014/status/2132049854348366017">A side-by-side test against GPT-6 Astra</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs GPT-6 Astra</sub><br>
+<sub><a href="https://x.com/LucyShen014">@LucyShen014</a> · 2.4K views · 31 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/LucyShen014/status/2132049854348366017">Post</a> · <a href="https://video.twimg.com/amplify_video/2132049666732855296/vid/avc1/1280x720/PRA3qwH-VBW--s_5.mp4?tag=14">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/codecloude/status/2131716250891845722"><img src="https://pbs.twimg.com/amplify_video_thumb/2131716059786776576/img/9tR2U6lrYrEq30vV.jpg" width="260" alt="Video editing compared: Astra, GPT-6.2 and Opus 5.5"></a><br>
+<b><a href="https://x.com/codecloude/status/2131716250891845722">Video editing compared: Astra, GPT-6.2 and Opus 5.5</a></b><br>
+<sub><code>▶ Live demo</code> <code>● Open it</code></sub><br>
+<sub><b>How it was made</b>: Motion · vs GPT-6.2, Claude Opus 5.5 · author says: Same raw video, prompt and runtime for all three</sub><br>
+<sub><a href="https://x.com/codecloude">@codecloude</a> · 2.2K views · 33 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/codecloude/status/2131716250891845722">Post</a> · <a href="https://video.twimg.com/amplify_video/2131716059786776576/vid/avc1/1920x1080/xrGulVKBfsjp0qJU.mp4">▶ Watch (MP4)</a> · <a href="https://t.me/+Te_FX2jm5EfcxwEp"><b>▶ Demo</b></a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Haruk9an/status/2131887577078620317"><img src="https://pbs.twimg.com/amplify_video_thumb/2131883708885929984/img/5G9htkn-pcy4qtxL.jpg" width="260" alt="An Astra build set against Claude Opus 5.6"></a><br>
+<b><a href="https://x.com/Haruk9an/status/2131887577078620317">An Astra build set against Claude Opus 5.6</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Opus 5.6 · author says: Astra run: $8, 27 minutes</sub><br>
+<sub><a href="https://x.com/Haruk9an">@Haruk9an</a> · 2.2K views · 14 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/Haruk9an/status/2131887577078620317">Post</a> · <a href="https://video.twimg.com/amplify_video/2131883708885929984/vid/avc1/1368x1900/Z9S75exOz1n3KxhC.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/aipulseda1ly/status/2131482124171559172"><img src="https://pbs.twimg.com/amplify_video_thumb/2131481863231266816/img/XswyRoEur-oqqZnN.jpg" width="260" alt="A New York test against Opus 5.5 and Astra 6.2"></a><br>
+<b><a href="https://x.com/aipulseda1ly/status/2131482124171559172">A New York test against Opus 5.5 and Astra 6.2</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Opus 5.5, GPT-6.2 Astra</sub><br>
+<sub><a href="https://x.com/aipulseda1ly">@aipulseda1ly</a> · 2.2K views · 23 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/aipulseda1ly/status/2131482124171559172">Post</a> · <a href="https://video.twimg.com/amplify_video/2131481863231266816/vid/avc1/1280x1264/2nEJ-m5CmwaBZopX.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/N1njaCodex/status/2131705805665690106"><img src="https://pbs.twimg.com/amplify_video_thumb/2131705174464819200/img/6idHpdUd2fJH61bb.jpg" width="260" alt="A pirate ship: Astra against Opus 5.5"></a><br>
+<b><a href="https://x.com/N1njaCodex/status/2131705805665690106">A pirate ship: Astra against Opus 5.5</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Opus 5.5 · author says: Same prompt for both; Astra took 14 minutes and $5.67</sub><br>
+<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 2.1K views · 33 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/N1njaCodex/status/2131705805665690106">Post</a> · <a href="https://video.twimg.com/amplify_video/2131705174464819200/vid/avc1/1440x1620/y3ZSAKRcnc2r_yPC.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Dav338876/status/2129576239551967612"><img src="https://pbs.twimg.com/amplify_video_thumb/2129534371833188352/img/57SNgPPlafmWDy0j.jpg" width="260" alt="A water and refraction test against GPT-6.2"></a><br>
+<b><a href="https://x.com/Dav338876/status/2129576239551967612">A water and refraction test against GPT-6.2</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs GPT-6.2</sub><br>
+<sub><a href="https://x.com/Dav338876">@Dav338876</a> · 2.1K views · 32 likes · Dec 6</sub><br>
+<sub><a href="https://x.com/Dav338876/status/2129576239551967612">Post</a> · <a href="https://video.twimg.com/amplify_video/2129534371833188352/vid/avc1/2560x1440/gMX8e9WRNep_ew-U.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/kickingkeys/status/2131777521784107124"><img src="https://pbs.twimg.com/amplify_video_thumb/2131775420966285313/img/jpbymXJ60uPGm5jc.jpg" width="260" alt="Three models on the same prompts"></a><br>
+<b><a href="https://x.com/kickingkeys/status/2131777521784107124">Three models on the same prompts</a></b><br>
+<sub><code>▶ Live demo</code> <code>● Open it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Fable 5.2, Gemini 4 Carbon · author says: Same prompts for all three models</sub><br>
+<sub><a href="https://x.com/kickingkeys">@kickingkeys</a> · 2.1K views · 43 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/kickingkeys/status/2131777521784107124">Post</a> · <a href="https://video.twimg.com/amplify_video/2131775420966285313/vid/avc1/1200x1200/1lpxCO5ZdEXzr7yv.mp4">▶ Watch (MP4)</a> · <a href="https://BrushArena.art"><b>▶ Demo</b></a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/noclipepe/status/2131056499271024738"><img src="https://pbs.twimg.com/amplify_video_thumb/2131056397953511424/img/MHLvF9Q-b0rdoUII.jpg" width="260" alt="Santa's sleigh pulled by cycling pelicans, four models"></a><br>
+<b><a href="https://x.com/noclipepe/status/2131056499271024738">Santa's sleigh pulled by cycling pelicans, four models</a></b><br>
+<sub><code>💬 Prompt</code> <code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Qwen4-35B, Gemini 4 Neon, Claude Fable 5.2 · author says: Took 26 minutes 12 seconds · prompt: “Santa's sleigh, but the reindeer are pelicans on bicycles”</sub><br>
+<sub><a href="https://x.com/noclipepe">@noclipepe</a> · 2.1K views · 19 likes · Dec 10</sub><br>
+<sub><a href="https://x.com/noclipepe/status/2131056499271024738">Post</a> · <a href="https://video.twimg.com/amplify_video/2131056397953511424/vid/avc1/1200x1200/OyxgEOIuxVJWPDCf.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/luckeyfaraday/status/2131509497407426881"><img src="https://pbs.twimg.com/amplify_video_thumb/2131509478994456576/img/Q-i3l-CbdjRmblyR.jpg" width="260" alt="Something built from scratch for $1.75"></a><br>
+<b><a href="https://x.com/luckeyfaraday/status/2131509497407426881">Something built from scratch for $1.75</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs GPT-6.2 Astra, Claude Fable 5.2 · author says: Built from scratch in 10 minutes for $1.75</sub><br>
+<sub><a href="https://x.com/luckeyfaraday">@luckeyfaraday</a> · 2K views · 48 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/luckeyfaraday/status/2131509497407426881">Post</a> · <a href="https://video.twimg.com/amplify_video/2131509478994456576/vid/avc1/1080x1080/mE-2QLwwq4yWQhBb.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/marcthecreatorr/status/2131494399662084114"><img src="https://pbs.twimg.com/amplify_video_thumb/2131494346390188032/img/YPvSmRFfpR5H84cF.jpg" width="260" alt="A solarpunk city, Astra against Fable 5.2"></a><br>
+<b><a href="https://x.com/marcthecreatorr/status/2131494399662084114">A solarpunk city, Astra against Fable 5.2</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Fable 5.2 · author says: Took about 13 minutes; API cost $1.5</sub><br>
+<sub><a href="https://x.com/marcthecreatorr">@marcthecreatorr</a> · 2K views · 42 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/marcthecreatorr/status/2131494399662084114">Post</a> · <a href="https://video.twimg.com/amplify_video/2131494346390188032/vid/avc1/1242x1512/TpXtCCLMgLidXQKQ.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/abhinavflac/status/2131933857918394753"><img src="https://pbs.twimg.com/amplify_video_thumb/2131933323958308864/img/s21K85a1exSSeUky.jpg" width="260" alt="Animated pelican SVG: GPT-6.3 Astra vs Fable 5.2"></a><br>
+<b><a href="https://x.com/abhinavflac/status/2131933857918394753">Animated pelican SVG: GPT-6.3 Astra vs Fable 5.2</a></b><br>
+<sub><code>💬 Prompt</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: SVG · vs Claude Fable 5.2 · author says: Both run at Max · prompt: “generate an animated svg of pelican riding a bicycle realistic an detailed as much as you can”</sub><br>
+<sub><a href="https://x.com/abhinavflac">@abhinavflac</a> · 2K views · 41 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/abhinavflac/status/2131933857918394753">Post</a> · <a href="https://video.twimg.com/amplify_video/2131933323958308864/vid/avc1/1080x1216/albhyLh1yFy8DFqA.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/maindrovex/status/2129612401385304323"><img src="https://pbs.twimg.com/amplify_video_thumb/2129612378492776448/img/8ZYzjmeCDHu0a3t4.jpg" width="260" alt="Astra vs Opus 5.6 from one reference"></a><br>
+<b><a href="https://x.com/maindrovex/status/2129612401385304323">Astra vs Opus 5.6 from one reference</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Opus 5.6 · author says: Took 15 minutes and cost $5.38</sub><br>
+<sub><a href="https://x.com/maindrovex">@maindrovex</a> · 2K views · 10 likes · Dec 6</sub><br>
+<sub><a href="https://x.com/maindrovex/status/2129612401385304323">Post</a> · <a href="https://video.twimg.com/amplify_video/2129612378492776448/vid/avc1/1080x1504/ubBC_wv5GX6PGS9m.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/aura_uniiiii/status/2132008562142728257"><img src="https://pbs.twimg.com/amplify_video_thumb/2132008004560252928/img/RRro4f56WSP_q7_m.jpg" width="260" alt="Astra at Max against Opus 5.5"></a><br>
+<b><a href="https://x.com/aura_uniiiii/status/2132008562142728257">Astra at Max against Opus 5.5</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Opus 5.5 · author says: Astra on Max setting; 35 minutes for Astra vs 146 for Opus; Over five times cheaper</sub><br>
+<sub><a href="https://x.com/aura_uniiiii">@aura_uniiiii</a> · 1.9K views · 35 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/aura_uniiiii/status/2132008562142728257">Post</a> · <a href="https://video.twimg.com/amplify_video/2132008004560252928/vid/avc1/1920x2288/M_DLNtPRcz7PgKl3.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/melvynx/status/2131580319577034826"><img src="https://pbs.twimg.com/amplify_video_thumb/2131580298559369217/img/LS6zt0_yFprXINiL.jpg" width="260" alt="A 3D scene made faster and cheaper than with Opus 5.5"></a><br>
+<b><a href="https://x.com/melvynx/status/2131580319577034826">A 3D scene made faster and cheaper than with Opus 5.5</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Opus 5.5 · author says: 4x faster and 6x cheaper than Opus 5.5</sub><br>
+<sub><a href="https://x.com/melvynx">@melvynx</a> · 1.9K views · 16 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/melvynx/status/2131580319577034826">Post</a> · <a href="https://video.twimg.com/amplify_video/2131580298559369217/vid/avc1/1920x1080/9DjhD0ZWq5qy1-Pf.mp4?tag=16">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/alphabatcher/status/2131297944032760256"><img src="https://pbs.twimg.com/amplify_video_thumb/2131102885236690944/img/DqUgQhzIOXbsDwYa.jpg" width="260" alt="A helicopter storm scene: Astra vs Opus 5.6"></a><br>
+<b><a href="https://x.com/alphabatcher/status/2131297944032760256">A helicopter storm scene: Astra vs Opus 5.6</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Three.js · vs Claude Opus 5.6 · author says: Took 60 minutes and $4.20</sub><br>
+<sub><a href="https://x.com/alphabatcher">@alphabatcher</a> · 1.9K views · 9 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/alphabatcher/status/2131297944032760256">Post</a> · <a href="https://video.twimg.com/amplify_video/2131102885236690944/vid/avc1/1920x1080/iOMaSsIuo-ncmnER.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Haruk9an/status/2131711018967478553"><img src="https://pbs.twimg.com/amplify_video_thumb/2131708900709646336/img/CKDRR44N570OqaGn.jpg" width="260" alt="A floating island: Astra vs Claude Fable 5.2"></a><br>
+<b><a href="https://x.com/Haruk9an/status/2131711018967478553">A floating island: Astra vs Claude Fable 5.2</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Fable 5.2 · author says: Same floating-island prompt for both; Astra run cost half as much</sub><br>
+<sub><a href="https://x.com/Haruk9an">@Haruk9an</a> · 1.8K views · 12 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/Haruk9an/status/2131711018967478553">Post</a> · <a href="https://video.twimg.com/amplify_video/2131708900709646336/vid/avc1/1920x1080/4R_QnoY-BI-32YI3.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/guochen622/status/2130429212138050031"><img src="https://pbs.twimg.com/amplify_video_thumb/2130176692933255168/img/6kZrTxG1c7Sn2yeU.jpg" width="260" alt="Three models, one prompt: Astra, Opus 5.6, Gemini 4 Krypton"></a><br>
+<b><a href="https://x.com/guochen622/status/2130429212138050031">Three models, one prompt: Astra, Opus 5.6, Gemini 4 Krypton</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Opus 5.6, Gemini 4 Krypton</sub><br>
+<sub><a href="https://x.com/guochen622">@guochen622</a> · 1.8K views · 10 likes · Dec 8</sub><br>
+<sub><a href="https://x.com/guochen622/status/2130429212138050031">Post</a> · <a href="https://video.twimg.com/amplify_video/2130176692933255168/vid/avc1/1920x2160/z-pFIPtjA01i4Umz.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/_maogeng/status/2131737478881284349"><img src="https://pbs.twimg.com/amplify_video_thumb/2131735757245308928/img/FusQb6TO6gdgPI94.jpg" width="260" alt="Image to Three.js 3D model: Astra vs Gemini 4 Neon"></a><br>
+<b><a href="https://x.com/_maogeng/status/2131737478881284349">Image to Three.js 3D model: Astra vs Gemini 4 Neon</a></b><br>
+<sub><code>💬 Prompt</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Three.js · vs Gemini 4 Neon · author says: Only one instruction given · prompt: “与えられた画像を元にthree.jsで動作する３Dモデルを作って”</sub><br>
+<sub><a href="https://x.com/_maogeng">@_maogeng</a> · 1.7K views · 23 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/_maogeng/status/2131737478881284349">Post</a> · <a href="https://video.twimg.com/amplify_video/2131735757245308928/vid/avc1/480x856/PptaGfsuj5UUVALa.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/masamunecode/status/2129584631917707459"><img src="https://pbs.twimg.com/amplify_video_thumb/2129584497607704576/img/ua-_BG09NRxgn8Vf.jpg" width="260" alt="A Pinocchio reference matched, against Opus 5.6"></a><br>
+<b><a href="https://x.com/masamunecode/status/2129584631917707459">A Pinocchio reference matched, against Opus 5.6</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Opus 5.6 · author says: Same Pinocchio reference and prompt as Opus 5.6; Kept going until it matched the reference</sub><br>
+<sub><a href="https://x.com/masamunecode">@masamunecode</a> · 1.7K views · 14 likes · Dec 6</sub><br>
+<sub><a href="https://x.com/masamunecode/status/2129584631917707459">Post</a> · <a href="https://video.twimg.com/amplify_video/2129584497607704576/vid/avc1/1080x1350/UUFeRlZQPC58VGSA.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/manxlab/status/2131890984325636137"><img src="https://pbs.twimg.com/amplify_video_thumb/2131890434733469696/img/qF8d74WEAjEW4uAE.jpg" width="260" alt="Mechanical details, Astra against Fable 5.2"></a><br>
+<b><a href="https://x.com/manxlab/status/2131890984325636137">Mechanical details, Astra against Fable 5.2</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Fable 5.2 · author says: Identical prompt for both models</sub><br>
+<sub><a href="https://x.com/manxlab">@manxlab</a> · 1.6K views · 36 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/manxlab/status/2131890984325636137">Post</a> · <a href="https://video.twimg.com/amplify_video/2131890434733469696/vid/avc1/1080x1350/S6dMDEAgR_8HUalb.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/infernoxbt/status/2131402298869928068"><img src="https://pbs.twimg.com/amplify_video_thumb/2131402119924072448/img/V3L4F05lD3tZBbqW.jpg" width="260" alt="Astra vs Claude Opus 5.6 from the same reference"></a><br>
+<b><a href="https://x.com/infernoxbt/status/2131402298869928068">Astra vs Claude Opus 5.6 from the same reference</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Opus 5.6 · author says: Took 60 minutes and cost $4.20</sub><br>
+<sub><a href="https://x.com/infernoxbt">@infernoxbt</a> · 1.6K views · 17 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/infernoxbt/status/2131402298869928068">Post</a> · <a href="https://video.twimg.com/amplify_video/2131402119924072448/vid/avc1/1920x1080/BP7FgXTnzzqRApjh.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/leo114119/status/2131533740740342231"><img src="https://pbs.twimg.com/amplify_video_thumb/2131518425537359872/img/ai8GttM60ubZeZH1.jpg" width="260" alt="Monument Valley-style game, 6.3 vs 6.2 Astra"></a><br>
+<b><a href="https://x.com/leo114119/status/2131533740740342231">Monument Valley-style game, 6.3 vs 6.2 Astra</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs GPT-6.2 Astra</sub><br>
+<sub><a href="https://x.com/leo114119">@leo114119</a> · 1.6K views · 17 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/leo114119/status/2131533740740342231">Post</a> · <a href="https://video.twimg.com/amplify_video/2131518425537359872/vid/avc1/1848x834/4jAg8AEUqdF4vWg7.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/UFO2002616/status/2131677425298002130"><img src="https://pbs.twimg.com/amplify_video_thumb/2131674972905144320/img/pbQGKuz91oW6uY6-.jpg" width="260" alt="Mr. Bean scene remake, Astra vs Opus 5.5"></a><br>
+<b><a href="https://x.com/UFO2002616/status/2131677425298002130">Mr. Bean scene remake, Astra vs Opus 5.5</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><a href="https://x.com/UFO2002616">@UFO2002616</a> · 1.6K views · 9 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/UFO2002616/status/2131677425298002130">Post</a> · <a href="https://video.twimg.com/amplify_video/2131674972905144320/vid/avc1/1080x1440/-oLdg2gyApJi_pz9.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/RezAIT00/status/2131961690325430432"><img src="https://pbs.twimg.com/amplify_video_thumb/2131961205442936832/img/akjc2SOaqBkdZnxP.jpg" width="260" alt="China at night, Astra against Fable 5.2"></a><br>
+<b><a href="https://x.com/RezAIT00/status/2131961690325430432">China at night, Astra against Fable 5.2</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Fable 5.2 · author says: Same instruction for both; Fable ran on xhigh</sub><br>
+<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · 1.5K views · 46 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/RezAIT00/status/2131961690325430432">Post</a> · <a href="https://video.twimg.com/amplify_video/2131961205442936832/vid/avc1/1920x960/5Xblq7LXyTe7QbQt.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Xiemaimai610/status/2131507499631325544"><img src="https://pbs.twimg.com/amplify_video_thumb/2131507300926119937/img/RqrZNSANuZx9k30a.jpg" width="260" alt="GPT-6.3 Astra vs 6.2: scene interaction"></a><br>
+<b><a href="https://x.com/Xiemaimai610/status/2131507499631325544">GPT-6.3 Astra vs 6.2: scene interaction</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: SVG · vs GPT-6.2 Astra · author says: Same prompt, fresh context without chat history</sub><br>
+<sub><a href="https://x.com/Xiemaimai610">@Xiemaimai610</a> · 1.5K views · 21 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/Xiemaimai610/status/2131507499631325544">Post</a> · <a href="https://video.twimg.com/amplify_video/2131507300926119937/vid/avc1/1440x1440/mfbOnGz8EZmTgKCg.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/deepit_patil/status/2131695302885458140"><img src="https://pbs.twimg.com/amplify_video_thumb/2131694968112877568/img/5kJSkS34AraADmYx.jpg" width="260" alt="Green-screen video edit: Astra vs Claude Fable 5.2"></a><br>
+<b><a href="https://x.com/deepit_patil/status/2131695302885458140">Green-screen video edit: Astra vs Claude Fable 5.2</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Fable 5.2 · author says: Astra run: $3.20, 4.27M tokens, 15m 51s; Fable run: $19.11, 13.0M tokens, 34m 27s; Green-screen footage edit, no image or video generation</sub><br>
+<sub><a href="https://x.com/deepit_patil">@deepit_patil</a> · 1.4K views · 22 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/deepit_patil/status/2131695302885458140">Post</a> · <a href="https://video.twimg.com/amplify_video/2131694968112877568/vid/avc1/1080x1920/WuDxL8vYAdAp24bY.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/askKlaus/status/2131791221215396000"><img src="https://pbs.twimg.com/amplify_video_thumb/2131790690380079104/img/2Q8sfphC2MPG-sia.jpg" width="260" alt="European canal town: Astra vs Opus 5.5"></a><br>
+<b><a href="https://x.com/askKlaus/status/2131791221215396000">European canal town: Astra vs Opus 5.5</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Opus 5.5 · author says: Astra took 39 minutes, cost $6.52; Opus took 1h32m, cost $23.50; Same prompt, both one-shot</sub><br>
+<sub><a href="https://x.com/askKlaus">@askKlaus</a> · 1.4K views · 22 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/askKlaus/status/2131791221215396000">Post</a> · <a href="https://video.twimg.com/amplify_video/2131790690380079104/vid/avc1/2160x2880/3aai5CUwTfvgrQ0E.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/noclipepe/status/2131678356207014341"><img src="https://pbs.twimg.com/amplify_video_thumb/2131677044807290880/img/3N-iU9dbm667nOrm.jpg" width="260" alt="A scene Astra built and Fable 5.2 copied"></a><br>
+<b><a href="https://x.com/noclipepe/status/2131678356207014341">A scene Astra built and Fable 5.2 copied</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Fable 5.2 · author says: Astra took 32m 54s and $6.20; Fable got the same scene, fully described</sub><br>
+<sub><a href="https://x.com/noclipepe">@noclipepe</a> · 1.4K views · 18 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/noclipepe/status/2131678356207014341">Post</a> · <a href="https://video.twimg.com/amplify_video/2131677044807290880/vid/avc1/1200x1200/ddoWLkQJpB2W7Ss8.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/yohakujpn/status/2132057175883411889"><img src="https://pbs.twimg.com/amplify_video_thumb/2132056781081714688/img/SZ4jLlaIY_AdzK97.jpg" width="260" alt="An odd sand-racing game: Astra vs Sonnet 5.6"></a><br>
+<b><a href="https://x.com/yohakujpn/status/2132057175883411889">An odd sand-racing game: Astra vs Sonnet 5.6</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Sonnet 5.6 · author says: Astra took 14 minutes</sub><br>
+<sub><a href="https://x.com/yohakujpn">@yohakujpn</a> · 1.3K views · 47 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/yohakujpn/status/2132057175883411889">Post</a> · <a href="https://video.twimg.com/amplify_video/2132056781081714688/vid/avc1/1564x1612/_bFAAANSmuyPf8UU.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/insomnia_vip/status/2132057734325453078"><img src="https://pbs.twimg.com/amplify_video_thumb/2132053298223951872/img/JFlFdzDizPndTuFf.jpg" width="260" alt="A motorcycle game trailer by 6.3 and 6.2"></a><br>
+<b><a href="https://x.com/insomnia_vip/status/2132057734325453078">A motorcycle game trailer by 6.3 and 6.2</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs GPT-6.2 Astra · author says: Cost $53.78, took 3h 28m</sub><br>
+<sub><a href="https://x.com/insomnia_vip">@insomnia_vip</a> · 1.3K views · 30 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/insomnia_vip/status/2132057734325453078">Post</a> · <a href="https://video.twimg.com/amplify_video/2132053298223951872/vid/avc1/1440x2560/Q4ASvHIm0TKHqU7G.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/fawnunwrap/status/2131758475613208923"><img src="https://pbs.twimg.com/amplify_video_thumb/2131560486713819136/img/fjaV9Mq_azQF9I6n.jpg" width="260" alt="A PS1-style racing game: Astra vs Claude Fable 5.2"></a><br>
+<b><a href="https://x.com/fawnunwrap/status/2131758475613208923">A PS1-style racing game: Astra vs Claude Fable 5.2</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Fable 5.2 · author says: Same prompt and reference car for both models; Would cost $7.99 at API prices (Fable $51.25)</sub><br>
+<sub><a href="https://x.com/fawnunwrap">@fawnunwrap</a> · 1.3K views · 21 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/fawnunwrap/status/2131758475613208923">Post</a> · <a href="https://video.twimg.com/amplify_video/2131560486713819136/vid/avc1/1920x1080/376y8_s1jPbvmtST.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/anvisha/status/2131595896202613064"><img src="https://pbs.twimg.com/amplify_video_thumb/2131594572081819648/img/FcNgEUv-TbFtdEL-.jpg" width="260" alt="Water and focal blur: Vork against Blender"></a><br>
+<b><a href="https://x.com/anvisha/status/2131595896202613064">Water and focal blur: Vork against Blender</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Vork, Blender · author says: Same clip made with Vork instead of Blender</sub><br>
+<sub><a href="https://x.com/anvisha">@anvisha</a> · 1.3K views · 22 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/anvisha/status/2131595896202613064">Post</a> · <a href="https://video.twimg.com/amplify_video/2131594572081819648/vid/avc1/2520x1080/8Nqg4mTke9oWSd-U.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/23AIart/status/2131945053652459937"><img src="https://pbs.twimg.com/amplify_video_thumb/2131944893333549056/img/3Je3vOmWiGwynuJX.jpg" width="260" alt="A Grok video fixed side by side with Codex"></a><br>
+<b><a href="https://x.com/23AIart/status/2131945053652459937">A Grok video fixed side by side with Codex</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Codex, Seedance · vs Grok · author says: Left Grok original, right revised version; Revised following Eris's method</sub><br>
+<sub><a href="https://x.com/23AIart">@23AIart</a> · 1.2K views · 42 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/23AIart/status/2131945053652459937">Post</a> · <a href="https://video.twimg.com/amplify_video/2131944893333549056/vid/avc1/1920x1080/c25tmrNRMOiHLxlr.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/GargEtisha/status/2131815144091234547"><img src="https://pbs.twimg.com/amplify_video_thumb/2131814218236317696/img/OXKbRRdWRp2fqOsH.jpg" width="260" alt="The same clip edited by two models"></a><br>
+<b><a href="https://x.com/GargEtisha/status/2131815144091234547">The same clip edited by two models</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Opus 5.5 · author says: Same clip and instructions for both models; No video editor used; models made the cuts</sub><br>
+<sub><a href="https://x.com/GargEtisha">@GargEtisha</a> · 1.2K views · 22 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/GargEtisha/status/2131815144091234547">Post</a> · <a href="https://video.twimg.com/amplify_video/2131814218236317696/vid/avc1/1080x1920/Aw1Ei98dG8wRFlEU.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/NavidRad9/status/2131694087585554476"><img src="https://pbs.twimg.com/amplify_video_thumb/2131694026948546560/img/aQLayugwa27Ma-3k.jpg" width="260" alt="Same prompt: Astra 7 minutes, Fable 2h10m"></a><br>
+<b><a href="https://x.com/NavidRad9/status/2131694087585554476">Same prompt: Astra 7 minutes, Fable 2h10m</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Fable · author says: Astra took 7 minutes; Fable 2h 10m</sub><br>
+<sub><a href="https://x.com/NavidRad9">@NavidRad9</a> · 1.2K views · 22 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/NavidRad9/status/2131694087585554476">Post</a> · <a href="https://video.twimg.com/amplify_video/2131694026948546560/vid/avc1/960x720/Ra0CLAg4DxeaNz4N.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Flinzu/status/2129743630818775150"><img src="https://pbs.twimg.com/amplify_video_thumb/2129743458055172096/img/rf9ODfyIjESgcQfT.jpg" width="260" alt="A forest rally stage: Astra vs Opus 5.6"></a><br>
+<b><a href="https://x.com/Flinzu/status/2129743630818775150">A forest rally stage: Astra vs Opus 5.6</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Opus 5.6 · author says: Took 12 minutes</sub><br>
+<sub><a href="https://x.com/Flinzu">@Flinzu</a> · 1.2K views · 14 likes · Dec 7</sub><br>
+<sub><a href="https://x.com/Flinzu/status/2129743630818775150">Post</a> · <a href="https://video.twimg.com/amplify_video/2129743458055172096/vid/avc1/1440x1796/34735FAiRD5nzqTT.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/AKirtesh/status/2131759637762654349"><img src="https://pbs.twimg.com/amplify_video_thumb/2131759614274469890/img/9pTi2jF1WLj8cDFh.jpg" width="260" alt="One car ad brief in Blender, Astra vs Opus 5.5"></a><br>
+<b><a href="https://x.com/AKirtesh/status/2131759637762654349">One car ad brief in Blender, Astra vs Opus 5.5</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Blender · vs Claude Opus 5.5 · author says: Both models got the same brief in Blender</sub><br>
+<sub><a href="https://x.com/AKirtesh">@AKirtesh</a> · 1.1K views · 32 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/AKirtesh/status/2131759637762654349">Post</a> · <a href="https://video.twimg.com/amplify_video/2131759614274469890/vid/avc1/590x676/inIz1TBEIJt52NxV.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Dain0x/status/2130730848345329984"><img src="https://pbs.twimg.com/amplify_video_thumb/2130720856204611584/img/dYTXzESQJzTaxd-k.jpg" width="260" alt="Same prompt in pure Three.js: Astra vs Fable 5.2"></a><br>
+<b><a href="https://x.com/Dain0x/status/2130730848345329984">Same prompt in pure Three.js: Astra vs Fable 5.2</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Three.js · vs Claude Fable 5.2 · author says: Pure Three.js, no assets</sub><br>
+<sub><a href="https://x.com/Dain0x">@Dain0x</a> · 1.1K views · 23 likes · Dec 9</sub><br>
+<sub><a href="https://x.com/Dain0x/status/2130730848345329984">Post</a> · <a href="https://video.twimg.com/amplify_video/2130720856204611584/vid/avc1/1920x1080/N1i9VwGk-1nxWA0K.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/ssailaukan/status/2131504641267667391"><img src="https://pbs.twimg.com/amplify_video_thumb/2131503736900227072/img/SV8UnYmdR7CBMRFO.jpg" width="260" alt="Models plug in a server power cable, in simulation"></a><br>
+<b><a href="https://x.com/ssailaukan/status/2131504641267667391">Models plug in a server power cable, in simulation</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs GPT-6.2 Astra, Claude Fable 5.2 · author says: Took 12.5 minutes; Run as a simulation</sub><br>
+<sub><a href="https://x.com/ssailaukan">@ssailaukan</a> · 1.1K views · 17 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/ssailaukan/status/2131504641267667391">Post</a> · <a href="https://video.twimg.com/amplify_video/2131503736900227072/vid/avc1/1920x1064/qiT-_rc1csQq7HHa.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/eter_inquirer/status/2131924794555990179"><img src="https://pbs.twimg.com/amplify_video_thumb/2131924772359749632/img/LTSGd51Pk0LXxdn1.jpg" width="260" alt="Recreating Interstellar from footage: Astra vs Fable 5.2"></a><br>
+<b><a href="https://x.com/eter_inquirer/status/2131924794555990179">Recreating Interstellar from footage: Astra vs Fable 5.2</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Fable 5.2 · author says: One prompt to both, with original footage</sub><br>
+<sub><a href="https://x.com/eter_inquirer">@eter_inquirer</a> · 1.1K views · 14 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/eter_inquirer/status/2131924794555990179">Post</a> · <a href="https://video.twimg.com/amplify_video/2131924772359749632/vid/avc1/1920x1080/NQfnIm-2623s-9zd.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/0xTanlang/status/2129476268827804130"><img src="https://pbs.twimg.com/amplify_video_thumb/2129475982189015040/img/0KucAF-hZcFdvAQr.jpg" width="260" alt="A shipwreck video: Astra 6.3 vs the author's 6.2 version"></a><br>
+<b><a href="https://x.com/0xTanlang/status/2129476268827804130">A shipwreck video: Astra 6.3 vs the author's 6.2 version</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs GPT-6.2 Astra</sub><br>
+<sub><a href="https://x.com/0xTanlang">@0xTanlang</a> · 1.1K views · 6 likes · Dec 6</sub><br>
+<sub><a href="https://x.com/0xTanlang/status/2129476268827804130">Post</a> · <a href="https://video.twimg.com/amplify_video/2129475982189015040/vid/avc1/1920x1080/-IlwTBpXzL9RO6n_.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/fawnunwrap/status/2131781126452826284"><img src="https://pbs.twimg.com/amplify_video_thumb/2131764385433395200/img/cm-A39OO1crGn0_r.jpg" width="260" alt="Atmospheric breakcore: Astra vs Claude Fable 5.2"></a><br>
+<b><a href="https://x.com/fawnunwrap/status/2131781126452826284">Atmospheric breakcore: Astra vs Claude Fable 5.2</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Fable 5.2 · author says: Both asked for 9 seconds of atmospheric breakcore</sub><br>
+<sub><a href="https://x.com/fawnunwrap">@fawnunwrap</a> · 1K views · 19 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/fawnunwrap/status/2131781126452826284">Post</a> · <a href="https://video.twimg.com/amplify_video/2131764385433395200/vid/avc1/1920x1080/ugT8I7OoS8DYwtQ-.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/benlinbaofu/status/2130623743794000321"><img src="https://pbs.twimg.com/amplify_video_thumb/2130608397062193153/img/JtaRhLk4v0j5AG-3.jpg" width="260" alt="A 10-second clip set against Claude Sonnet 5.6"></a><br>
+<b><a href="https://x.com/benlinbaofu/status/2130623743794000321">A 10-second clip set against Claude Sonnet 5.6</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Sonnet 5.6</sub><br>
+<sub><a href="https://x.com/benlinbaofu">@benlinbaofu</a> · 1K views · 8 likes · Dec 9</sub><br>
+<sub><a href="https://x.com/benlinbaofu/status/2130623743794000321">Post</a> · <a href="https://video.twimg.com/amplify_video/2130608397062193153/vid/avc1/1088x688/DIfhGKLVM6C2k-CH.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Schneizellll/status/2131749782670712873"><img src="https://pbs.twimg.com/amplify_video_thumb/2131748246418857985/img/PFD8IWiwSxUjxDSn.jpg" width="260" alt="GPT-6.3 xHigh against Gemini 4 Neon and Claude Opus"></a><br>
+<b><a href="https://x.com/Schneizellll/status/2131749782670712873">GPT-6.3 xHigh against Gemini 4 Neon and Claude Opus</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Gemini 4 Neon, Claude Opus · author says: xHigh effort</sub><br>
+<sub><a href="https://x.com/Schneizellll">@Schneizellll</a> · 1K views · 14 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/Schneizellll/status/2131749782670712873">Post</a> · <a href="https://video.twimg.com/amplify_video/2131748246418857985/vid/avc1/1080x1920/IaiefdLPLhvi8qZc.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0xRhinoX/status/2131869045238497603"><img src="https://pbs.twimg.com/amplify_video_thumb/2131868086542254081/img/4KEj2cvR64oV1lLM.jpg" width="260" alt="A gummy-bear jelly city: Astra vs Fable 5.2"></a><br>
+<b><a href="https://x.com/0xRhinoX/status/2131869045238497603">A gummy-bear jelly city: Astra vs Fable 5.2</a></b><br>
+<sub><code>💬 Prompt</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Fable 5.2 · author says: Same prompt for both models · prompt: “build a whole jelly city out of gummy bears”</sub><br>
+<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 1K views · 14 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/0xRhinoX/status/2131869045238497603">Post</a> · <a href="https://video.twimg.com/amplify_video/2131868086542254081/vid/avc1/1080x1350/-U3jEQ6RQYplXCW-.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0xnormal_/status/2131525821223579799"><img src="https://pbs.twimg.com/amplify_video_thumb/2131524728321957888/img/djWWKvrnSQz9aOYU.jpg" width="260" alt="Astra vs Opus 5.5, both on Extra High"></a><br>
+<b><a href="https://x.com/0xnormal_/status/2131525821223579799">Astra vs Opus 5.5, both on Extra High</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Opus 5.5 · author says: Both on Extra High, same prompt</sub><br>
+<sub><a href="https://x.com/0xnormal_">@0xnormal_</a> · 1K views · 24 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/0xnormal_/status/2131525821223579799">Post</a> · <a href="https://video.twimg.com/amplify_video/2131524728321957888/vid/avc1/1920x1080/AChSRCCVrSjFZwY5.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/meishengsimon/status/2131630127637278811"><img src="https://pbs.twimg.com/amplify_video_thumb/2131612779668979712/img/XFQpRSeBdHrBOJAt.jpg" width="260" alt="Pelican test, Astra vs Opus 5.5"></a><br>
+<b><a href="https://x.com/meishengsimon/status/2131630127637278811">Pelican test, Astra vs Opus 5.5</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Opus 5.5 · author says: Opus 5.5 was run in Antigravity</sub><br>
+<sub><a href="https://x.com/meishengsimon">@meishengsimon</a> · 996 views · 9 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/meishengsimon/status/2131630127637278811">Post</a> · <a href="https://video.twimg.com/amplify_video/2131612779668979712/vid/avc1/1920x720/sfN3v6MftEFZv8Qd.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/pamelaaaaa1218/status/2132090627357843939"><img src="https://pbs.twimg.com/amplify_video_thumb/2132088675509116929/img/IklOqLk_hF1eVMZw.jpg" width="260" alt="Game promo video: GPT-6.3 Astra vs Claude Opus 5.5"></a><br>
+<b><a href="https://x.com/pamelaaaaa1218/status/2132090627357843939">Game promo video: GPT-6.3 Astra vs Claude Opus 5.5</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Opus 5.5 · author says: Same base files and prompt for both; The prompt was written by Claude</sub><br>
+<sub><a href="https://x.com/pamelaaaaa1218">@pamelaaaaa1218</a> · 963 views · 14 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/pamelaaaaa1218/status/2132090627357843939">Post</a> · <a href="https://video.twimg.com/amplify_video/2132088675509116929/vid/avc1/1920x1080/PhguvzgmLOu4zIPh.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/meishengsimon/status/2131705625960906950"><img src="https://pbs.twimg.com/amplify_video_thumb/2131687238220320768/img/N5YzrUtPGigFkJOB.jpg" width="260" alt="Rainy-night convenience store test: Astra against Opus 5.5"></a><br>
+<b><a href="https://x.com/meishengsimon/status/2131705625960906950">Rainy-night convenience store test: Astra against Opus 5.5</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Opus 5.5 · author says: Prompt from @Jackson77li</sub><br>
+<sub><a href="https://x.com/meishengsimon">@meishengsimon</a> · 956 views · 11 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/meishengsimon/status/2131705625960906950">Post</a> · <a href="https://video.twimg.com/amplify_video/2131687238220320768/vid/avc1/1920x720/8VCaik51etsqdTX1.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/vuaxviet69/status/2131935753634799709"><img src="https://pbs.twimg.com/amplify_video_thumb/2131935507424980992/img/rZbNbC9bCggyWwMU.jpg" width="260" alt="A six-scene Blender story, Opus 5.5 against Astra"></a><br>
+<b><a href="https://x.com/vuaxviet69/status/2131935753634799709">A six-scene Blender story, Opus 5.5 against Astra</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Blender, MCP · vs Claude Opus 5.5 · author says: Astra took 1h11m; Opus took 3h31m; Same prompt, xhigh, no manual fixes</sub><br>
+<sub><a href="https://x.com/vuaxviet69">@vuaxviet69</a> · 955 views · 34 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/vuaxviet69/status/2131935753634799709">Post</a> · <a href="https://video.twimg.com/amplify_video/2131935507424980992/vid/avc1/1920x1080/kgM5A7Uk3nKgh8Ck.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/VibeCreAI/status/2131720776139059664"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2131720611491643392/pu/img/8Op4YJHk2i7pB-64.jpg" width="260" alt="Three pixel-art Gaussian splat dioramas, Astra against Fable 5.2"></a><br>
+<b><a href="https://x.com/VibeCreAI/status/2131720776139059664">Three pixel-art Gaussian splat dioramas, Astra against Fable 5.2</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: ink-studio · vs Claude Fable 5.2 · author says: Same prompt, one shot for each model; Both used the ink-studio tool</sub><br>
+<sub><a href="https://x.com/VibeCreAI">@VibeCreAI</a> · 935 views · 13 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/VibeCreAI/status/2131720776139059664">Post</a> · <a href="https://video.twimg.com/ext_tw_video/2131720611491643392/pu/vid/avc1/1280x720/7Fbh9SP6Q7rYYApo.mp4?tag=12">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/IryhaCodex/status/2131756508102672589"><img src="https://pbs.twimg.com/amplify_video_thumb/2131754586973024256/img/_uQ9FSjdjgH4OU_E.jpg" width="260" alt="A 20-second run compared with GPT-6.2 Astra"></a><br>
+<b><a href="https://x.com/IryhaCodex/status/2131756508102672589">A 20-second run compared with GPT-6.2 Astra</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs GPT-6.2 Astra · author says: Astra took 13 minutes, cost $6.81</sub><br>
+<sub><a href="https://x.com/IryhaCodex">@IryhaCodex</a> · 922 views · 25 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/IryhaCodex/status/2131756508102672589">Post</a> · <a href="https://video.twimg.com/amplify_video/2131754586973024256/vid/avc1/2560x1440/KnX8iJdkN0Bc5m4r.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Aurora0x3f/status/2131704638898577722"><img src="https://pbs.twimg.com/amplify_video_thumb/2131670782220906496/img/uY0_zO9qqpZNiMBL.jpg" width="260" alt="Seaside crossing: Astra 6.3 vs 6.2, both on high"></a><br>
+<b><a href="https://x.com/Aurora0x3f/status/2131704638898577722">Seaside crossing: Astra 6.3 vs 6.2, both on high</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs GPT-6.2 Astra · author says: Same prompt, both on high</sub><br>
+<sub><a href="https://x.com/Aurora0x3f">@Aurora0x3f</a> · 909 views · 18 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/Aurora0x3f/status/2131704638898577722">Post</a> · <a href="https://video.twimg.com/amplify_video/2131670782220906496/vid/avc1/1920x2304/qAywHC223FnTIScy.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/aapakari/status/2131764762438508813"><img src="https://pbs.twimg.com/amplify_video_thumb/2131757865471815680/img/m7MXnuGcJvmvtoH3.jpg" width="260" alt="A 3D water scene: Astra vs Gemini 4 Neon"></a><br>
+<b><a href="https://x.com/aapakari/status/2131764762438508813">A 3D water scene: Astra vs Gemini 4 Neon</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Gemini 4 Neon · author says: One 3D prompt, no external libraries; Astra on high: 6m 55s, $1.04</sub><br>
+<sub><a href="https://x.com/aapakari">@aapakari</a> · 905 views · 26 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/aapakari/status/2131764762438508813">Post</a> · <a href="https://video.twimg.com/amplify_video/2131757865471815680/vid/avc1/1440x810/dWLBXMELpvq72sBY.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Andrei_9527/status/2131599932671025377"><img src="https://pbs.twimg.com/amplify_video_thumb/2131598741610405888/img/6EEq_nlW9SW52jGi.jpg" width="260" alt="SVG fish riding a bicycle: 6.2 vs 6.3 Astra"></a><br>
+<b><a href="https://x.com/Andrei_9527/status/2131599932671025377">SVG fish riding a bicycle: 6.2 vs 6.3 Astra</a></b><br>
+<sub><code>💬 Prompt</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: SVG · vs GPT-6.2 Astra · prompt: “生成html，内容是svg绘制 deepseek 大肥鱼骑自行车2D动画，不用进行测试”</sub><br>
+<sub><a href="https://x.com/Andrei_9527">@Andrei_9527</a> · 904 views · 11 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/Andrei_9527/status/2131599932671025377">Post</a> · <a href="https://video.twimg.com/amplify_video/2131598741610405888/vid/avc1/960x580/cm_zd0IkRQ1bg0Pp.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/prayag_sonar/status/2131616594245898445"><img src="https://pbs.twimg.com/amplify_video_thumb/2131597775842447360/img/1ZY9nBSoz7OQL_gx.jpg" width="260" alt="A one-prompt comparison with other models"></a><br>
+<b><a href="https://x.com/prayag_sonar/status/2131616594245898445">A one-prompt comparison with other models</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: One simple prompt</sub><br>
+<sub><a href="https://x.com/prayag_sonar">@prayag_sonar</a> · 898 views · 12 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/prayag_sonar/status/2131616594245898445">Post</a> · <a href="https://video.twimg.com/amplify_video/2131597775842447360/vid/avc1/1080x1920/MIdEdlRzdbKlNiA9.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/hsprafrique/status/2132029003305504974"><img src="https://pbs.twimg.com/amplify_video_thumb/2131793777425555456/img/IUc6Gea1Sc9eAEIV.jpg" width="260" alt="Making coffee in Three.js, Astra against Gemini 4 Neon"></a><br>
+<b><a href="https://x.com/hsprafrique/status/2132029003305504974">Making coffee in Three.js, Astra against Gemini 4 Neon</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Three.js · vs Gemini 4 Neon · author says: Same prompt for both</sub><br>
+<sub><a href="https://x.com/hsprafrique">@hsprafrique</a> · 846 views · 24 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/hsprafrique/status/2132029003305504974">Post</a> · <a href="https://video.twimg.com/amplify_video/2131793777425555456/vid/avc1/1080x1350/GZDSJrJHIaR0tFmQ.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/diamai_/status/2132036317722652844"><img src="https://pbs.twimg.com/amplify_video_thumb/2132034620237508609/img/aJbQ5GCbQhcInD8k.jpg" width="260" alt="Drawing one horse in 1,473 lines of code"></a><br>
+<b><a href="https://x.com/diamai_/status/2132036317722652844">Drawing one horse in 1,473 lines of code</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Fable 5.2 · author says: Astra wrote 1,473 lines of code; Same task for both models; Worked on the first try</sub><br>
+<sub><a href="https://x.com/diamai_">@diamai_</a> · 830 views · 31 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/diamai_/status/2132036317722652844">Post</a> · <a href="https://video.twimg.com/amplify_video/2132034620237508609/vid/avc1/1080x1350/sgXv0MQ0cGCXEMkF.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Dredd0x/status/2130324953262391608"><img src="https://pbs.twimg.com/amplify_video_thumb/2130324808491843584/img/lTFiG39g6C4ip_ml.jpg" width="260" alt="Third early-access test against Claude Opus 5.6"></a><br>
+<b><a href="https://x.com/Dredd0x/status/2130324953262391608">Third early-access test against Claude Opus 5.6</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Opus 5.6</sub><br>
+<sub><a href="https://x.com/Dredd0x">@Dredd0x</a> · 798 views · 11 likes · Dec 8</sub><br>
+<sub><a href="https://x.com/Dredd0x/status/2130324953262391608">Post</a> · <a href="https://video.twimg.com/amplify_video/2130324808491843584/vid/avc1/1080x1350/baKgowPDItU1QfLC.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Albright_MXM/status/2131682656920232045"><img src="https://pbs.twimg.com/amplify_video_thumb/2131682629703311360/img/wzqma3dN9b7iB1TV.jpg" width="260" alt="Motion design videos, Astra against Opus 5.5"></a><br>
+<b><a href="https://x.com/Albright_MXM/status/2131682656920232045">Motion design videos, Astra against Opus 5.5</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Opus 5.5 · author says: Same prompt for both</sub><br>
+<sub><a href="https://x.com/Albright_MXM">@Albright_MXM</a> · 794 views · 16 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/Albright_MXM/status/2131682656920232045">Post</a> · <a href="https://video.twimg.com/amplify_video/2131682629703311360/vid/avc1/1280x720/TpoIbbicKn1x8Wmc.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/meishengsimon/status/2131690538395123882"><img src="https://pbs.twimg.com/amplify_video_thumb/2131688740355813376/img/ZVqk7VIyaO-EGkZl.jpg" width="260" alt="Sky city: Astra vs Opus 5.5"></a><br>
+<b><a href="https://x.com/meishengsimon/status/2131690538395123882">Sky city: Astra vs Opus 5.5</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Opus 5.5</sub><br>
+<sub><a href="https://x.com/meishengsimon">@meishengsimon</a> · 767 views · 7 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/meishengsimon/status/2131690538395123882">Post</a> · <a href="https://video.twimg.com/amplify_video/2131688740355813376/vid/avc1/1920x720/DsK4zVWKvCrjUiBX.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/BadCatCoder/status/2131762699767808409"><img src="https://pbs.twimg.com/amplify_video_thumb/2131762631581093888/img/Nj-MTGAUJt0BhGJl.jpg" width="260" alt="Voxel tasks, Astra against MiniMax M4"></a><br>
+<b><a href="https://x.com/BadCatCoder/status/2131762699767808409">Voxel tasks, Astra against MiniMax M4</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs MiniMax M4 · author says: Astra: 3 minutes, $1.63</sub><br>
+<sub><a href="https://x.com/BadCatCoder">@BadCatCoder</a> · 700 views · 14 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/BadCatCoder/status/2131762699767808409">Post</a> · <a href="https://video.twimg.com/amplify_video/2131762631581093888/vid/avc1/1280x1440/m9tpKt2ECsCF93XS.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/CATCHAINJI/status/2131502600528781455"><img src="https://pbs.twimg.com/amplify_video_thumb/2131502564751331328/img/AwiOl3OJPQyV12Vn.jpg" width="260" alt="Astra vs Opus 5.5 from a reference video"></a><br>
+<b><a href="https://x.com/CATCHAINJI/status/2131502600528781455">Astra vs Opus 5.5 from a reference video</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Opus 5.5</sub><br>
+<sub><a href="https://x.com/CATCHAINJI">@CATCHAINJI</a> · 699 views · 11 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/CATCHAINJI/status/2131502600528781455">Post</a> · <a href="https://video.twimg.com/amplify_video/2131502564751331328/vid/avc1/1080x1920/QufHLpW3z8gIvQN8.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Jessie19_0509/status/2130952217616388136"><img src="https://pbs.twimg.com/amplify_video_thumb/2130948110704934912/img/zu0OkvUT5NOSnrR6.jpg" width="260" alt="An alien leaving a spaceship: Astra vs Krypton"></a><br>
+<b><a href="https://x.com/Jessie19_0509/status/2130952217616388136">An alien leaving a spaceship: Astra vs Krypton</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Gemini 4 Krypton · author says: Used a prompt another creator shared</sub><br>
+<sub><a href="https://x.com/Jessie19_0509">@Jessie19_0509</a> · 692 views · 9 likes · Dec 10</sub><br>
+<sub><a href="https://x.com/Jessie19_0509/status/2130952217616388136">Post</a> · <a href="https://video.twimg.com/amplify_video/2130948110704934912/vid/avc1/1920x1080/q8ZuU8pdMtor1mR_.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/simworld_ai/status/2131915818296578093"><img src="https://pbs.twimg.com/amplify_video_thumb/2131915452184223744/img/EVbtq5cjEChOUs6_.jpg" width="260" alt="Astra tops the Code4Scene leaderboard"></a><br>
+<b><a href="https://x.com/simworld_ai/status/2131915818296578093">Astra tops the Code4Scene leaderboard</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><a href="https://x.com/simworld_ai">@simworld_ai</a> · 674 views · 9 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/simworld_ai/status/2131915818296578093">Post</a> · <a href="https://video.twimg.com/amplify_video/2131915452184223744/vid/avc1/1920x1080/fjS6BsTqV2xOqwsK.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/sorennxbt/status/2131320791727825177"><img src="https://pbs.twimg.com/amplify_video_thumb/2131320653554823168/img/lPAjt5x95H2mvP7p.jpg" width="260" alt="Astra vs Opus 5.6 on a historic monument"></a><br>
+<b><a href="https://x.com/sorennxbt/status/2131320791727825177">Astra vs Opus 5.6 on a historic monument</a></b><br>
+<sub><code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Opus 5.6 · author says: Same task for both models</sub><br>
+<sub><a href="https://x.com/sorennxbt">@sorennxbt</a> · 660 views · 12 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/sorennxbt/status/2131320791727825177">Post</a> · <a href="https://video.twimg.com/amplify_video/2131320653554823168/vid/avc1/1080x1350/qtHuTYGjYf_zy7yq.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/tecstoic/status/2131597187935309997"><img src="https://pbs.twimg.com/amplify_video_thumb/2131595984992079872/img/dWeaJoPK9nyJPDyl.jpg" width="260" alt="Each model imagines its own body and powers"></a><br>
+<b><a href="https://x.com/tecstoic/status/2131597187935309997">Each model imagines its own body and powers</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Opus 5.5 · author says: Same prompt, one shot each</sub><br>
+<sub><a href="https://x.com/tecstoic">@tecstoic</a> · 651 views · 11 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/tecstoic/status/2131597187935309997">Post</a> · <a href="https://video.twimg.com/amplify_video/2131595984992079872/vid/avc1/1080x1350/3ge2_6po44LJC0Uj.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/shmopixbzn/status/2132134013490114680"><img src="https://pbs.twimg.com/amplify_video_thumb/2132129413001003008/img/35Wl7JAE3ZhrInJ7.jpg" width="260" alt="A night street race: Astra vs Claude Opus 5.6"></a><br>
+<b><a href="https://x.com/shmopixbzn/status/2132134013490114680">A night street race: Astra vs Claude Opus 5.6</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Opus 5.6 · author says: Same cameras and drift lines for both; Astra: 21 minutes, $8.23</sub><br>
+<sub><a href="https://x.com/shmopixbzn">@shmopixbzn</a> · 648 views · 15 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/shmopixbzn/status/2132134013490114680">Post</a> · <a href="https://video.twimg.com/amplify_video/2132129413001003008/vid/avc1/1080x1452/lZ73K3kmEZtBiwAB.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/SidharthVijay_/status/2131586399979917536"><img src="https://pbs.twimg.com/amplify_video_thumb/2131586356703035392/img/pMOKobl-CxIrjH9_.jpg" width="260" alt="GPT-6.3 Astra vs GPT-6.2 Astra on speed and cost"></a><br>
+<b><a href="https://x.com/SidharthVijay_/status/2131586399979917536">GPT-6.3 Astra vs GPT-6.2 Astra on speed and cost</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs GPT-6.2 Astra · author says: Took 16 minutes and cost $6.55</sub><br>
+<sub><a href="https://x.com/SidharthVijay_">@SidharthVijay_</a> · 645 views · 15 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/SidharthVijay_/status/2131586399979917536">Post</a> · <a href="https://video.twimg.com/amplify_video/2131586356703035392/vid/avc1/720x810/ITTaa2hlElupmoW0.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/BadCatCoder/status/2131486190092067236"><img src="https://pbs.twimg.com/amplify_video_thumb/2131486019706900480/img/cb7a1KLgu6CVGlDE.jpg" width="260" alt="Jelly orange slice: GPT-6.3 Astra vs 6.2 on time and cost"></a><br>
+<b><a href="https://x.com/BadCatCoder/status/2131486190092067236">Jelly orange slice: GPT-6.3 Astra vs 6.2 on time and cost</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs GPT-6.2 Astra · author says: Took 13 minutes and cost $4.75</sub><br>
+<sub><a href="https://x.com/BadCatCoder">@BadCatCoder</a> · 581 views · 14 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/BadCatCoder/status/2131486190092067236">Post</a> · <a href="https://video.twimg.com/amplify_video/2131486019706900480/vid/avc1/1280x1620/VHGUiMpd00F9kUcZ.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/digmygem_cn/status/2131617541982417079"><img src="https://pbs.twimg.com/amplify_video_thumb/2131610035717300225/img/pKGbUO00kTNq5-Ym.jpg" width="260" alt="Astra tops a website-building contest"></a><br>
+<b><a href="https://x.com/digmygem_cn/status/2131617541982417079">Astra tops a website-building contest</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><a href="https://x.com/digmygem_cn">@digmygem_cn</a> · 547 views · 11 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/digmygem_cn/status/2131617541982417079">Post</a> · <a href="https://video.twimg.com/amplify_video/2131610035717300225/vid/avc1/1080x1350/u482eMSyUR6ZKS92.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/hodlevd/status/2131831032920113660"><img src="https://pbs.twimg.com/amplify_video_thumb/2131830254847066112/img/ft5Im1AuKiu_O-ja.jpg" width="260" alt="A launch-day post comparing bots with the same prompts"></a><br>
+<b><a href="https://x.com/hodlevd/status/2131831032920113660">A launch-day post comparing bots with the same prompts</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Grok · author says: Same 7 prompts and $100 for each bot</sub><br>
+<sub><a href="https://x.com/hodlevd">@hodlevd</a> · 546 views · 25 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/hodlevd/status/2131831032920113660">Post</a> · <a href="https://video.twimg.com/amplify_video/2131830254847066112/vid/avc1/1440x1800/de1UqI9MPYKc0j0n.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/lateascent/status/2131801647416279482"><img src="https://pbs.twimg.com/amplify_video_thumb/2131801373721104384/img/HJxXdShBwX6UjM65.jpg" width="260" alt="Astra and Fable 5.2 on one Three.js prompt"></a><br>
+<b><a href="https://x.com/lateascent/status/2131801647416279482">Astra and Fable 5.2 on one Three.js prompt</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Three.js · vs Claude Fable 5.2 · author says: Astra: 17 minutes, 472 lines; Fable: 36 minutes, 668 lines; Same prompt, one try each, no fixes</sub><br>
+<sub><a href="https://x.com/lateascent">@lateascent</a> · 540 views · 18 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/lateascent/status/2131801647416279482">Post</a> · <a href="https://video.twimg.com/amplify_video/2131801373721104384/vid/avc1/1920x1080/n2NtsKMJgvdaqVZp.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/FerdyFennec/status/2131726006792880226"><img src="https://pbs.twimg.com/amplify_video_thumb/2131637257731985408/img/AtfJyfWeW85dH8S6.jpg" width="260" alt="Crab Bench across reasoning levels"></a><br>
+<b><a href="https://x.com/FerdyFennec/status/2131726006792880226">Crab Bench across reasoning levels</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: Solo runs at reasoning Low to Max; Also two AIs co-building at same level</sub><br>
+<sub><a href="https://x.com/FerdyFennec">@FerdyFennec</a> · 540 views · 14 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/FerdyFennec/status/2131726006792880226">Post</a> · <a href="https://video.twimg.com/amplify_video/2131637257731985408/vid/avc1/1920x1080/7xemGcJdkEqPsjOn.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Densitylucky/status/2132020808440832345"><img src="https://pbs.twimg.com/amplify_video_thumb/2131933820328738817/img/n543BNQa6PFFFHuI.jpg" width="260" alt="The Astra 6.3 arena round against Gemini 4 models"></a><br>
+<b><a href="https://x.com/Densitylucky/status/2132020808440832345">The Astra 6.3 arena round against Gemini 4 models</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: C++ · vs Gemini 4 Carbon, Gemini 4 Neon</sub><br>
+<sub><a href="https://x.com/Densitylucky">@Densitylucky</a> · 538 views · 12 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/Densitylucky/status/2132020808440832345">Post</a> · <a href="https://video.twimg.com/amplify_video/2131933820328738817/vid/avc1/1920x1080/MrEAUt1c-AYl-XH6.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/athensxbt/status/2132106393951846475"><img src="https://pbs.twimg.com/amplify_video_thumb/2132106288167333889/img/FE_Q2WSQcCmEIamZ.jpg" width="260" alt="Snowboarder vs avalanche: Astra vs Opus 5.6"></a><br>
+<b><a href="https://x.com/athensxbt/status/2132106393951846475">Snowboarder vs avalanche: Astra vs Opus 5.6</a></b><br>
+<sub><code>💬 Prompt</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Three.js · vs Claude Opus 5.6 · author says: Same prompt for both models · prompt: “a snowboarder drops out of a helicopter and outruns an avalanche into a village at night. three.js, 16 seconds”</sub><br>
+<sub><a href="https://x.com/athensxbt">@athensxbt</a> · 488 views · 9 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/athensxbt/status/2132106393951846475">Post</a> · <a href="https://video.twimg.com/amplify_video/2132106288167333889/vid/avc1/1080x1350/cdGQutQMYhv3CRru.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/GeekyDamian/status/2131704775536255023"><img src="https://pbs.twimg.com/amplify_video_thumb/2131704755378413568/img/YFZ3N073tUZoFbme.jpg" width="260" alt="The same prompt, run with GPT-6.3 Astra"></a><br>
+<b><a href="https://x.com/GeekyDamian/status/2131704775536255023">The same prompt, run with GPT-6.3 Astra</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: Same prompt as before</sub><br>
+<sub><a href="https://x.com/GeekyDamian">@GeekyDamian</a> · 473 views · 19 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/GeekyDamian/status/2131704775536255023">Post</a> · <a href="https://video.twimg.com/amplify_video/2131704755378413568/vid/avc1/1280x720/1XXgqBlZqQ7kn2ec.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/athensxbt/status/2130742302758891809"><img src="https://pbs.twimg.com/amplify_video_thumb/2130741865905377280/img/nP3Q_TFH1PWpytJG.jpg" width="260" alt="Sculpt a photo in 3D: Astra, Opus 5.6, Neon 4"></a><br>
+<b><a href="https://x.com/athensxbt/status/2130742302758891809">Sculpt a photo in 3D: Astra, Opus 5.6, Neon 4</a></b><br>
+<sub><code>💬 Prompt</code> <code>Early access, posted before launch</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Opus 5.6, Neon 4 · author says: Took 58 minutes, cost $4.60; One photo and a plain prompt · prompt: “sculpt this in 3D”</sub><br>
+<sub><a href="https://x.com/athensxbt">@athensxbt</a> · 442 views · 10 likes · Dec 9</sub><br>
+<sub><a href="https://x.com/athensxbt/status/2130742302758891809">Post</a> · <a href="https://video.twimg.com/amplify_video/2130741865905377280/vid/avc1/1080x1350/fEKnhJ1_L1apdwsi.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/GEneX4everY/status/2132045360923283768"><img src="https://pbs.twimg.com/amplify_video_thumb/2132028387514531840/img/NYWl_tkQWkqq1zUu.jpg" width="260" alt="Pelican on a bicycle SVG across six models"></a><br>
+<b><a href="https://x.com/GEneX4everY/status/2132045360923283768">Pelican on a bicycle SVG across six models</a></b><br>
+<sub><code>💬 Prompt</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: SVG · vs Fable 5.2, Neon 4, DeepSeek 4.1 flash, DeepSeek V4 pro · prompt: “Generate an SVG of a pelican riding a bicycle”</sub><br>
+<sub><a href="https://x.com/GEneX4everY">@GEneX4everY</a> · 436 views · 10 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/GEneX4everY/status/2132045360923283768">Post</a> · <a href="https://video.twimg.com/amplify_video/2132028387514531840/vid/avc1/1280x800/YYUkYKSHnDCJytlC.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/cryptowithORO/status/2131641238269112813"><img src="https://pbs.twimg.com/amplify_video_thumb/2131641198469324800/img/gL1OFkBLXB5uw0Vt.jpg" width="260" alt="Same prompt: Astra 7 minutes, Fable 2h 10m"></a><br>
+<b><a href="https://x.com/cryptowithORO/status/2131641238269112813">Same prompt: Astra 7 minutes, Fable 2h 10m</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: vs Claude Fable · author says: Astra took 7 minutes; Fable took 2h 10m; Same prompt for both</sub><br>
+<sub><a href="https://x.com/cryptowithORO">@cryptowithORO</a> · 400 views · 11 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/cryptowithORO/status/2131641238269112813">Post</a> · <a href="https://video.twimg.com/amplify_video/2131641198469324800/vid/avc1/1566x1178/bwjR_e3-h5u47GTO.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/m1lad_az/status/2131666602038853634"><img src="https://pbs.twimg.com/amplify_video_thumb/2131666578441666560/img/gxddDyTsHWL_OXBu.jpg" width="260" alt="Who directs better: Astra vs Opus 5.5"></a><br>
+<b><a href="https://x.com/m1lad_az/status/2131666602038853634">Who directs better: Astra vs Opus 5.5</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Blender · vs Claude Opus 5.5 · author says: Same brief, Blender and video model for both; Both scripts worked on the first try</sub><br>
+<sub><a href="https://x.com/m1lad_az">@m1lad_az</a> · 304 views · 15 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/m1lad_az/status/2131666602038853634">Post</a> · <a href="https://video.twimg.com/amplify_video/2131666578441666560/vid/avc1/720x1280/KTb75_Dk150H1_UM.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/FerdyFennec/status/2132057692382367876"><img src="https://pbs.twimg.com/amplify_video_thumb/2131880421885632514/img/lHRyY4-PlEBPpuI5.jpg" width="260" alt="Mouse Bench: eight ways to build a gear mouse"></a><br>
+<b><a href="https://x.com/FerdyFennec/status/2132057692382367876">Mouse Bench: eight ways to build a gear mouse</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: Eight runs: xHigh and Max, solo or 1–3 sub-agents</sub><br>
+<sub><a href="https://x.com/FerdyFennec">@FerdyFennec</a> · 291 views · 17 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/FerdyFennec/status/2132057692382367876">Post</a> · <a href="https://video.twimg.com/amplify_video/2131880421885632514/vid/avc1/1920x1080/Uea6lyKGxEL5Ua74.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+</table>

@@ -1,0 +1,157 @@
+# ⚙️ Code engineering & algorithms
+
+18 works, most viewed first. [Back to the full list](../README.md)
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/0x00B1/status/2131492760255369600"><img src="https://pbs.twimg.com/amplify_video_thumb/2131492364266934272/img/-S3Tl_9X2rtIkWKh.jpg" width="260" alt="A 64 KiB demo in ARM assembly"></a><br>
+<b><a href="https://x.com/0x00B1/status/2131492760255369600">A 64 KiB demo in ARM assembly</a></b><br>
+<sub><code>📖 Recipe</code> <code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: ARM assembly · author says: “The first model that writes better assembly than me”; Written in one go (“one-shot”)</sub><br>
+<sub><a href="https://x.com/0x00B1">@0x00B1</a> · 617K views · 8.9K likes · Dec 11</sub><br>
+<sub><a href="https://x.com/0x00B1/status/2131492760255369600">Post</a> · <a href="https://video.twimg.com/amplify_video/2131492364266934272/vid/avc1/1280x720/tWWuEd9G7dle1fpm.mp4">▶ Watch (MP4)</a> · <a href="https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/skills/gpt-6-3-astra-cases/recipes/arm-assembly-64k-demo.md">📖 Recipe</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/petergostev/status/2131487507871322476"><img src="https://pbs.twimg.com/amplify_video_thumb/2131487348881809411/img/M7SSjOCf_Bk0um6c.jpg" width="260" alt="Craig Federighi rendered in C++"></a><br>
+<b><a href="https://x.com/petergostev/status/2131487507871322476">Craig Federighi rendered in C++</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: C++ · author says: Made in C++, 100% in code</sub><br>
+<sub><a href="https://x.com/petergostev">@petergostev</a> · 550K views · 4.9K likes · Dec 11</sub><br>
+<sub><a href="https://x.com/petergostev/status/2131487507871322476">Post</a> · <a href="https://video.twimg.com/amplify_video/2131487348881809411/vid/avc1/1920x2400/OR9oxrlgjmbt3ssF.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/goodside/status/2132004419512549836"><img src="https://pbs.twimg.com/amplify_video_thumb/2132003113934499840/img/CJf0Jx0ol3WUkwiV.jpg" width="260" alt="A 16 KiB executable written byte by byte"></a><br>
+<b><a href="https://x.com/goodside/status/2132004419512549836">A 16 KiB executable written byte by byte</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: 16 KiB executable written byte by byte, no compiler</sub><br>
+<sub><a href="https://x.com/goodside">@goodside</a> · 299K views · 2.5K likes · Dec 13</sub><br>
+<sub><a href="https://x.com/goodside/status/2132004419512549836">Post</a> · <a href="https://video.twimg.com/amplify_video/2132003113934499840/vid/avc1/1280x720/cFuocDs2i0LmZjVv.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Kellyv_ai/status/2131740127005483303"><img src="https://pbs.twimg.com/amplify_video_thumb/2131739181332512768/img/1fO1mldOON2hz9M4.jpg" width="260" alt="A dense multilayer PCB with BGA, designed in about a day"></a><br>
+<b><a href="https://x.com/Kellyv_ai/status/2131740127005483303">A dense multilayer PCB with BGA, designed in about a day</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: Took almost one day with GPT-6.3; 564 footprints, 9,627 trace segments, 1,450 vias</sub><br>
+<sub><a href="https://x.com/Kellyv_ai">@Kellyv_ai</a> · 195K views · 2.5K likes · Dec 12</sub><br>
+<sub><a href="https://x.com/Kellyv_ai/status/2131740127005483303">Post</a> · <a href="https://video.twimg.com/amplify_video/2131739181332512768/vid/avc1/1920x1080/c_Ei5ydjWqLjEPi2.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/morbianai/status/2131815692152316118"><img src="https://pbs.twimg.com/amplify_video_thumb/2131815458059792384/img/RPehQ19vyRbo35Nb.jpg" width="260" alt="A renderer rewritten for DirectX 9.0c from cmd.exe"></a><br>
+<b><a href="https://x.com/morbianai/status/2131815692152316118">A renderer rewritten for DirectX 9.0c from cmd.exe</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><a href="https://x.com/morbianai">@morbianai</a> · 116K views · 1.8K likes · Dec 12</sub><br>
+<sub><a href="https://x.com/morbianai/status/2131815692152316118">Post</a> · <a href="https://video.twimg.com/amplify_video/2131815458059792384/vid/avc1/1440x1080/i7qIEYh8_gTlVqqr.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Stefan_3D_AI/status/2132073866931712415"><img src="https://pbs.twimg.com/amplify_video_thumb/2132073420552851457/img/TGnqq7Ue6JL5B71b.jpg" width="260" alt="A Unity plugin turning one photo into foliage"></a><br>
+<b><a href="https://x.com/Stefan_3D_AI/status/2132073866931712415">A Unity plugin turning one photo into foliage</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: Hermes Agent, Unity, Comfy Router, Nano Banana 3, Meshy · author says: Astra in Hermes Agent built the plugin; Plant images and textures from Nano Banana 3; About $0.15 per flower</sub><br>
+<sub><a href="https://x.com/Stefan_3D_AI">@Stefan_3D_AI</a> · 42.2K views · 590 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/Stefan_3D_AI/status/2132073866931712415">Post</a> · <a href="https://video.twimg.com/amplify_video/2132073420552851457/vid/avc1/1920x1080/FuAO3t44kyMQtZYU.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/nickbaumann_/status/2131796222448894131"><img src="https://pbs.twimg.com/amplify_video_thumb/2131482463734030336/img/TQ9K33Ak_Jmnky9W.jpg" width="260" alt="Training a 3v3 soccer player model from scratch"></a><br>
+<b><a href="https://x.com/nickbaumann_/status/2131796222448894131">Training a 3v3 soccer player model from scratch</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: Each round, 24 model versions played the same 12 games; Trained a next-goal predictor on 18,000 games</sub><br>
+<sub><a href="https://x.com/nickbaumann_">@nickbaumann_</a> · 24.3K views · 159 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/nickbaumann_/status/2131796222448894131">Post</a> · <a href="https://video.twimg.com/amplify_video/2131482463734030336/vid/avc1/1600x900/_jXmFDf8cJy6BWAv.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Rufuszone/status/2131537833487643107"><img src="https://pbs.twimg.com/amplify_video_thumb/2131537729569628160/img/cHkpA9aDUEJRrbo1.jpg" width="260" alt="A finite element analysis test"></a><br>
+<b><a href="https://x.com/Rufuszone/status/2131537833487643107">A finite element analysis test</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: Followed FEA steps: pre-processing, meshing and solving, post-processing</sub><br>
+<sub><a href="https://x.com/Rufuszone">@Rufuszone</a> · 18.5K views · 5 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/Rufuszone/status/2131537833487643107">Post</a> · <a href="https://video.twimg.com/amplify_video/2131537729569628160/vid/avc1/1920x1080/_qPEvKg3PTq70dLj.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/swaglord__420/status/2131934513991495809"><img src="https://pbs.twimg.com/amplify_video_thumb/2131934114488229888/img/VjtUrc7xJGYN9oXU.jpg" width="260" alt="A decision model for guitar tab transcription"></a><br>
+<b><a href="https://x.com/swaglord__420/status/2131934513991495809">A decision model for guitar tab transcription</a></b><br>
+<sub><code>💻 Code</code> <code>▶ Live demo</code> <code>● Open it</code></sub><br>
+<sub><b>How it was made</b>: GAPS, Basic Pitch · vs Gemini · author says: Astra is the decision model; Matched 74 of 76 string/fret positions; Fully open source</sub><br>
+<sub><a href="https://x.com/swaglord__420">@swaglord__420</a> · 7.3K views · 105 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/swaglord__420/status/2131934513991495809">Post</a> · <a href="https://video.twimg.com/amplify_video/2131934114488229888/vid/avc1/1080x1350/W48yNB5oOWk-D1xU.mp4">▶ Watch (MP4)</a> · <a href="https://youtubetoguitartabs.com"><b>▶ Demo</b></a> · <a href="https://github.com/robinnnnn/yt-guitar-tabs"><b>↻ Code</b></a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/0interestrates/status/2131960796792099179"><img src="https://pbs.twimg.com/amplify_video_thumb/2131954761750757376/img/TlE1isZEw6fNhaP7.jpg" width="260" alt="Hand-written weights for a desktop pet cat"></a><br>
+<b><a href="https://x.com/0interestrates/status/2131960796792099179">Hand-written weights for a desktop pet cat</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: Astra hand-wrote the weights; Neural net with 10,426 parameters</sub><br>
+<sub><a href="https://x.com/0interestrates">@0interestrates</a> · 6.8K views · 162 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/0interestrates/status/2131960796792099179">Post</a> · <a href="https://video.twimg.com/amplify_video/2131954761750757376/vid/avc1/1112x720/Eig6_J9F3TLUMKWn.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/alexmichael/status/2131469768821502278"><img src="https://pbs.twimg.com/amplify_video_thumb/2131469736131141632/img/5cNmJIGTAeGseHWP.jpg" width="260" alt="Circuit board layout and routing"></a><br>
+<b><a href="https://x.com/alexmichael/status/2131469768821502278">Circuit board layout and routing</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><a href="https://x.com/alexmichael">@alexmichael</a> · 2K views · 32 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/alexmichael/status/2131469768821502278">Post</a> · <a href="https://video.twimg.com/amplify_video/2131469736131141632/vid/avc1/1920x1080/aX1EoKIRhzxhRxWg.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/rameadows/status/2131555190398660619"><img src="https://pbs.twimg.com/amplify_video_thumb/2131554121492914176/img/P-HYLGFcZrZGmYsD.jpg" width="260" alt="A part found, designed and 3D printed"></a><br>
+<b><a href="https://x.com/rameadows/status/2131555190398660619">A part found, designed and 3D printed</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: About 1.5 hours of model work, 15 minutes guidance; Looked up the parts from the author's email; Printed in about 2 hours on a Bambu Lab P2S</sub><br>
+<sub><a href="https://x.com/rameadows">@rameadows</a> · 1.9K views · 41 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/rameadows/status/2131555190398660619">Post</a> · <a href="https://video.twimg.com/amplify_video/2131554121492914176/vid/avc1/1600x1600/hEVOwoyjNtS_-JRK.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/morbianai/status/2132104118483157429"><img src="https://pbs.twimg.com/amplify_video_thumb/2132103902417895424/img/-ecy8Te7uHbyi3B8.jpg" width="260" alt="A renderer rewritten for DirectX 9.0c"></a><br>
+<b><a href="https://x.com/morbianai/status/2132104118483157429">A renderer rewritten for DirectX 9.0c</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: Renderer rewritten for DirectX 9.0c</sub><br>
+<sub><a href="https://x.com/morbianai">@morbianai</a> · 1.7K views · 28 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/morbianai/status/2132104118483157429">Post</a> · <a href="https://video.twimg.com/amplify_video/2132103902417895424/vid/avc1/1440x1080/Phz6SJmU9qo4RqXU.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Leapofcode/status/2132090979251589552"><img src="https://pbs.twimg.com/amplify_video_thumb/2132090849916014592/img/JoFaZdUNYjgLiL_c.jpg" width="260" alt="A small operating system built in 10 minutes"></a><br>
+<b><a href="https://x.com/Leapofcode/status/2132090979251589552">A small operating system built in 10 minutes</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: Built in 10 minutes</sub><br>
+<sub><a href="https://x.com/Leapofcode">@Leapofcode</a> · 1.2K views · 41 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/Leapofcode/status/2132090979251589552">Post</a> · <a href="https://video.twimg.com/amplify_video/2132090849916014592/vid/avc1/1080x1080/uoJwT0lW-IcvPl-J.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/AYUSHKUMAR82274/status/2131505523178791407"><img src="https://pbs.twimg.com/amplify_video_thumb/2131505330962268160/img/4jvK_QEIqmi0u9SS.jpg" width="260" alt="Eight-layer PCB layout for a processor and LPDDR4"></a><br>
+<b><a href="https://x.com/AYUSHKUMAR82274/status/2131505523178791407">Eight-layer PCB layout for a processor and LPDDR4</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><a href="https://x.com/AYUSHKUMAR82274">@AYUSHKUMAR82274</a> · 1K views · 10 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/AYUSHKUMAR82274/status/2131505523178791407">Post</a> · <a href="https://video.twimg.com/amplify_video/2131505330962268160/vid/avc1/3840x2160/SAum4r7qF5B35Qrg.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/alexgetmancom/status/2132091584946561501"><img src="https://pbs.twimg.com/amplify_video_thumb/2132090574379335680/img/zXqnmoFYBL7ElS49.jpg" width="260" alt="An animation written in ARM64 assembly"></a><br>
+<b><a href="https://x.com/alexgetmancom/status/2132091584946561501">An animation written in ARM64 assembly</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><b>How it was made</b>: author says: Written entirely in ARM64 assembly; 34,976 bytes including music</sub><br>
+<sub><a href="https://x.com/alexgetmancom">@alexgetmancom</a> · 976 views · 30 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/alexgetmancom/status/2132091584946561501">Post</a> · <a href="https://video.twimg.com/amplify_video/2132090574379335680/vid/avc1/1280x720/tb2rArwZSwYYpcQZ.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/AYUSHKUMAR82274/status/2131506682895487116"><img src="https://pbs.twimg.com/amplify_video_thumb/2131506357757157376/img/fKKRwnhDiyRnW2fr.jpg" width="260" alt="Mechanical-to-electrical CAD handoff"></a><br>
+<b><a href="https://x.com/AYUSHKUMAR82274/status/2131506682895487116">Mechanical-to-electrical CAD handoff</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><a href="https://x.com/AYUSHKUMAR82274">@AYUSHKUMAR82274</a> · 806 views · 6 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/AYUSHKUMAR82274/status/2131506682895487116">Post</a> · <a href="https://video.twimg.com/amplify_video/2131506357757157376/vid/avc1/1920x1080/oVmtWqYhQmRSm2Mu.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/arianitg99/status/2131526702979289298"><img src="https://pbs.twimg.com/amplify_video_thumb/2131524476298743809/img/AYe1403bUTtCwGsv.jpg" width="260" alt="Structural engineering with Astra"></a><br>
+<b><a href="https://x.com/arianitg99/status/2131526702979289298">Structural engineering with Astra</a></b><br>
+<sub><code>◐ Watch it</code></sub><br>
+<sub><a href="https://x.com/arianitg99">@arianitg99</a> · 353 views · 3 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/arianitg99/status/2131526702979289298">Post</a> · <a href="https://video.twimg.com/amplify_video/2131524476298743809/vid/avc1/1280x720/RZBF_MsPgAAdIPIM.mp4?tag=14">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+</table>
