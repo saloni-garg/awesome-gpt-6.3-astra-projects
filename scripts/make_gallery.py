@@ -62,21 +62,44 @@ def preview_svg(project):
 '''
 
 
+def card_markdown(p):
+    post = next((b["url"] for b in p["buttons"] if b["kind"] == "post"),
+                p["buttons"][0]["url"])
+    cover = p.get("cover") or f'assets/previews/{p["slug"]}.svg'
+    tags = " ".join(f"<code>{t}</code>" for t in p.get("tags", []))
+    lines = [
+        f'<a href="{post}"><img src="{cover}" width="260" alt="{p["title"]}"></a><br>',
+        f'<b><a href="{post}">{p["title"]}</a></b><br>',
+    ]
+    if tags:
+        lines.append(f"<sub>{tags}</sub><br>")
+    if p.get("how"):
+        lines.append(f'<sub><b>How it was made</b>: {p["how"]}</sub><br>')
+    creator = p["creator"]
+    if creator.startswith("@"):
+        creator = f'<a href="https://x.com/{creator[1:]}">{creator}</a>'
+    stats = f' · {p["stats"]}' if p.get("stats") else ""
+    lines.append(f"<sub>{creator}{stats}</sub><br>")
+    links = []
+    for b in p["buttons"]:
+        label = b["label"]
+        if b["kind"] == "post":
+            label = "Post"
+        elif b["kind"] in ("play", "demo"):
+            label = f"<b>{label}</b>"
+        elif b["kind"] == "reproduce":
+            label = "<b>↻ Reproduce</b>"
+        links.append(f'<a href="{b["url"]}">{label}</a>')
+        if b["kind"] == "post" and p.get("mp4"):
+            links.append(f'<a href="{p["mp4"]}">▶ Watch (MP4)</a>')
+    lines.append("<sub>" + " · ".join(links) + "</sub>")
+    return '<td width="33%" valign="top">\n' + "\n".join(lines) + "\n</td>"
+
+
 def gallery_markdown(projects):
     rows = []
     for i in range(0, len(projects), 3):
-        cells = []
-        for p in projects[i:i + 3]:
-            primary = p["buttons"][0]["url"]
-            buttons = " ".join(badge(b) for b in p["buttons"])
-            cells.append(
-                f'<td width="33%" valign="top">\n'
-                f'<a href="{primary}"><img src="assets/previews/{p["slug"]}.svg" '
-                f'width="100%" alt="{p["title"]} preview card"></a><br>\n'
-                f'<b>{p["title"]}</b> · {p["creator"]}<br>\n'
-                f'<sub>{p["blurb"]}</sub><br>\n'
-                f'{buttons}\n</td>'
-            )
+        cells = [card_markdown(p) for p in projects[i:i + 3]]
         while len(cells) < 3:
             cells.append('<td width="33%"></td>')
         rows.append("<tr>\n" + "\n".join(cells) + "\n</tr>")
