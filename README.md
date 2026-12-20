@@ -8,7 +8,7 @@ Every card shows the post's own cover and links the original post, the MP4, and 
 
 **Graded by evidence, not likes: open it, watch it, or claim only.** ⭐ Star or 👀 Watch the repo to see new ones first.
 
-[🔥 Featured](#-featured) · [🔥 The 60 hottest](#-the-60-hottest) · [🔧 Ready to rebuild](#-ready-to-rebuild) · [🧱 By stack](#-by-stack) · [📊 What the works tell us](#-what-the-works-tell-us) · [🖐 Hand-checked picks](#hand-checked-cross-platform-picks) · [🤖 For agents](#-use-it-from-your-agent) · [Add a project](CONTRIBUTING.md)
+[🔎 Explorer](https://saloni-garg.github.io/awesome-gpt-6.3-astra-projects/) · [🔥 Featured](#-featured) · [🔥 The 60 hottest](#-the-60-hottest) · [🔧 Ready to rebuild](#-ready-to-rebuild) · [🧱 By stack](#-by-stack) · [📊 What the works tell us](#-what-the-works-tell-us) · [🖐 Hand-checked picks](#hand-checked-cross-platform-picks) · [🤖 For agents](#-use-it-from-your-agent) · [Add a project](CONTRIBUTING.md)
 
 <sub>1,879 indexed X works by 1,204 authors · 106 open it · 1,773 watch it · numbers read from X on Dec 14, 2026 · snapshot Dec 17, 2026</sub>
 
@@ -815,7 +815,7 @@ Give Claude Code, Codex or any agent the whole list as data, so it can find idea
 
 - [`data/cases.jsonl`](data/cases.jsonl) has one work per line, most viewed first: author, original post, numbers, links, grade, and how it was made when the author said.
 - [`data/index.json`](data/index.json) is the same index as one JSON array. [`llms.txt`](llms.txt) indexes everything.
-- [`docs/index.html`](docs/index.html) is a searchable explorer page (search, category and grade filters, sort by views) for GitHub Pages.
+- The [searchable explorer](https://saloni-garg.github.io/awesome-gpt-6.3-astra-projects/) has search, category and grade filters, and sort by views. Source: [`docs/index.html`](docs/index.html).
 
 ## ✅ How a project gets in
 
